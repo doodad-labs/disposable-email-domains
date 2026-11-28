@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-11-28T17:57:30.494Z
+# Aggregated blacklist generated on 2026-11-28T23:28:01.232Z
  
 0-30-24.com
 0-attorney.com
@@ -59427,6 +59427,7 @@ donationsworld.live
 donationsworld.online
 donationsworld.today
 donationsworld.world
+donator.site
 donbas.in
 donbet-casino.com
 doncong.com
@@ -91400,6 +91401,7 @@ holulu.com
 holy-lands-tours.com
 holy-nevis.ru
 holycoweliquid.com
+holydayapp.com
 holyevents.net
 holymoly.buzz
 holyokepride.com

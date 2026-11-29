@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-11-29T05:44:57.991Z
+# Aggregated blacklist generated on 2026-11-29T15:06:12.391Z
  
 0-30-24.com
 0-attorney.com
@@ -823,6 +823,7 @@
 1-xbet-igrovye-avtomaty.ru
 1-xbet.buzz
 1.abogado
+1.no
 10-minute-mail.com
 10-minute-mail.de
 10-minute-mail.net
@@ -26366,6 +26367,7 @@ backupbeturway.com
 backupblaze.com
 backupbuffalo.com
 backupcritic.com
+backupexecfaq.com
 backva.com
 backvictimbald.website
 backwis.com
@@ -58798,6 +58800,7 @@ docm.site
 docmaangers.com
 docmail.com
 docmail.cz
+docmailz.com
 docmana.ga
 docmana.gq
 docmana.tk
@@ -60574,6 +60577,7 @@ driftcasino-in.ru
 driftcasino.design
 driftdreamdugong.site
 driftdreamdugong.store
+driftmailbox.com
 driftmailsite.site
 driftrig.xyz
 driftrs.org
@@ -64902,6 +64906,7 @@ elliotmccarthy.buzz
 elliotrhodes.buzz
 elliott.st
 elliott55.store
+ellipstore.com
 ellipticalmedia.com
 ellis148.store
 ellisluke.online
@@ -65400,6 +65405,7 @@ emailigo.de
 emailinbo.live
 emailinbox.space
 emailinbox.store
+emailinbox.top
 emailinbox.xyz
 emailind.com
 emailinfive.com
@@ -71004,6 +71010,7 @@ fastdealhome.com
 fastdisk.io
 fastdownloadcloud.ru
 fasteacher.com
+fastemail.digital
 fastemails.us
 fastemailservices.com
 fastercar.site
@@ -79490,6 +79497,7 @@ gemail.co.com
 gemail.co.pl
 gemail.com
 gemail.hu
+gemail.pk
 gemail.ru
 gemails.online
 gemaki.com
@@ -81569,6 +81577,7 @@ gjysaw.info
 gjyuqd.us
 gk-hs.us
 gk-konsult.ru
+gk.ru
 gk22bet.com
 gk32.ru
 gk777bd.com
@@ -92821,6 +92830,7 @@ howeremedyshop.com
 howeve.site
 howey.tech
 howf.site
+howfit-press.com
 howg.site
 howgetpokecoins.com
 howh.site
@@ -132833,6 +132843,7 @@ mxn777casino.net
 mxndjshdf.com
 mxnfashion.info
 mxnn.com
+mxnode.top
 mxoi.com
 mxoi.us
 mxollc.com
@@ -134854,6 +134865,7 @@ nanana.uk
 nananana.buzz
 nananananana.com
 nanatha.academy
+nanatsu.shop
 nanbianshan.com
 nanbis.com
 nancybraam.com
@@ -136239,6 +136251,7 @@ nestle-usa.ga
 nestle-usa.gq
 nestle-usa.ml
 nestle-usa.tk
+nestledmail.com
 nestlima.com
 nestlynotes.com
 nestmailbox.com
@@ -137474,6 +137487,7 @@ nggcuan88.pro
 nggcuan88.site
 ngguwokulon.online
 nghacks.com
+nghiahoang.io.vn
 nghiduonghoian.com
 nghiencuuquocte.com
 nghienplus.io.vn
@@ -143801,6 +143815,7 @@ onymi.com
 onyxek.us
 onyxfortsmith.com
 onyxhairballarat.com
+onyxinbox.com
 onyxo.website
 onyxprotectedsystems.com
 onzberam.ga
@@ -144238,6 +144253,7 @@ oppomoby.com
 opportunity-africa.com
 opportunityarabic.xyz
 opposir.com
+oppositeapp.com
 oppositehq.click
 oppositesmeeting.com
 oppositisemail.com
@@ -153306,6 +153322,7 @@ pop33.site
 pop37.site
 pop3boston.top
 pop3mail.top
+pop3node.digital
 pop67.site
 popa-mopa.ru
 popaccount.com
@@ -160534,6 +160551,7 @@ randallb.photos
 randallsean.com
 randelstravel.info
 randex.ru
+randi-rona.club
 randich.info
 randizzy.com
 randjbrotherstrans.com
@@ -166525,6 +166543,7 @@ rsi.ae
 rsibanjarmasin.com
 rsifzsprob.ga
 rsjp.tk
+rslkpn.shop
 rsm-consulting.com
 rsma.de
 rsman.fr
@@ -176883,6 +176902,7 @@ smtp8-dein-shop.accountant
 smtp9-dein-shop.accountant
 smtp99.com
 smtponestop.info
+smtpops.top
 smub.com
 smug.info
 smugarur.cf
@@ -183685,6 +183705,7 @@ swiftinsight.com
 swiftlist.io
 swiftmail.xyz
 swiftmaintenancegulf.xyz
+swiftns.work
 swiftpickkk.org
 swiftpine.com
 swiftselect.com
@@ -187217,6 +187238,7 @@ tempmailmail.com
 tempmailmaster.io
 tempmailn.com
 tempmailnator.com
+tempmailnet.ink
 tempmailninja.com
 tempmailnow.io
 tempmailnow.org
@@ -202158,6 +202180,7 @@ veycanle.gq
 veycanle.tk
 veye-security.com
 veyera.tk
+veylax.com
 veyschoolsubt.cf
 veyschoolsubt.ga
 veyschoolsubt.gq
@@ -203516,6 +203539,7 @@ vistore.co
 vistorea.com
 visualarguments.com
 visualcluster.com
+visualcomms.com
 visualenlinea.com
 visualfx.com
 visualimpactreviews.com
@@ -205223,6 +205247,7 @@ vwdvpnxsm.shop
 vwebsol.com
 vwengh.xyz
 vwglxxmhsy.ga
+vwh.sh
 vwheezy.com
 vwhins.com
 vwhitetoothbrush.com
@@ -211820,6 +211845,7 @@ xgrxsuldeu.gq
 xgrxsuldeu.ml
 xgrxsuldeu.tk
 xgshare.com
+xgsj.xyz
 xgstabfbu.tk
 xguy.net
 xgyeco.us
@@ -213632,6 +213658,7 @@ xpresshalling.com
 xpressionisme.com
 xprice.co
 xprime.id
+xproad.com
 xpromail.xyz
 xproofs.com
 xproxyhost.com

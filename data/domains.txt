@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-11-28T23:28:01.232Z
+# Aggregated blacklist generated on 2026-11-29T05:44:57.991Z
  
 0-00.usa.cc
 0-30-24.com
@@ -121670,6 +121670,7 @@ holulu.com
 holy-lands-tours.com
 holy-nevis.ru
 holycoweliquid.com
+holydayapp.com
 holyevents.net
 holyhypno.anonaddy.com
 holymoly.buzz
@@ -133787,6 +133788,7 @@ iwspcs.net
 iwtc9gti9h.mailbo.store
 iwtclocks.com
 iwuf.zeras.store
+iwundar.com
 iwux.capcutdv.shop
 iwv.freeml.net
 iwv06uutxic3r.cf
@@ -262001,6 +262003,7 @@ uwimail.com
 uwin90.online
 uwington.icu
 uwjtid.shop
+uwjvu.anonbox.net
 uwjw.laste.ml
 uwkg.com
 uwkj7bra0q.mailbo.store

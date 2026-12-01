@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-11-30T20:50:43.499Z
+# Aggregated blacklist generated on 2026-12-01T10:24:22.951Z
  
 0-30-24.com
 0-attorney.com
@@ -12145,6 +12145,7 @@ aaquie.fun
 aaqwe.ru
 aaqwe.store
 aaravpathology.com
+aarcoenvironmental.com
 aard.org.uk
 aardvarkcomputers.net
 aardvarkmail.com
@@ -28838,6 +28839,7 @@ beeae.com
 beecabs.com
 beechatz.ga
 beechatzz.ga
+beechgate116.cloud
 beechworthchildcare.com
 beeckmail.com
 beed.ml
@@ -44306,6 +44308,7 @@ chong-mail.com
 chong-mail.net
 chong-mail.org
 chong-soft.net
+chong-zhen.com
 chongblog.com
 chongqilai.cc
 chongseo.cn
@@ -46394,6 +46397,7 @@ clowncloudmusic.com
 clownflair.com
 clownland.eu
 clownroblox.net
+clowtmail.com
 clozec.online
 clp-usa.us
 clparkerofficial.com
@@ -51348,6 +51352,7 @@ cuanpasti.lol
 cuanqin.store
 cuantoesta.com
 cuantosanostienes.com
+cuanz.site
 cuarl.com
 cuasotrithuc.com
 cuatrocabezas.com
@@ -72181,6 +72186,7 @@ fetih1453istanbul.xyz
 fetish-pee.com
 fetishmodel.com
 fetishpengu.com
+fetisimo.com
 fetko.pl
 feto.site
 fettabernett.de
@@ -96595,6 +96601,7 @@ img59.ru
 imga.pl
 imgapi.eu.org
 imgcdn.us
+imgcloud.pro
 imgcomposites.com
 imgconsulting.com
 imgfx.art
@@ -97540,6 +97547,7 @@ industryleaks.com
 indx-it-ggl-2.site
 indx-it-ggl-3.site
 indxsgpm.com
+indystation.com
 ine.com.br
 ineec.net
 ineeddoshfast.co.uk
@@ -99471,6 +99479,7 @@ ipfs.ru
 ipgempowerment.com
 ipgenerals.com
 iph-agaa.ru
+ipharchenko.ru
 iphd.online
 iphonaticos.com.br
 iphonatics.shop
@@ -121101,6 +121110,7 @@ maileme101.com
 mailengineering.com
 mailengs.com
 mailenla.network
+mailentro.com
 mailer.ae
 mailer.cloudns.org
 mailer.edu.pl
@@ -134107,6 +134117,7 @@ mytanks.online
 mytanks.ru
 mytarget.info
 mytaxes.com
+mytaxi666.com
 mytech-surprise.com
 mytechhelper.info
 mytechsquare.com
@@ -140377,6 +140388,7 @@ nursinkfky.space
 nurslist.com
 nursultancity.info
 nurturemeal.site
+nurturenatureshop.com
 nurturesoflovehealthcare.com
 nurturingrecipes.com
 nurularifin.art
@@ -145406,6 +145418,7 @@ ottsathi.store
 ottscoop.com
 ottupdate.com
 ottvv.com
+ottxt.com
 otu1txngoitczl7fo.cf
 otu1txngoitczl7fo.ga
 otu1txngoitczl7fo.gq
@@ -162437,6 +162450,7 @@ refy.site
 refygen.autos
 refz.site
 reg-builder.xyz
+reg.io.vn
 reg.pw
 reg19.ml
 regacc.shop
@@ -164810,6 +164824,7 @@ ritdesign.com
 ritefloors.net
 ritepost.com
 riteros.top
+rith.me
 ritighpi.cf
 ritighpi.ga
 ritighpi.gq
@@ -169422,6 +169437,7 @@ sanmarcospanthers.com
 sanmateo4cs.org
 sanmati.net
 sanmc.tk
+sanmian621.fr
 sannyaephc.online
 sannyaephc.ru
 sannyfeina.art
@@ -172876,6 +172892,7 @@ sexpronvideo.com
 sexsaker.com
 sexsation.ru
 sexshop-en-cordoba.com
+sexshop.baby
 sexshop.com
 sexsmi.org
 sextapesfree.top
@@ -175536,6 +175553,7 @@ sixxx.ga
 sixyxi.cf
 sixyxi.tk
 sixze.com
+siyahi.top
 siyahsarimsak.info
 siyahsarimsak.online
 siyahsarimsakresmi.site
@@ -176979,6 +176997,7 @@ smykae.buzz
 smykwb.com
 smypatico.ca
 smyrnaattorneys.com
+smyrnamarine.net
 smzppk.shop
 sn-em.com
 sn-international.com
@@ -178279,6 +178298,7 @@ sotisoth.shop
 sotnwh.shop
 sotoe.web.id
 sotosegerr.xyz
+sotovaya.com
 sotres.ru
 sotube.biz
 souaimi.com
@@ -185481,6 +185501,7 @@ tarsiergames.com
 tarstick56.net
 tartangrand.com
 tartempion.engineer
+tarti.net
 tartinemoi.com
 tartoor.club
 tartoor.com
@@ -190797,6 +190818,7 @@ tiktakgrab.shop
 tiktakgrabber.com
 tiktok.com
 tiktokitop.com
+tiktokking.app
 tiktokngon.com
 tiktokrewards.xyz
 tiktoksss.net
@@ -196869,6 +196891,7 @@ tyopitchsy.ml
 tyopitchsy.tk
 tyosigma.myvnc.com
 type2diabetesfreedom.com
+typeance.com
 typecho.asia
 typechocheck.xyz
 typemail.com
@@ -209420,6 +209443,7 @@ wmail.biz.id
 wmail.cam
 wmail.cf
 wmail.club
+wmail.sbs
 wmail.tk
 wmail1.com
 wmail2.com
@@ -209833,6 +209857,7 @@ wordpressitaly.com
 wordpressmails.com
 wordpresssiteslowaftermigration.gq
 wordprozx.com
+wordreference.shop
 wordsajtg.ru
 wordsorcerer.com
 wordspacemail.com

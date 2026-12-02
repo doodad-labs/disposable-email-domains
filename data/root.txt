@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-01T10:24:22.951Z
+# Aggregated blacklist generated on 2026-12-02T10:09:53.832Z
  
 0-30-24.com
 0-attorney.com
@@ -28544,6 +28544,7 @@ beadlescorp.com
 beadscarbons.top
 beadshop.com
 beadsnbitz.com
+beadtumblerowskip.lol
 beaivi.institute
 bealbine.eu
 bealeadershipcoach.com
@@ -32460,6 +32461,7 @@ bitproy.com
 bitrage.app
 bitrealm.in
 bitrix-market.ru
+bitrix.lat
 bitrixmail.xyz
 bitrohan.ml
 bits-n-bytes2015.com
@@ -36348,6 +36350,7 @@ bronxdentistny.com
 bronyfarm.com
 bronze.eu.org
 bronzebunsbikinis.org
+bronzeskimstrike.lol
 bronzevalve.com
 brookeandbilly.com
 brookearmstrong.net
@@ -39838,6 +39841,7 @@ caoew75.xyz
 caof1d2.xyz
 caofd21.xyz
 caogf1c.xyz
+caokbose.com
 caolh36.xyz
 caoliu33.app
 caomedge.ga
@@ -42677,6 +42681,7 @@ chaee.ga
 chaeri.cfd
 chaeumacademy.com
 chaexx.cloud
+chaffjinkjunctionhens.lol
 chaffyboater.icu
 chagdud.org
 chaguiren.com
@@ -57819,6 +57824,7 @@ disguised.nl
 disguisemail.com
 dish-tvsatellite.com
 dish4me.net
+disha-cre.shop
 dishcatfish.com
 dishmail.net
 dishmiss.com
@@ -60010,6 +60016,7 @@ downloadvideotiktok.net
 downlodmovies.xyz
 downlor.com
 downlowd.com
+downminglecablecupboard.lol
 downportal.tk
 downpoza.cf
 downpoza.ga
@@ -61028,6 +61035,7 @@ dsaevents.com
 dsafsa.ch
 dsajdhjgbgf.info
 dsamjtjnpt.ga
+dsanongr.com
 dsantoro.es
 dsapoponarfag.com
 dsas.de
@@ -73148,6 +73156,7 @@ finishit.space
 finishlinetn.com
 finishtimingtrailers.com
 finiteagency.com
+finitmg.com.br
 finkin.com
 finland-nedv.ru
 finlandmail.com
@@ -87937,6 +87946,7 @@ has.dating
 has.ninja
 hasah.de
 hasamaro.com
+hasan-ytwg.shop
 hasanatilan.xyz
 hasanmail.ml
 hasansahin.info
@@ -97112,6 +97122,7 @@ inboxmatt.com
 inboxmaxmax.top
 inboxnow.ru
 inboxnow.store
+inboxnuvia.com
 inboxopen.space
 inboxorigin.com
 inboxpro.top
@@ -101241,6 +101252,7 @@ jabberflash.info
 jabberingeneng.io
 jabbyhotel.online
 jabeen-ksa.com
+jaber-yytwuq.shop
 jabes.my.id
 jabfx.net
 jabiruowners.org
@@ -105053,6 +105065,7 @@ juniormail.com
 juniorr.us
 juniper-corner.app
 juniperlanepress.store
+junipervale.info
 junk-king.pro
 junk-lugger.com
 junk-mail.us
@@ -116214,6 +116227,7 @@ lmaill.xyz
 lmakzac.cfd
 lmakzpcfls.cfd
 lmaosed.co
+lmapmail.com
 lmaritimen.com
 lmav17n.xyz
 lmav387d.xyz
@@ -117296,6 +117310,7 @@ lossdoll.xyz
 lossjoyride.com
 lossless.capital
 lost22.com
+lostagain.my.id
 lostandalone.com
 lostbooks.net
 lostfiilmtv.ru
@@ -122167,6 +122182,7 @@ mailvip.info
 mailvip.net
 mailvip.pro.vn
 mailvipclsr.tokyo
+mailviro.com
 mailviro.org
 mailviwav.tk
 mailvk.net
@@ -122717,6 +122733,7 @@ mamajitu.net
 mamajitu.org
 mamak-cork.com
 mamalenta.ru
+mamaliga.cfd
 mamallan.life
 mamaloncasino.com
 mamamama.buzz
@@ -129032,6 +129049,7 @@ mkjmls.fun
 mkjmwx.fun
 mkk83.top
 mkk84.top
+mkks.site
 mkljyurffdg987.cf
 mkljyurffdg987.ga
 mkljyurffdg987.gq
@@ -138176,6 +138194,7 @@ nimajalali.info
 nimapinfotech.net
 nimbacharity.com
 nimbleappgenie.com
+nimblewebsolutions.com
 nimbponmi.cf
 nimbponmi.ga
 nimbponmi.gq
@@ -143397,6 +143416,7 @@ ongtaiso.com
 ongtaoma.com
 ongtroi.com
 ongtutot.com
+ongvo.com
 onhealth.tech
 onheb.com
 onhfcridg.shop
@@ -145792,6 +145812,7 @@ outnook.com
 outofdate.org.uk
 outoffice.online
 outoffice.ru
+outollk.com
 outolook.fr
 outomcam.cf
 outomcam.gq
@@ -146126,6 +146147,7 @@ owo-mailteam.bond
 owo-mailteam.cyou
 owo.so
 owohbfhobr.ga
+owon.com
 owoso.com
 owovo.site
 owowed.moe
@@ -148038,6 +148060,7 @@ pathobiymail.com
 pathoge.com
 pathogen.org
 pathomail.com
+pathophtty.com
 pathophymail.com
 pathor.in
 pathsavvy.net
@@ -148882,6 +148905,7 @@ pecom-check.ru
 pecom-pay.su
 pecoro.com
 pecosdesign.com
+pectindippinkfoothills.lol
 pedaas.com
 pedagoflix.com.br
 pedagogie.org
@@ -150278,6 +150302,7 @@ pheolutdi.cf
 pheolutdi.ga
 pheolutdi.ml
 pheolutdi.tk
+pheonixshop.store
 phephet.us
 pherasl.com
 phfc777.com
@@ -158491,6 +158516,7 @@ qopwfnqowpie.ga
 qopxlox.com
 qoqb0.us
 qorikan.com
+qorimail.com
 qornti.site
 qortu.com
 qorvez.biz
@@ -164737,6 +164763,7 @@ rioveli.cf
 rioveli.ga
 rioveli.ml
 rioveli.tk
+ripelane.com
 ripemail.online
 ripestartrading.com
 ripevines.com
@@ -170972,6 +170999,7 @@ se7encityjlt.com
 se919.com
 sea-tv.com
 seaavey.site
+seabakery.icu
 seabedharvesting.com
 seabillionradio.com
 seabiosci.com
@@ -172982,6 +173010,7 @@ sfdgdmail.com
 sfdhdsfhad56.cloud
 sfdi.site
 sfdjg.in
+sfdomain.biz.id
 sfdsci.us
 sfdsd.com
 sfdsdf.com
@@ -177454,6 +177483,7 @@ sociotasking.site
 socitude.xyz
 socjaliscidopiekla.pl
 socket1212.com
+socketfeintbrassgallery.lol
 sockfoj.pl
 sockhotkey.shop
 sockpockers.com
@@ -181913,6 +181943,7 @@ studiovolpi.info
 studioworkflow.com
 studiya-pechati-na-tkani.store
 studocuprem.fun
+studperchpocketfill.lol
 studsuccess24.ru
 studwork.su
 study-advantage.site
@@ -185052,6 +185083,7 @@ talnarow.cf
 talnarow.ga
 talnarow.tk
 talonamails.ru
+talondartoutfitshelf.lol
 talonpvt.com
 talsgilboboundche.gq
 talsonea.uk
@@ -185374,6 +185406,7 @@ tappathrun.com
 tappeto.co
 tappingchuck.ru
 tappkins.com
+tappr.lat
 tapreport.net
 tapreta.cf
 tapreta.ga
@@ -188882,6 +188915,7 @@ thedocerosa.com
 thedockey.com
 thedohertyclan.info
 thedollymix.com
+thedomainmail.top
 thedorm.com
 thedorsetcarershub.org
 thedoublecommaclub.org
@@ -194834,6 +194868,7 @@ triz4you.site
 trizz.pro
 trizz.xyz
 trjnd1.site
+trkolik.com
 trmailbox.com
 trmc.net
 trmex.shop
@@ -204470,6 +204505,7 @@ volvopenta.tk
 vomadig.ga
 vomadig.gq
 vomadig.tk
+vomailo.com
 vomar.be
 vomechild.cf
 vomechild.ga
@@ -206146,6 +206182,7 @@ warmbreezemail.com
 warmence.com
 warmeta.net
 warmion.com
+warmlane.fr
 warmmail.com
 warmmail.online
 warmmap.ru
@@ -209317,6 +209354,7 @@ wizisay.xyz
 wizrb.info
 wizseoservicesaustralia.com
 wizstep.club
+wizzbunny.com
 wizzcar.space
 wj2casino.info
 wj5514.com
@@ -218609,6 +218647,7 @@ zeply.me
 zepp.dk
 zeppost.com
 zepter-moscow.biz
+zeqp.net
 zer-0.cf
 zer-0.ga
 zer-0.gq
@@ -219638,6 +219677,7 @@ zombie99.com
 zombieapocalypserace.com
 zombiecash.shop
 zombiecourse.com
+zombierecord.com
 zombietuesday.com
 zomg.info
 zomoo00.com

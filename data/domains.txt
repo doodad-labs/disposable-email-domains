@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-04T08:52:14.627Z
+# Aggregated blacklist generated on 2026-12-04T18:44:41.369Z
  
 0-00.usa.cc
 0-30-24.com
@@ -124606,6 +124606,7 @@ hunername.com
 hunf.ccpro.click
 hunf.com
 hung89.click
+hung89.io.vn
 hung89.shop
 hungarbuty.xyz
 hungary-choco-late.club
@@ -206332,6 +206333,7 @@ prumdataware.com
 prumrstef.pl
 prurls.com
 prusmail.com
+prussians.moakt.cc
 prvcy.slmail.me
 prvmail.waw.pl
 prvsv.com
@@ -277933,6 +277935,7 @@ x6ssppzo.menlu.cfd
 x6ua.cse445.com
 x6ub77cgmo.mailbo.store
 x6ulboobvi.mailbo.store
+x6x9dt.tmails.net
 x6xz.tieumuoishop.io.vn
 x6ycmqwq4u.mailbo.store
 x6yj43bj.cashbenties.com

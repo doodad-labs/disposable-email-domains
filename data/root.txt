@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-03T14:31:43.212Z
+# Aggregated blacklist generated on 2026-12-04T08:52:14.627Z
  
 0-30-24.com
 0-attorney.com
@@ -4002,6 +4002,7 @@
 2m5u.com
 2m9xk4q7pa.io.vn
 2mail.com
+2mail.edu.pl
 2mail2.ru
 2mailcache.com
 2mailcloud.com
@@ -8374,6 +8375,7 @@
 6cw.info
 6d5.xyz
 6d6bc6.com
+6d6f.com
 6dadcx.us
 6dx.info
 6dy.store
@@ -15601,6 +15603,7 @@ aiataiche.com
 aiatlanta.xyz
 aiauction.xyz
 aiaudits.net
+aiaur.com
 aiaustralia.xyz
 aiautoposting.online
 aiba777.com
@@ -16511,6 +16514,7 @@ aksarayotoekspertiz.com
 aksearches.com
 akselparis.com
 akserviceonline.com
+akses.email
 aksesincabanggpt.my.id
 aksesorisa.com
 akshayd.com
@@ -23143,6 +23147,7 @@ aspd.com
 aspecqatar.com
 aspen-terrace.fr
 aspenclean.net
+aspencloset.xyz
 aspenleitersewandvac.com
 aspenshipping.com
 aspensif.com
@@ -32550,6 +32555,7 @@ bizcox.net
 bizenservices.com
 bizfests.com
 bizfi.xyz
+bizfutur.com
 bizhacks.org
 bizhardware.com
 bizhig.com
@@ -33979,6 +33985,7 @@ bnv0qx4df0quwiuletg.tk
 bnwbrg.com
 bnwuazckgl.ga
 bnxp5h.site
+bnxzkh.shop
 bnyhr.us
 bnyzw.info
 bo-shopify.com
@@ -35368,6 +35375,7 @@ boxe.life
 boxem.ru
 boxem.store
 boxemail.my
+boxentra.com
 boxerboks.ru
 boxerfield.com
 boxermail.info
@@ -39942,6 +39950,7 @@ capcutpro.click
 capcutpro.dev
 capcutpro.mom
 capcutpromax.biz.id
+capcuts.id
 capcuts.site
 capcuts.web.id
 capcutsda.cyou
@@ -55413,6 +55422,7 @@ dependenceinspiretelevision.website
 dependenceuds.ru
 dependity.com
 depented.space
+depersonaai.com
 depersonainf.com
 depersonalmail.ru
 dephionperformance.com
@@ -59715,6 +59725,7 @@ dorsoventraomail.com
 dorufirudj.com
 dorukhansozer.cfd
 dorukulab.com
+dorvioro.xyz
 dorywalski.pl
 dosabesar.com
 dosait.ru
@@ -61839,6 +61850,7 @@ dwango.ga
 dwango.gq
 dwango.ml
 dwango.tk
+dwarfmail.net
 dwarfmining.com
 dwarfpools.online
 dwboya.org
@@ -69665,6 +69677,7 @@ ez777c.net
 ez777login.net
 ezacc.shop
 ezadvantage.com
+ezaho.com
 ezai.chat
 ezaiapi.com
 ezaklady.net.pl
@@ -71762,6 +71775,7 @@ fectsrelam.cf
 fectsrelam.gq
 feculent.xyz
 fecupgwfd.pl
+fed-ex-global.com
 fed.ie
 fedayroi.online
 fedchess.ru
@@ -78311,6 +78325,7 @@ galihrezah.com
 galileocoaching.net
 galinganchev.com
 galinhadageeks.online
+galis.cloud
 galismarda.com
 galisteoydiez.com
 galjauwodo.com
@@ -82354,6 +82369,7 @@ gmailkeeper.org
 gmailkita.biz.id
 gmailku.biz.id
 gmailku.com
+gmailku.id
 gmailku.my.id
 gmaill.click
 gmaill.co
@@ -87730,6 +87746,7 @@ harbibet13.com
 harborgoos.xyz
 harborheights.education
 harborlanemedia.xyz
+harborloft.cloud
 harbourandsmall.com
 harbourhotel.co.uk
 harbourlights.com
@@ -89098,6 +89115,7 @@ hekisha.com
 hekko.pl
 hekko24.pl
 hekvxdcww.info
+hekyl.com
 hel3aney.website
 hela.org
 helados.online
@@ -97155,6 +97173,7 @@ inboxs.me
 inboxsetup.com
 inboxshield.net
 inboxshieldmail.com
+inboxsparrowhub.website
 inboxss.top
 inboxstore.me
 inboxturtle.dev
@@ -100835,6 +100854,7 @@ ivermectin6mg.org
 ivermectinmg.com
 iversen.dk
 iveszics.com
+ivfart.com.tw
 ivfpjgdurh.ga
 ivfv.com
 ivgxsljxu.shop
@@ -102007,6 +102027,7 @@ javzog.com
 jawaramantul.info
 jawatengah.net
 jawatimur.net
+jawline.site
 jawmail.store
 jawtec.com
 jaxmm.com
@@ -105058,6 +105079,7 @@ junehandpicked.com
 junemovo.com
 junermail.online
 junes.cfd
+junes.fyi
 junes.space
 junetwo.ru
 junex.fun
@@ -115008,6 +115030,7 @@ limonadainc.com
 limonapi.com
 limonchilli.com
 limonfill.com
+limora.lat
 limoro.monster
 limousines-montreal.com
 limpa-chamine.com
@@ -117470,6 +117493,7 @@ lottojet.live
 lottolink.live
 lottoluckforyou.com
 lottomargin.live
+lottomatica.top
 lottoo.online
 lottoorgan.live
 lottooutlet.live
@@ -121474,6 +121498,7 @@ mailkept.com
 mailkert.com
 mailking.ru
 mailkita.cf
+mailkivo.com
 mailknox.com
 mailkolnet.com
 mailkom.site
@@ -121726,6 +121751,7 @@ mailor.com
 mailoracle.com
 mailorax.fun
 mailorc.com
+mailorchardhub.website
 mailorderbrides4u.net
 mailorderbridesreviews.com
 mailorg.org
@@ -122215,6 +122241,7 @@ mailvn.org
 mailvn.site
 mailvn.top
 mailvn.xyz
+mailvona.com
 mailvoxa.com
 mailvq.net
 mailvs.net
@@ -127088,6 +127115,7 @@ meumiri.sbs
 meuzap.ml
 mevall.com
 mevbr.click
+mevday.com
 meve8fekkes.xyz
 meveatan.cf
 meveatan.ga
@@ -130880,6 +130908,7 @@ mornayoovm.space
 mornhfas.org.ua
 mornia.yachts
 mornine.store
+morning-seed31.xyz
 morningcitrussecret.top
 morningdiet.shop
 morningglowmail.com
@@ -133618,6 +133647,7 @@ mykcloud.com
 mykeiani.com
 mykemusic.com
 mykickassideas.com
+mykidsbank.com
 mykidsfuture.com
 mykingle.xyz
 mykink.com
@@ -136865,6 +136895,7 @@ newcentglos.ml
 newcentglos.tk
 newchristianlouboutinoutletfr.com
 newchristianlouboutinshoesusa.us
+newcitystudent.org
 newclarkcity.guide
 newcoat.ru
 newcodera.com
@@ -138332,6 +138363,7 @@ nipponian.com
 niprack.com
 niqr.com
 niquesglamlounge.net
+niramail.com
 nirapatta24.com
 nirhon.com
 niro-sistema-7.site
@@ -139397,6 +139429,7 @@ northatlantakids.com
 northblade.com
 northboveymeadow.business
 northbrixa.info
+northbrookassociates.one
 northbrookcpa.net
 northcarolinaultimate.com
 northcasino.com
@@ -141076,6 +141109,7 @@ oaiopen.com
 oaipofgs.shop
 oaj.moe
 oak-cornerbridge.pl
+oak-loom.fr
 oakbrookofficecleaning.com
 oakcanvas.fr
 oakenfieldservices.com
@@ -141932,6 +141966,7 @@ offwhitesale.xyz
 ofgmail.com
 ofhyh.live
 ofiac.com
+ofibu.com
 oficcial-server-v.ru
 oficialnii-sait-zerkalo.ru
 oficinadeconceitos.com
@@ -151913,6 +151948,7 @@ planetomelending.com
 planetside2players.com
 planetu.agency
 planetvirtworld.ru
+planetwin365.top
 planetwin365winall.net
 planeze.com
 planfin.online
@@ -153991,6 +154027,7 @@ postmail.my
 postmailgo.com
 postman.dk
 postman2026.sbs
+postmaplewire.space
 postmaster.co.uk
 postmaster24.site
 postmate.delivery
@@ -159296,6 +159333,7 @@ quillcenter.com
 quillet.eu
 quilleyschool.com
 quillguru.com
+quillinbox.space
 quillinbox65.monster
 quillnestreading.lol
 quillrelay.lol
@@ -168515,6 +168553,7 @@ safinancecenter.org
 safirahome.com
 safirbahis.com
 safirbhamdoun.com
+safixmail.com
 safnny.cf
 safnny.ga
 safnny.tk
@@ -170743,6 +170782,7 @@ scriamdicdir.com
 scriand.com
 scribb.eu
 scribble.uno
+scribd.asia
 scribeorigins.org
 scribing.ai
 scribito.de
@@ -173276,6 +173316,7 @@ shahidkamal.com
 shahidrazi.online
 shahim.tk
 shahimul.tk
+shahnli.com
 shahobt.info
 shahobt.org
 shahrvandyar.com
@@ -176722,6 +176763,7 @@ smarti2b2.org
 smartify.homes
 smartinbox.online
 smartinstaprint.online
+smartintelid.com
 smartintentions.site
 smartiuati.shop
 smartkeeda.net
@@ -179381,6 +179423,7 @@ spoasta.me
 spoilandsplendor.com
 spoilhor.xyz
 spoilhors.xyz
+spoilmail.com
 spoilmerottenmaternity.com
 spokanenailsalons.com
 spokaneparks.com
@@ -182967,10 +183010,12 @@ supercrsemail.com
 supercuteitem.shop
 supercutewatches.com
 superdada.com
+superdada.it
 superdieta.ddns.net
 superdiplomnik.ru
 superdm.xyz
 superdom.site
+superdudehero.com
 supere.ml
 superelmail.ru
 superemail.kalisz.pl
@@ -186930,6 +186975,7 @@ teletu.it
 teleuoso.com
 televac.ru
 televega.net
+televisaotv.shop
 televisionjo.ru
 televsmail.com
 telewizjaiinternet.pl
@@ -187129,6 +187175,7 @@ tempail-mail.com
 tempail.com
 tempail.com.tr
 tempail.email
+tempail.net
 tempail.shop
 tempail.site
 tempalias.com
@@ -189011,6 +189058,7 @@ thefakechef.com
 thefalconsshop.com
 thefallsmt.net
 thefamilyforest.info
+thefamilyledger.info
 thefamilyrepublic.com
 thefamousdiet.com
 thefarmlane.com
@@ -198455,6 +198503,7 @@ unanimousmulanita.io
 unanon.cf
 unanon.gq
 unanon.tk
+unanticigrp.com
 unanticmails.ru
 unanyseek.xyz
 unapemail.ru
@@ -201824,6 +201873,7 @@ venezuelainc.com
 venezuelanpro.com
 venfee.com
 venged.com
+vengerberg.cyou
 vengodwin.store
 vengr-nedv.ru
 venicebeachsuites.com
@@ -207581,6 +207631,7 @@ weliverz.com
 well-well.xyz
 well108.biz
 wellaofis.com.tr
+wellarticle.com.tw
 wellc.site
 wellcana.com
 wellcelebritydress.com
@@ -215274,6 +215325,7 @@ yanso.fun
 yansoftware.vn
 yantar.fun
 yantokurek.site
+yanxex.ru
 yanxin.cloudns.org
 yanz.cf
 yaocaobi003.xyz

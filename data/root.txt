@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-04T18:44:41.369Z
+# Aggregated blacklist generated on 2026-12-05T02:15:58.234Z
  
 0-30-24.com
 0-attorney.com
@@ -42903,6 +42903,7 @@ chaolang45.com
 chaolang49.com
 chaonamdinh.com
 chaonhe.club
+chaos.lat
 chaos.ml
 chaosawa.fun
 chaosawful.com
@@ -81356,6 +81357,7 @@ ginzy.co.uk
 ginzy.eu
 ginzy.org
 giobuzz.com
+gioca7bonus.com
 giochi0.it
 giochiz.com
 gioco-digitale.blog
@@ -97349,6 +97351,7 @@ indepthadventures.com
 indepthfishing.com
 indepthi.com
 indepthicefishing.com
+indepump.com
 indeqsol.com
 inderpalsandhu.com
 indescribamail.ru
@@ -153121,6 +153124,7 @@ polatfafsca.shop
 polatlicocukdiyari.com
 polatrix.com
 polatyaninecmila.shop
+polavexnirqmza.io.vn
 polbox.com
 polccat.com
 polccat.site
@@ -166354,6 +166358,7 @@ rovsv.com
 rovv.com
 row-keeper.com
 row.kr
+rowan-cup.site
 rowancountync.us
 rowantreepublishing.com
 rowdent.com
@@ -195834,6 +195839,7 @@ tucboxy.com
 tuccioholic.com
 tuchkas.ru
 tucineestiba.com
+tucita.lat
 tuckerwelchproperties.com
 tuckschool.com
 tucogough.cf

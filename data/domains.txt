@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-05T12:56:51.252Z
+# Aggregated blacklist generated on 2026-12-05T21:43:36.523Z
  
 0-00.usa.cc
 0-30-24.com
@@ -31413,6 +31413,7 @@ amountainhome.net
 amountsa.online
 amourafrique-mali.org
 amourafrique.org
+amourhotel.com.tw
 amovies.in
 amovmails.ru
 amovr.site
@@ -38131,6 +38132,7 @@ aviator-game-best.com
 aviatorgg.com
 aviatorpredictor1win.com
 aviatorrayban.com
+aviatrixx.online
 avibrahimkoyuncu.xyz
 avicc.website
 avicres.com
@@ -67230,6 +67232,7 @@ conginsfunc7451.lofteone.ru
 congketoan.com
 congle.us
 congmart.live
+congminh.io.vn
 congmino4806.a.lofteone.ru
 congnghemoi.top
 congnghesaigon.net
@@ -69566,6 +69569,7 @@ credtaters.tk
 credyx.info
 creechnapkin.website
 creedcreatives.org
+creek-pen.app
 creek.marksypark.com
 creek.poisedtoshrike.com
 creekbottomfarm.com
@@ -97035,6 +97039,7 @@ felipamedigo.com
 felipealmeyda.ga
 felipearon.com
 felipecorp.com
+felix-arden.cloud
 felixana.cfd
 felixandstone.com
 felixapartments.com
@@ -153474,6 +153479,7 @@ lindbarsand.ml
 lindbarsand.tk
 linde-welding.cd
 linden.com
+lindenarchive23.net
 lindenbaumjapan.com
 lindenbrookside151.dev
 lindencornerbridge.fr
@@ -162407,6 +162413,7 @@ mailer2.cf
 mailer2.ga
 mailer2.net
 mailer9.net
+mailerchimp.com
 mailerde.com
 mailerforus.com
 mailergame.serveexchange.com
@@ -174438,6 +174445,7 @@ mrossi.ml
 mrotsiz.com
 mrotzis.com
 mroxis.com
+mrpacktozip.pro
 mrpaqyp5.zxzl.botexwya.my.id
 mrpara.com
 mrpdfmanuales.xyz
@@ -187613,6 +187621,7 @@ oakp.cse445.com
 oakparkattorneys.com
 oakpatch.org
 oakridgecollective.sbs
+oakridgenotes.com
 oakriver.se
 oakshieldroofing.com
 oaksw.com
@@ -219712,6 +219721,7 @@ rorxh99n.zuy.bixluro230.biz.id
 rory279.store
 rorybd.com
 ros-nauka.org
+rosa-grove.fr
 rosaceans.info
 rosadvocati.ru
 rosakaa.com
@@ -264542,6 +264552,7 @@ venkena.online
 venkena.site
 venkena.xyz
 venki.slmail.me
+venmain.uk
 venmirack.cf
 venmirack.gq
 venmirack.tk
@@ -278965,6 +278976,7 @@ xgd3xqlbfm.mailbo.store
 xge3vn0qli.mailbo.store
 xgee.emltmp.com
 xgenas.com
+xgetgrows.store
 xgfpg.site
 xggeldnq1h.mailbo.store
 xggmm5gixe.mailbo.store

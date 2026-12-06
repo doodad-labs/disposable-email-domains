@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-06T02:58:37.938Z
+# Aggregated blacklist generated on 2026-12-06T12:54:22.854Z
  
 0-30-24.com
 0-attorney.com
@@ -12067,6 +12067,8 @@ aad9qcuezeb2e0b.ga
 aad9qcuezeb2e0b.gq
 aad9qcuezeb2e0b.ml
 aad9qcuezeb2e0b.tk
+aadamail.buzz
+aadamail.live
 aadamail.today
 aadcg.xyz
 aaddweb.com
@@ -24502,6 +24504,7 @@ autopolymail.com
 autopowerhouse.com
 autopro24.de
 autorace.pt
+autoradiic.com
 autorapide.com
 autorepairaustralia.xyz
 autorepairtech.press
@@ -35464,6 +35467,7 @@ boygenius.com
 boygenius.net
 boyhaircutmodels.com
 boyhanb.best
+boyhue9x.com
 boykdp.club
 boykmail.com
 boykov.net
@@ -52049,6 +52053,7 @@ cxioms.help
 cxjynunoms.ga
 cxkpbaeb.shop
 cxlylqpxij.ga
+cxmail.cfd
 cxmbeauty.com
 cxmyal.com
 cxmz.com
@@ -53865,6 +53870,7 @@ davinci.com
 davincidiamonds.com
 davis-seiley.com
 davis.exchange
+davis.info
 davis1.xyz
 davisbuckley.com
 davisbuilders.net
@@ -54534,6 +54540,7 @@ deborahvess.org
 debraboyle.com
 debradelfino.com
 debradev.biz.id
+debradev.web.id
 debran-indian-swords.com
 debrauwadvocaten.online
 debsbluemoon.com
@@ -74421,6 +74428,7 @@ flsb20.com
 flschools.org
 flshirts.xyz
 flshows.com
+flsjr.com
 flskdfrr.com
 flstudio20.com
 flsxnamed.com
@@ -82860,6 +82868,7 @@ go28.com.hk
 go288.com
 go2arizona.info
 go2farm.io.vn
+go2gals.net
 go2myportals.com
 go2sights.online
 go2site.info
@@ -105387,6 +105396,7 @@ juyuncai.com
 juzab.com
 juzcasino.net
 juzfc.us
+juzhen.fun
 juzhong56.com
 juzjani.online
 jv.casino
@@ -112125,6 +112135,7 @@ lanimasaudi.com
 laninna.online
 laninternational.com
 lanipe.com
+lanixus.us
 lanjuecg.com
 lankamail.com
 lankaochii.com
@@ -119913,6 +119924,7 @@ maigw.us
 maihienphucthanh.com
 maiiamfoodsolutions.com
 maiil.pl
+maiil.ru
 maiilscores.com
 maij.ru
 maijaanddan.com
@@ -130316,6 +130328,7 @@ monadi.ml
 monadicact.com
 monadium.net
 monadress.online
+monafric.com
 monagame.club
 monahan.com
 monaito.website
@@ -136833,6 +136846,7 @@ nevertoolate.org.ua
 neverttasd.org.ua
 neverwinteros.com
 neverwype.com
+nevinxu.space
 nevro.fun
 nevsehiralemdar.xyz
 nevyxus.com
@@ -142713,6 +142727,7 @@ old-recipes.com
 old-street.info
 old-town.us
 oldacg.com
+oldaen.net
 oldamz.com
 oldao.com
 oldbt.com
@@ -143551,6 +143566,7 @@ onionc.ru
 onionred.com
 onionyspider.com
 oniqwfiqowifqw.ga
+onirbanbd.com
 onit.com
 onitaps.com
 onitfitness.com
@@ -159856,6 +159872,7 @@ r2cakes.com
 r2cf.com
 r2ginversiones.com
 r2k.ru
+r2mail.edu.pl
 r2mcreation.com
 r2money.io.vn
 r2vw8nlia9goqce.cf
@@ -170350,6 +170367,7 @@ scambaike.com
 scamerahot.info
 scamkoreans.xyz
 scamlantern.me
+scammed.site
 scamorlegit.review
 scamperly.click
 scams.website
@@ -187593,6 +187611,7 @@ temporarymail24.com
 temporarymailaddress.com
 temporeal.site
 temporfkcn.space
+temporomaxmails.ru
 temporommail.com
 temporopmail.com
 tempos.email
@@ -196007,6 +196026,7 @@ tulsaspecialtysales.com
 tulsi-takeaway.com
 tulsisapkota.com
 tulsitakeaway.com
+tulvara.online
 tulven.click
 tulvi.shop
 tulw6ae.ooguy.com
@@ -202492,6 +202512,7 @@ vgatineau.com
 vgatodviadapter.com
 vgb758.com
 vgbs.com
+vge.ru
 vge88.com
 vgegadso.ru
 vgein.com
@@ -202682,6 +202703,7 @@ viblab.today
 vibly.net
 vibrantaltriara.io
 vibrantfaithmilestones.org
+vibrantfun.info
 vibronic.site
 vibupis.cf
 vibupis.ga
@@ -205045,6 +205067,7 @@ vrc777.com
 vrcrenewable.com
 vrcyclingsupplies.com
 vrdhy6.club
+vre12.com
 vreaa.com
 vreagles.com
 vreausacopiez.com
@@ -218295,6 +218318,7 @@ zapzap.video
 zapzap.vision
 zapzapchasty.ru
 zapzapcloud.com
+zapzymail.com
 zaq.asia
 zaq.ne.jp
 zaqlkoj.xyz
@@ -220583,6 +220607,7 @@ zz75.net
 zz7665.com
 zz77.com
 zz777br1.com
+zz7c3a91be2d.dynv6.net
 zz88bcom.com
 zza.biz
 zzag.com
@@ -220591,6 +220616,7 @@ zzcash.ml
 zzeu.us
 zzi.us
 zzjbfwqi.shop
+zzk0.camdvr.org
 zzmail.fr
 zzn.com
 zzom.co.uk

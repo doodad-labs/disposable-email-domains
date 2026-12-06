@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-06T12:54:22.854Z
+# Aggregated blacklist generated on 2026-12-06T21:38:17.516Z
  
 0-00.usa.cc
 0-30-24.com
@@ -20485,6 +20485,7 @@
 918.ninja
 918cai.net
 918cake.com
+918kisslogin.my
 918lott.net
 9190.dung2tb.io.vn
 9191lao.cd
@@ -25748,6 +25749,7 @@ adrspecialty.com
 adry.cloud
 ads24h.top
 ads508link.net
+ads508login.com
 adsacarpetcleaning.com
 adsamex.com
 adsas.com
@@ -34876,6 +34878,7 @@ arjg.saucent.online
 arjikei3cw.mailbo.store
 arjjnbhyil.mailbo.store
 arjugabetcasino.com
+arjugadon.com
 arjuna-web.ru
 arjunamail.ru
 ark-hunter.com
@@ -39798,6 +39801,7 @@ b0wys5bryo.mailbo.store
 b0y0w99iex.mailbo.store
 b0zeebs3b2.mailbo.store
 b0ztmibyjs.mailbo.store
+b1.acmetoy.com
 b101studio.net
 b10pewfv.felixana.cfd
 b10sk.site
@@ -42987,6 +42991,7 @@ bdae9yd27a.mailbo.store
 bdajscwc.or7mbesna.my.id
 bdaov.anonbox.net
 bdas.com
+bdbaji999live.com
 bdbb111.com
 bdbbetbd88.com
 bdbc777apk.com
@@ -51677,6 +51682,7 @@ br6qtmllquoxwa.ga
 br6qtmllquoxwa.gq
 br6qtmllquoxwa.ml
 br6qtmllquoxwa.tk
+br777leo.net
 br7fdx.com
 br7m886zgd.mailbo.store
 br7sm.anonbox.net
@@ -59076,6 +59082,7 @@ cc.healthroutinenail.click
 cc.hel.xo.je
 cc.heyyyyy.html-5.me
 cc.hikehub.click
+cc.holidays2024.com
 cc.hostdaddy.dns.navy
 cc.hostpapa.dynv6.net
 cc.jeannetripplehorn.click
@@ -92993,6 +93000,7 @@ evo.industries
 evo.institute
 evo.legal
 evo.loans
+evo33app.net
 evoaled091h.cf
 evoaled091h.ga
 evoaled091h.gq
@@ -97257,6 +97265,7 @@ fernetecu.lat
 ferngrove.org
 fernhillstudio.store
 fernl.pw
+fernmeadow.info
 fernreach.site
 fernwoodschool.pupils.org
 ferochwilowki.pl
@@ -121920,6 +121929,7 @@ homebilt.com
 homebuildingllc.com
 homebusinesshosting.us
 homecareandhospital.com
+homecircuitryhq.com
 homecleaningreviews.com
 homecoolair.xyz
 homecoolservice.xyz
@@ -124179,6 +124189,7 @@ httpoutmail.cf
 httpqwik.ga
 https.edu.kg
 https.www.shopify.com.sitemap.fpfc.tk
+httpsbg99game.com
 httpsblms.site
 httpsgreenwichmeantime.in
 httpskrwin66kr.com
@@ -127371,6 +127382,8 @@ idsco.us.com
 idsearth.com
 idsee.app
 idsee.org
+idsensasi777.net
+idsgcvip.com
 idshield.maskmy.id
 idsho.com
 idsitusjudi.com
@@ -150390,6 +150403,7 @@ lauraslifelessons.net
 lauratrapp.org
 laurawardcounseling.com
 laurawestlundrealtyinc.com
+laurel-bell.info
 laurelflow.lol
 laurelgrey.org
 laurelmountainmustang.com
@@ -151736,6 +151750,7 @@ leoandassoc.com
 leodenarend.site
 leoel.addy.io
 leoforbaby.ru
+leofuller16.cc
 leoguio.site
 leohlch.com
 leohui.net
@@ -155491,6 +155506,7 @@ lodgetrend.fun
 lodgewast.space
 lodgewood.hk
 lodi291casino.net
+lodi291login.ph
 lodi646bet.info
 lodiapartments.com
 lodibetcasino.net
@@ -157576,6 +157592,7 @@ luckyusaplay.com
 luckyvictims.com
 luckywin777login.com
 luckywincasino.info
+luckywingamedownload.com
 luckywinner.vegas
 luclyvitamin.com
 lucmbkq2bz.mailbo.store
@@ -159228,6 +159245,7 @@ m8ka9b50bu.mailbo.store
 m8kcv8xhxm.mailbo.store
 m8khdwtkbu.mailbo.store
 m8m.co.uk
+m8max.com
 m8mccwc044.mailbo.store
 m8md850su9.mailbo.store
 m8ovfjogvg.mailbo.store
@@ -180964,6 +180982,7 @@ nepnut.com
 neppi.site
 nepro.lat
 neptun-pro.ru
+neptune999login.com
 neptunedyn.com
 neptuneent.com
 neptunet.pl
@@ -186336,6 +186355,7 @@ nustarcasinoapk.com
 nustarcasinoopen.cfd
 nustargames.net
 nustaronlinecasino.net
+nustaronlinecasinologin.net
 nustudiekiezen.online
 nusuk.cloud
 nusy.dropmail.me
@@ -199001,6 +199021,7 @@ ph678casino.net
 ph6899jili.ph
 ph6l.ccpro.click
 ph6xhw.us
+ph772pub.ph
 ph7777ph.ph
 ph777casinoapp.com
 ph7cb.anonbox.net
@@ -221857,6 +221878,7 @@ rwym8ftxm3.mailbo.store
 rx-seer.com
 rx.10mail.xyz
 rx.casino
+rx.collectedevetements.ca
 rx.dred.ru
 rx.emlhub.com
 rx.emltmp.com
@@ -263079,6 +263101,7 @@ v86oe533.luksarcenter.ru
 v87sjog.cse445.com
 v88863.com
 v888casino.com
+v888online.com
 v88d.com
 v88ophjecb.mailbo.store
 v88qyvp3.jdtu8.bual.biz.id
@@ -267556,6 +267579,7 @@ vnau8802.com
 vnbdktv2.ml
 vnbdktv2.tk
 vnbongda.org
+vnbty6139.com
 vnbv4xjhw7.mailbo.store
 vnbynkmlsy.mailbo.store
 vncctv.info

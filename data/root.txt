@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-08T04:48:55.854Z
+# Aggregated blacklist generated on 2026-12-08T17:43:00.169Z
  
 0-30-24.com
 0-attorney.com
@@ -14965,6 +14965,7 @@ afuyo.com
 afwira.cf
 afwira.ml
 afwira.tk
+afylen.web.id
 afyonalisveris.xyz
 afyonbilgisayar.xyz
 afyonbilgisayarci.xyz
@@ -59965,6 +59966,7 @@ doublemail.com
 doublemail.de
 doublemoda.com
 doubleoaction.com
+doublerconstructionllc.net
 doubleroseranch.net
 doublescanner.com
 doubletale.com
@@ -124208,6 +124210,7 @@ marutv.site
 marutv7.fun
 marutv8.fun
 marutv9.fun
+maruxmail.web.id
 marvelcomicssupers.online
 marvelfight.cc
 marvelo.xyz

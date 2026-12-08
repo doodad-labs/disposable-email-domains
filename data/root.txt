@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-07T14:42:35.356Z
+# Aggregated blacklist generated on 2026-12-08T04:48:55.854Z
  
 0-30-24.com
 0-attorney.com
@@ -20922,6 +20922,7 @@ apogeeropeaccess.com
 apogeotaml.ru
 apogeotmail.ru
 apohsu.fun
+apohu.com
 apoimail.com
 apoimail.net
 apokloj.site
@@ -41202,6 +41203,7 @@ cataract-instruments.com
 cataratafortuna.com
 catastropfml.com
 catastrophes.info
+catastrophically.online
 catatanrofanti.com
 cataumetclubcamp.com
 catawesomebooks.site
@@ -49631,6 +49633,7 @@ costatop.xyz
 costco.tel
 costcompared.com
 costcotravel.click
+costcrown.com
 costello-ins.com
 costellocre.com
 costhewca.cf
@@ -67656,6 +67659,7 @@ erthypolfsjfd.com
 erti.com
 erti.de
 ertilenvire.online
+ertinc.com
 ertki.online
 ertpliveslot.com
 ertrterwe.com
@@ -78592,6 +78596,7 @@ gamehay88.net
 gameistanpkr.info
 gamekingparlour.com
 gameloli.com
+gamelug.com
 gamemacao.site
 gamemaiil.com
 gamemail.my.id
@@ -87091,6 +87096,7 @@ haiok.cf
 haioulaowu.com
 haiqwmail.top
 hair-band.com
+hair-deals.com
 hair-shoponline.info
 hair-stylestrends.com
 hair286.ga
@@ -109418,6 +109424,7 @@ knw4maauci3njqa.cf
 knw4maauci3njqa.gq
 knw4maauci3njqa.ml
 knw4maauci3njqa.tk
+knyda.com
 knymue.xyz
 knzora.com
 knzp.com
@@ -110003,6 +110010,7 @@ kosam.tech
 kosamail.lol
 kosamak.fun
 kosamakkk.website
+kosave.com
 kosay10.tk
 kosay11.tk
 kosay12.tk
@@ -110520,6 +110528,7 @@ krtjrzdt1cg2br.ml
 krtjrzdt1cg2br.tk
 krtwincasino.com
 kruanvizx.com
+kruat.com
 kruay.com
 krudt.dk
 krugerreserve.com
@@ -112484,6 +112493,7 @@ larsonfamilytree.com
 larsontoubro.com
 larsrindsig.dk
 larsylab.org
+larveelio.fr
 larvikgs.no
 lary-lcc.click
 larykennedy.com
@@ -129085,6 +129095,7 @@ mitraprem.site
 mitrasbo.com
 mitraweb.net
 mitretek.info
+mitsibishi.com
 mitssupppsych.cf
 mitssupppsych.ga
 mitssupppsych.gq
@@ -194087,6 +194098,7 @@ tpsdq0kdwnnk5qhsh.tk
 tpseaot.com
 tpsoftwaresolutions.com
 tpte.org
+tpteams23.id.vn
 tptravel.co.uk
 tptxiz.us
 tpwlb.com
@@ -209223,6 +209235,7 @@ willosel.gq
 willosel.ml
 willosel.tk
 willoughbyengineering.com
+willow-bridge68.org
 willowbendco.shop
 willowbrookcc.org
 willowclothing.shop

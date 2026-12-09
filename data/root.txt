@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-08T17:43:00.169Z
+# Aggregated blacklist generated on 2026-12-09T03:16:08.593Z
  
 0-30-24.com
 0-attorney.com
@@ -11708,6 +11708,7 @@
 a--i.top
 a-1.site
 a-action.ru
+a-ay.com
 a-b.co.za
 a-bc.net
 a-cmotors.ru
@@ -24668,6 +24669,7 @@ avancediffusion.com
 avanganihotelcannes.com
 avangard-kapital.ru
 avangard.ru.com
+avaniperfume.com
 avanko.com
 avantageexpress.ca
 avantbazaar.com
@@ -58669,6 +58671,7 @@ dmm-corifp.online
 dmm.pp.ua
 dmmail.store
 dmmhosting.co.uk
+dmmxs.com
 dmnservtrcksrvr.xyz
 dmnwnkanj.shop
 dmo3.club
@@ -78923,6 +78926,7 @@ gardengift.info
 gardeningleave.ru
 gardeningtips.shop
 gardeniom.com
+gardennotebook.ca
 gardenonsite.com
 gardenpavingonline.net
 gardenroomsanctuary.co.uk
@@ -93517,6 +93521,7 @@ httpsgreenwichmeantime.in
 httpskrwin66kr.com
 httpsngbetbiga.ng
 httpsouq-dot.com
+httpsph635ph.ph
 httpsu.com
 httpsvnm88thethao.com
 httpswigsgoldtouchstore.net
@@ -126031,6 +126036,7 @@ meethelps.click
 meethelps.site
 meethornygirls.top
 meetime.my.id
+meetincome.com
 meetingid.web.id
 meetingmall.com
 meetingpoint-point.com
@@ -133147,6 +133153,7 @@ mxbing.com
 mxblackgoldcasino.com
 mxcasino777.com.mx
 mxcasinovip.com
+mxcatrinabet.com
 mxcdd.com
 mxclip.com
 mxco777casino.net
@@ -139643,6 +139650,7 @@ norseforce.com
 norskcasinoanmeldelse.com
 norskcasinotest.com
 norsknettmuseum.no
+norsoanta183.ca
 norstil.com
 nortedecorrientes.com
 nortessmail.com
@@ -197767,6 +197775,7 @@ ucemail.com
 ucfcn.net
 ucfz1d.us
 ucgbc.org
+uchan.lat
 uchasim.shop
 uchastiesro.xyz
 uchi-pdd-bystro.ru

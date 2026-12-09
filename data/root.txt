@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-09T03:16:08.593Z
+# Aggregated blacklist generated on 2026-12-09T17:39:09.002Z
  
 0-30-24.com
 0-attorney.com
@@ -201183,6 +201183,7 @@ vachwu.com
 vackmail.com
 vaclavkeil.cz
 vacly.click
+vacly.xyz
 vacmotorsport.com
 vaconoamerica.com
 vacpocket.com

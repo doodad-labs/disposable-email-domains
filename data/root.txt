@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-11T01:07:47.670Z
+# Aggregated blacklist generated on 2026-12-11T17:40:42.009Z
  
 0-30-24.com
 0-attorney.com
@@ -191645,6 +191645,7 @@ timeliberate.com
 timelytrims.com
 timemagazineindia.com
 timenetwork.online
+timeout1ms.boats
 timepad.com
 timepod.net
 timeroom.biz

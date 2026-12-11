@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-11T01:07:47.670Z
+# Aggregated blacklist generated on 2026-12-11T17:40:42.009Z
  
 0-00.usa.cc
 0-30-24.com
@@ -126460,6 +126460,7 @@ i9o1s57l.kavmre230.biz.id
 i9pfmypk4x.mailbo.store
 i9q69smlnz.mailbo.store
 i9rkgm.us
+i9rxzz.tmpmail.net
 i9startup.com
 i9ujqmzzhd.mailbo.store
 i9vscku1rx.mailbo.store
@@ -163816,6 +163817,7 @@ mailus.fliplabs.click
 mailus.ga
 mailus.gambolhq.click
 mailus.getsome.click
+mailus.holidayinnlabs.click
 mailus.meetwisetransfer.click
 mailus.ninjatransfers.click
 mailus.quickreply.click
@@ -184108,6 +184110,7 @@ nl-205.xyz
 nl.edu.pl
 nl.szucsati.net
 nl18dwqron.mailbo.store
+nl2fkh.disbox.org
 nl3auxd3wq.mailbo.store
 nl7ib2oiq2.mailbo.store
 nl7le7exls.mailbo.store
@@ -250542,6 +250545,7 @@ timeliberate.com
 timelytrims.com
 timemagazineindia.com
 timenetwork.online
+timeout1ms.boats
 timepad.com
 timepod.net
 timeroom.biz

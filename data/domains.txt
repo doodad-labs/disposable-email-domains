@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-11T17:40:42.009Z
+# Aggregated blacklist generated on 2026-12-12T09:10:38.835Z
  
 0-00.usa.cc
 0-30-24.com
@@ -40279,6 +40279,7 @@ b6xufbtfpqco.gq
 b6xufbtfpqco.ml
 b6xufbtfpqco.tk
 b6y7mvk.saucent.online
+b6yql.anonbox.net
 b6yule.biz
 b6zel.anonbox.net
 b6zui.anonbox.net
@@ -67610,6 +67611,7 @@ contact.anniversaryly.click
 contact.biz.st
 contact.braverli.com
 contact.carenmiosga.click
+contact.celebrationapp.org
 contact.costcotravel.click
 contact.cruisehub.click
 contact.edus.edu.pl
@@ -119002,6 +119004,7 @@ hello.gatewayrealestate.click
 hello.getanswer.click
 hello.hexagonaldrawings.com
 hello.hikehub.click
+hello.holidayinnlabs.click
 hello.hu
 hello.kuromee.store
 hello.labubutoymkt.site
@@ -250546,6 +250549,7 @@ timelytrims.com
 timemagazineindia.com
 timenetwork.online
 timeout1ms.boats
+timeout1ms.xyz
 timepad.com
 timepod.net
 timeroom.biz
@@ -251267,6 +251271,7 @@ tk.pe
 tk0gowh78o.mailbo.store
 tk0oostv978o.denqoz230.biz.id
 tk218.com
+tk2fbi.tmpmail.org
 tk3od4c3sr1feq.cf
 tk3od4c3sr1feq.ga
 tk3od4c3sr1feq.gq

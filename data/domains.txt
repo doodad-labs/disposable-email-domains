@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-12T09:10:38.835Z
+# Aggregated blacklist generated on 2026-12-13T01:48:41.864Z
  
 0-00.usa.cc
 0-30-24.com
@@ -134889,6 +134889,7 @@ j6dg.cse445.com
 j6duwj1r.or7mbesna.my.id
 j6ev3l.space
 j6gpvz.us
+j6hxn.anonbox.net
 j6iclax447.mailbo.store
 j6iqflb6.auliot.my.id
 j6jyxun2.zwls.bokydkjz.my.id
@@ -217461,6 +217462,7 @@ rewardened.com
 rewardenny.com
 rewardents.com
 rewardsforjustice.org
+rewardsnow.net
 rewardsradar.net
 rewas-app-lex.com
 rewas54.xyz
@@ -227332,6 +227334,7 @@ seigaterc.gq
 seigaterc.ml
 seigaterc.tk
 seiji.ga
+seikan.lat
 seikki.com
 seikopoker.com
 seila.pt
@@ -235056,6 +235059,7 @@ solution.turnonly.click
 solution.usewisetransfer.click
 solution.wisetransfer.click
 solution4u.com
+solutions.dayoff.click
 solutions.fliplabs.click
 solutions.getcruise.click
 solutions.getflip.click
@@ -250549,6 +250553,7 @@ timelytrims.com
 timemagazineindia.com
 timenetwork.online
 timeout1ms.boats
+timeout1ms.buzz
 timeout1ms.xyz
 timepad.com
 timepod.net
@@ -273011,6 +273016,7 @@ weknowyourdogs.co.uk
 weksj.online
 wel.spymail.one
 wel0ehud8o.mailbo.store
+wel0y5.disbox.org
 welaclean.com
 welake.site
 welcome2019.club

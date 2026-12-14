@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-13T15:33:54.914Z
+# Aggregated blacklist generated on 2026-12-14T06:04:58.406Z
  
 0-30-24.com
 0-attorney.com
@@ -27539,6 +27539,7 @@ barbecueliquidators.com
 barbees.net
 barberia.com
 barberinhills.info
+barbermapalus.asia
 barbet.lat
 barbiedreamhouse.club
 barbieoyungamesoyna.com
@@ -35318,6 +35319,7 @@ botkinalop.tk
 botmail.store
 botmetro.com
 botnet.my.id
+botocx.ru
 botox-central.com
 botox.life
 botoxmontreal.clinic
@@ -45847,6 +45849,7 @@ cleanyourairvents.com
 cleanyourmail.net
 cleanzieofficial.online
 clear-code.ru
+clear-harborview759.org
 clear-superiorvision.online
 clear23.rest
 clear2join.com
@@ -46540,6 +46543,7 @@ clout.wiki
 cloutlet-vips.com
 clovendo.com
 clover-limerick.com
+clover-point.uk
 cloverdelights.com
 cloverdelldesign.com
 clovergy.co
@@ -97459,6 +97463,7 @@ inboxhub.se
 inboxify.me
 inboxin.email
 inboxinity.com
+inboxjar.net
 inboxkitten.com
 inboxku.site
 inboxlabs.io
@@ -97476,6 +97481,7 @@ inboxmails.net
 inboxmasters.com
 inboxmatt.com
 inboxmaxmax.top
+inboxmeadow.space
 inboxnow.ru
 inboxnow.store
 inboxnuvia.com
@@ -97486,6 +97492,7 @@ inboxpro247.click
 inboxproxy.com
 inboxrapid.cfd
 inboxrefresh.com
+inboxridgepost.website
 inboxs.me
 inboxsetup.com
 inboxshield.net
@@ -112465,6 +112472,7 @@ lanimasaudi.com
 laninna.online
 laninternational.com
 lanipe.com
+laniva.ca
 lanixus.us
 lanjuecg.com
 lankamail.com
@@ -114327,9 +114335,11 @@ letterfew.online
 letterflat.com
 letterguard.net
 letterhaven.net
+letterhavenmail.space
 letterio.info
 letterly.click
 lettermania.site
+letterpinepost.space
 letterprotect.com
 letterprotect.net
 lettersboxmail.com
@@ -151744,6 +151754,7 @@ pindush.click
 pindush.net
 pine-and-onyx.xyz
 pine-path.net
+pine-quilt.org
 pineapple-berry.pro
 pineappleconsultoria.com
 pineappledisco.com
@@ -155519,6 +155530,7 @@ president.institute
 president.support
 presidentberniecoin.com
 presidentbidencoin.com
+presidentialwire.com
 presidentoto.com
 presidentvisit.buzz
 presinnil.cf
@@ -174214,6 +174226,7 @@ shearerpain.com
 shebabu.site
 shebhyy.com
 sheboyganbaseball.org
+shectakov.ru
 shedik2.tk
 shedmade.com
 shedoesntloveyouanymore.com
@@ -183361,6 +183374,7 @@ summitgg.com
 summitmarketingpros.com
 summitmedbill.com
 summitmedweb.com
+summitmill.xyz
 summitofentrepreneurship.com
 summitofresources.com
 summitoftruth.com

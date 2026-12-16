@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-15T04:31:18.495Z
+# Aggregated blacklist generated on 2026-12-16T01:56:01.673Z
  
 0-30-24.com
 0-attorney.com
@@ -6635,6 +6635,7 @@
 508gmail.com
 509journey.com
 509trailers.com
+50acafca.shop
 50betapp.net
 50betcasino.net
 50c0bnui7wh.cf
@@ -17673,6 +17674,7 @@ allmailserver.com
 allmarkshare.info
 allmax.team
 allmelbet.com
+allmenpo.com
 allmetrotax.com
 allminsk.info
 allmmogames.com
@@ -22009,6 +22011,7 @@ arkadacasinopay.ru
 arkadacasinowin.ru
 arkadash.co.uk
 arkadaslots-deposit.top
+arkade-evoke.homes
 arkafort.app
 arkafort.org
 arkafortdatacenter.com
@@ -22030,6 +22033,7 @@ arkansasschw.com
 arkansasvalentine.com
 arkanzas-nedv.ru
 arkas.site
+arkasa.lat
 arkatech.ml
 arkehr.info
 arkemkemer.com
@@ -34411,6 +34415,7 @@ boian.ru
 boiaxamf.in
 boibumbabots.online
 boicau.com
+boieloris.com
 boight.com
 boigroup.ga
 boiho.com
@@ -36509,6 +36514,7 @@ bromolla.com
 bromtedlicyc.xyz
 bronaotdyhe.site
 bronchommail.com
+bronchusmail.ru
 broncomower.xyz
 brondino.fr
 bronews.ru
@@ -39145,6 +39151,7 @@ caere.it
 caerwyn.com
 caesalfml.ru
 caesalpiml.ru
+caesareamail.ru
 caewite.cf
 caewite.ga
 caewite.gq
@@ -47808,6 +47815,7 @@ collegemail.com
 collegeofpublicspeaking.com
 collegepolos.com
 colleges.cd
+collegesport.net
 collegestationbaseball.com
 collegetester.com
 collegevs.edu.pl
@@ -48339,6 +48347,7 @@ comparteinformacion.com.ar
 comparthe.site
 compartirhosting.com
 compartmersmail.ru
+compasarik.site
 compasnac.com
 compass4x.asia
 compassbiz.com
@@ -50133,6 +50142,7 @@ coyajuegocasino.co
 coylemorris.com
 coylevarland.com
 coyotebio-usa.com
+coyotebytes.org
 coyotecarz.com
 coystigis.cf
 coystigis.ga
@@ -64605,6 +64615,7 @@ eintagsmail.de
 einuc.com
 einweg-email.com
 einzieg.site
+eio.com.tr
 eiodj.com
 eircjj.com
 eireet.site
@@ -81475,6 +81486,7 @@ giaminhgmc.top
 giaminhmmo.top
 gianes.com
 giangcho2000.asia
+giangelen.store
 giangholang.xyz
 giangtiemruoi.tech
 gianmendez.com
@@ -88073,6 +88085,7 @@ hantem.bid
 hanukaonh.com
 hanul.com
 hanungofficial.club
+hanxthvy.my.id
 hanxue.com
 hanyang.college
 hanymail.com
@@ -88832,6 +88845,7 @@ haydigiy.com
 haydonschool.com
 haydoo.com
 haydplamz.shop
+haygi.com
 haygien.com
 hayirlieller.ong
 haylo.network
@@ -94247,6 +94261,7 @@ humantypes.com
 humanwrittensoftware.com
 humanzty.com
 humayounmussawar.com
+humayundental.com
 humble.digital
 humblebee.ru
 humbleciviccenter.net
@@ -98301,6 +98316,7 @@ infinityhealthva.com
 infinitysafe.com.br
 infinityvapelab.com
 infinitywarfull.org
+infinitywebsol.com
 infinstor.com
 infis.net.ru
 infissipuddu.com
@@ -104462,6 +104478,7 @@ joejoe.tk
 joeknobbeproductions.com
 joelehn.com
 joelfreeman.com
+joelkelly.com
 joelonsoftware.com
 joelpet.com
 joelstahre.com
@@ -105287,6 +105304,7 @@ jsctaynguyen.net
 jscustomplumbing.com
 jsd.pp.ua
 jsdbxd.com
+jsdcncparts.com
 jsdginfo.com
 jsdwqz.site
 jsellsvfx.com
@@ -105321,6 +105339,7 @@ jsonlark.me
 jsonmender.me
 jsonp.ro
 jsonsinnovations.net
+jsontoexcel.net
 jspm.me
 jspvm.com
 jsqcz.com
@@ -109504,6 +109523,7 @@ klabuk.pl
 klaky.net
 klammlose.org
 klamoyacasino.com
+klanberg.com.tr
 klanze.com
 klapinetti.biz
 klapomzkc.cfd
@@ -113014,6 +113034,7 @@ lasdunsti.ga
 lasdunsti.ml
 lasdunsti.tk
 laser-dental.com
+laser-removal-of-papillomas.ru
 laser88.com
 laserbet.com.au
 lasercalibration.ru
@@ -114302,6 +114323,7 @@ lenpitchna.tk
 lenprayoga2653.ml
 lenprom.ru
 lenputrima5494.cf
+lenriero.info
 lensbuffs.info
 lenscleaningbrush.us
 lenscleaningbrushes.biz
@@ -118847,6 +118869,7 @@ lsxprelk6ixr.tk
 lsygxh.com
 lsylgw.com
 lsylzcym.com
+lsyx.cc
 lsyx.eu.org
 lsyx.me
 lsyx.xyz
@@ -135889,6 +135912,7 @@ napkinfolding.club
 naplesmanatees.com
 naplesmedspa.com
 naplesnews.net
+naplessmail.com
 napmails.com
 napmails.online
 napmails.xyz
@@ -138748,6 +138772,7 @@ nicenewbook.site
 nicenewfile.site
 nicenewfiles.site
 nicenewstuff.site
+nicepl.com
 nicerack.icu
 nicerams.info
 nicerobot.org
@@ -141947,6 +141972,7 @@ oakcanvas.fr
 oakdusk.cyou
 oakenfieldservices.com
 oakenfreach.info
+oakenthistle.nl
 oakfiling.com
 oakfirepizzeria.com
 oakgrovegolf.com
@@ -143680,6 +143706,7 @@ oliveoiltimes.org
 oliveoilvoice.com
 oliveoilweek.org
 olivepizza.net
+olivequarryloft.nl
 olivera.pics
 oliverai.fun
 olivereef.cyou
@@ -152557,6 +152584,7 @@ pixoledge.net
 pixonet.pl
 pixoraa.my.id
 pixtest.net
+pixy.casa
 pixymix.com
 piyahkc.xyz
 piyamipi.site
@@ -155330,6 +155358,7 @@ ppslot.info
 ppst4.com
 ppstat.ru
 pptanimation.com
+pptranger.net
 pptrvv.com
 pptv.lol
 ppuzavod.ru
@@ -172970,6 +172999,7 @@ selowhellboy.ga
 selowhellboy.gq
 selowhellboy.ml
 selqor.site
+selriluen.net
 selro.xyz
 selrox.site
 selserv.com
@@ -173548,6 +173578,7 @@ serbe.online
 serbet.ru
 serbia.edu.rs
 serbian-nedv.ru
+sercamiente89.org
 serci.app
 serdin.site
 serea.shop
@@ -179142,6 +179173,7 @@ sollutiongpt.app
 sollutiongpt.live
 solmics-usa.com
 solminers.cloud
+solmoonke.xyz
 solnascentepapeis.com.br
 solnetwork.cloud
 solnrg.com
@@ -186226,6 +186258,7 @@ taiworealestate.com
 taix8.fun
 taixiu88.com
 taiyocoin.org
+taiyouden-stage.com
 taj99exch.net
 tajba.com
 tajcatering.com
@@ -188111,6 +188144,7 @@ tekneden.net
 teknemotortamiri.com
 teknik.dk
 teknikmerkezhatti.com
+tekniksatmetal.com
 teknikservisglobal.xyz
 teknikumw.ac.id
 teknoaiglobal.com
@@ -196272,6 +196306,7 @@ triumphworldschool.online
 triumphworldschools.com
 triumphworldschools.online
 triunemasteryinstitute.com
+trivalabs.dev
 trivecgroup.se
 trivei.com
 trivia.net
@@ -204162,6 +204197,7 @@ videocysmedia.com
 videodailytung1.xyz
 videodig.tk
 videodr.us
+videoediting-help.com
 videoeditors.org
 videofilling.ru
 videofix.biz.id
@@ -218920,6 +218956,7 @@ ytoof.app
 ytownhub.sbs
 ytparks.net
 ytpayy.com
+ytplasticmachine.com
 ytpremium.store
 ytpza.space
 ytpzcsf.site

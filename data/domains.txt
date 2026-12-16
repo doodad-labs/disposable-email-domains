@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-16T01:56:01.673Z
+# Aggregated blacklist generated on 2026-12-16T13:13:08.533Z
  
 0-00.usa.cc
 0-30-24.com
@@ -2088,6 +2088,7 @@
 100vokalistov.ru
 100xbet.com
 100xbit.com
+100yen.org
 101.ca
 101.slmail.me
 10100.ml
@@ -6885,6 +6886,7 @@
 2jbetdownload.com
 2jbr3vghz9.mailbo.store
 2jckh7.info
+2jgaojxu.mailosaur.net
 2jgpbpab.asikmania.asia
 2jhbjmyx2s.mailbo.store
 2jilicasino.com
@@ -22387,6 +22389,7 @@ a.b.c.emlpro.com
 a.b.c.emltmp.com
 a.b.c.laste.ml
 a.b.c.netmail.tk
+a.b.mailinator.com
 a.bagher.me
 a.barbiedreamhouse.club
 a.bdnets.com
@@ -23729,6 +23732,7 @@ abe.chola.my.id
 abe.norexa.biz.id
 abe2.tempdukviet.site
 abe9.tempdukviet.site
+abecekut.com
 abecmalis.com
 abed.ll47.net
 abednegocoffee.org
@@ -44388,6 +44392,7 @@ benshelf.com
 bensinstantloans.co.uk
 bensleycreative.com
 bensman.silkbeachtowels.com
+benson.cashforyou.store
 bensoncasino.net
 bensonrogers.top
 bensullivan.au
@@ -48288,6 +48293,7 @@ bkm.ru
 bkm43.com
 bkmgabgkf2.mailbo.store
 bkmjxser8b.mailbo.store
+bknodor.com
 bknugywge.shop
 bko.kr
 bkoat5zk.menlu.cfd
@@ -64113,6 +64119,7 @@ claritance.xyz
 clarized.com
 clark-college.cf
 clark.magicalmushroommeadow.site
+clark.textpulse.store
 clarkberg.org
 clarkconstructionservice.com
 clarkcountyhealthdept.org
@@ -69056,6 +69063,7 @@ covscynsew.mailbo.store
 covteh37.ru
 covzoetnzz.mailbo.store
 cowabungamail.com
+cowan-walker.bemybestie.space
 cowaramupwines.com
 cowavewifi.com
 cowavewifi.net
@@ -69217,6 +69225,7 @@ cphfaucet.com
 cphoneos.com
 cphuonghn.info
 cphztogtmi.mailbo.store
+cpi.uk
 cpib.email
 cpiglobalcro.com
 cpitasia.com
@@ -73873,6 +73882,7 @@ darkingcoffee.com
 darkinventory.com
 darkleafdesign.com
 darklenta.online
+darklotus.xyz
 darkmarket.live
 darkmoon.anonaddy.com
 darknessinwhite.com
@@ -83559,6 +83569,7 @@ dues.dev
 duetube.com
 duf.com
 duf5boff.paneq.cfd
+dufa.my.id
 dufeed.com
 duffielddesmariasa.w.pe
 duffy.cd
@@ -88578,6 +88589,7 @@ elliott.st
 elliott55.store
 ellipstore.com
 ellipticalmedia.com
+ellis-simpson.rusticsunsetvista.site
 ellis148.store
 ellisluke.online
 ellisoniic.com
@@ -101928,6 +101940,7 @@ fowlerwainwright.com
 fowre.com
 fowv7nuy.xebo.neroba28.lat
 fowzilla.ru
+fox-roth.bloghelpjob.autos
 fox-series.com
 fox-skin.fun
 fox01fmvdz.mailbo.store
@@ -118541,6 +118554,7 @@ hcnxmvdo.shop
 hcoupledp.com
 hcpmailvn1.live
 hcpsouddzv.mailbo.store
+hcqzj.com
 hcs27mqj7j.mailbo.store
 hcsdoh.com
 hcsmjao6si.mailbo.store
@@ -146601,6 +146615,7 @@ kobietaidom.pl
 kobisaanakuntulya.igg.biz
 kobo.apple.com
 kobold.org
+kobon2.xyz.ci
 koboywin.com
 kobp4kmqo2.mailbo.store
 kobrandly.com
@@ -147031,6 +147046,7 @@ konyalimsesli.xyz
 konyaliservis.xyz
 konyawa.xyz
 konyot89.igg.biz
+koo-ao.com
 kooaxwlal.shop
 koochmail.info
 koodidojo.com
@@ -156907,6 +156923,7 @@ lorrainerasmussen.com
 lorran32.shop
 lorran44.shop
 lorran52.shop
+lorran57.shop
 lorran63.shop
 lorran64.shop
 lorran83.shop
@@ -165059,6 +165076,7 @@ manchzhury.ru
 mancil.anonaddy.com
 mancil.com
 mancity.net
+mancoprosthetics.com
 manda.li
 mandalabet.net
 mandalajp.net
@@ -177525,6 +177543,7 @@ mxstakecasino.com
 mxsujlw2.igg.biz
 mxsxyfcyyclvip1668.com
 mxsyzty2.igg.biz
+mxt.ru
 mxt4emi2.igg.biz
 mxt5idp2.igg.biz
 mxt96iz2.igg.biz
@@ -183868,6 +183887,7 @@ nidomeed.tk
 nidsl6c4.ztei.brolygod.me
 nidvijpravo.xyz
 nie-podam.pl
+nie-tech.com
 nie7inwpnp.mailbo.store
 nieb.com
 niecan1.com
@@ -185514,6 +185534,7 @@ nontmita.tk
 nonton389.com
 nontona.com
 nontonbareng.org
+nontonkuys.shop
 nontransient.best
 nonudle.net
 nonuserans.rest
@@ -215580,6 +215601,7 @@ realistiskamassagestavar.se
 realit.co.in
 reality-concept.club
 reality.mailbo.store
+realityreal.online
 realityshowtees.com
 realitysmex.com
 realize.edu.pl
@@ -225393,6 +225415,7 @@ sandmassage.site
 sandmassage.xyz
 sandoronyn.com
 sandot.net
+sandoval-cruz.businessforeveryone.online
 sandoworks.com
 sandra-ortega-mera.info
 sandra2024.site
@@ -232831,6 +232854,7 @@ skeetlog.com
 skefdtnott.mailbo.store
 skeleton.us
 skeletoncoastnationalpark.com
+skeletoni.website
 skellbox.ru
 skelta.com
 skem.tk
@@ -238442,6 +238466,7 @@ stackleds.com
 stackmail.online
 stackmint.click
 stacknexa.store
+stackodyssey.com
 stackomatic.com
 stackparts.com
 stackrcasino.com
@@ -240234,6 +240259,7 @@ stroypolicy.com
 stroysfera.com
 stroytehn.com
 stroytell.ru
+strptk.cloud
 strqobryjq.mailbo.store
 strrd.com
 strshcola34.ru
@@ -243758,6 +243784,7 @@ t79g.dung2tb.io.vn
 t7ara31wnj.mailbo.store
 t7ednptbuz.mailbo.store
 t7fa.com
+t7k2m9.mailinator.com
 t7n0.minhaishop.click
 t7n2.autokey247.com
 t7nche35.relone28.buzz
@@ -247103,6 +247130,7 @@ tempmail.it
 tempmail.j78.org
 tempmail.la
 tempmail.lat
+tempmail.lol
 tempmail.my
 tempmail.net
 tempmail.ninja
@@ -268082,6 +268110,7 @@ virtual-generations.com
 virtual-hipster.com
 virtual-mail.net
 virtual-trader.com
+virtual.mixh.jp
 virtual2r.com
 virtualalt.net
 virtualdepot.store
@@ -273887,6 +273916,7 @@ welgati.gq
 welgati.ml
 welgati.tk
 welhid.anonaddy.com
+welib.lat
 welikecookies.com
 weliverz.com
 well-well.xyz
@@ -282994,6 +283024,7 @@ xrbsgv.us
 xrc5n61hs2.mailbo.store
 xrcq.dung2tb.io.vn
 xrdk9suf.cse445.com
+xrealitygateway.com
 xrebt.icu
 xrecruit.online
 xredb.com
@@ -291570,6 +291601,7 @@ zimerster.site
 zimf.hair
 zimlorth.cfd
 zimmermail.info
+zimmerman.craftycastlecreations.cyou
 zimmermann-foto.com
 zimok.shop
 zimonas.site

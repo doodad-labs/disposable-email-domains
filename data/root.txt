@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-16T01:56:01.673Z
+# Aggregated blacklist generated on 2026-12-16T13:13:08.533Z
  
 0-30-24.com
 0-attorney.com
@@ -905,6 +905,7 @@
 100vokalistov.ru
 100xbet.com
 100xbit.com
+100yen.org
 101.ca
 10100.ml
 101027.xyz
@@ -32852,6 +32853,7 @@ bklynofficial.com
 bklynskyway.com
 bkm.ru
 bkm43.com
+bknodor.com
 bknugywge.shop
 bko.kr
 bkpmht.fun
@@ -37725,6 +37727,7 @@ businesselite.site
 businessessay.online
 businessfinancetutorial.com
 businessfindernearme.com
+businessforeveryone.online
 businessforeveryone.space
 businessfundingsol.com
 businessfundsfast.pro
@@ -40904,6 +40907,7 @@ cashflow35.com
 cashflowcasino.com
 cashforhouseskc.com
 cashforjunkcarsmanhattan.info
+cashforyou.store
 cashhloanss.com
 cashierdecinema.com
 cashin.store
@@ -50208,6 +50212,7 @@ cphbusiness.com
 cphfaucet.com
 cphoneos.com
 cphuonghn.info
+cpi.uk
 cpib.email
 cpiglobalcro.com
 cpitasia.com
@@ -53727,6 +53732,7 @@ darkingcoffee.com
 darkinventory.com
 darkleafdesign.com
 darklenta.online
+darklotus.xyz
 darkmarket.live
 darkmesa.net
 darknessinwhite.com
@@ -61773,6 +61779,7 @@ duenh.com
 dues.dev
 duetube.com
 duf.com
+dufa.my.id
 dufeed.com
 duffy.cd
 dufmk.icu
@@ -89041,6 +89048,7 @@ hcmvbg.site
 hcnxmvdo.shop
 hcoupledp.com
 hcpmailvn1.live
+hcqzj.com
 hcsdoh.com
 hcuglasgow.com
 hcuz.com
@@ -110339,6 +110347,7 @@ konyakarataylisesi.com
 konyalimsesli.xyz
 konyaliservis.xyz
 konyawa.xyz
+koo-ao.com
 kooaxwlal.shop
 koochmail.info
 koodidojo.com
@@ -118034,6 +118043,7 @@ lorrainerasmussen.com
 lorran32.shop
 lorran44.shop
 lorran52.shop
+lorran57.shop
 lorran63.shop
 lorran64.shop
 lorran83.shop
@@ -123679,6 +123689,7 @@ manchesterlandsurveying.com
 manchzhury.ru
 mancil.com
 mancity.net
+mancoprosthetics.com
 manda.li
 mandalabet.net
 mandalajp.net
@@ -129779,6 +129790,7 @@ mixemad.site
 mixfe.com
 mixflosay.org.ua
 mixgame110.online
+mixh.jp
 mixhd.xyz
 mixi.gq
 mixinghphw.com
@@ -133809,6 +133821,7 @@ mxsolcasino.com
 mxspingmx.com
 mxstakecasino.com
 mxsxyfcyyclvip1668.com
+mxt.ru
 mxv1bv.us
 mxvia.com
 mxwincasino.com
@@ -138887,6 +138900,7 @@ nidomeed.ml
 nidomeed.tk
 nidvijpravo.xyz
 nie-podam.pl
+nie-tech.com
 nieb.com
 niecan1.com
 niechlorpe.cf
@@ -140119,6 +140133,7 @@ nontmita.tk
 nonton389.com
 nontona.com
 nontonbareng.org
+nontonkuys.shop
 nontransient.best
 nonudle.net
 nonuserans.rest
@@ -162725,6 +162740,7 @@ realinvites.com
 realistiskamassagestavar.se
 realit.co.in
 reality-concept.club
+realityreal.online
 realityshowtees.com
 realitysmex.com
 realize.edu.pl
@@ -168620,6 +168636,7 @@ rustetoone.icu
 rusticcel.com
 rusticdecorstuff.com
 rusticeleganceliving.com
+rusticsunsetvista.site
 rustoya.ru
 rustracker.site
 rustright.site
@@ -176996,6 +177013,7 @@ skeet.software
 skeetlog.com
 skeleton.us
 skeletoncoastnationalpark.com
+skeletoni.website
 skellbox.ru
 skelta.com
 skem.tk
@@ -181465,6 +181483,7 @@ stackleds.com
 stackmail.online
 stackmint.click
 stacknexa.store
+stackodyssey.com
 stackomatic.com
 stackparts.com
 stackrcasino.com
@@ -183140,6 +183159,7 @@ stroypolicy.com
 stroysfera.com
 stroytehn.com
 stroytell.ru
+strptk.cloud
 strrd.com
 strshcola34.ru
 strtv.tk
@@ -188649,6 +188669,7 @@ tempmail.is
 tempmail.it
 tempmail.la
 tempmail.lat
+tempmail.lol
 tempmail.my
 tempmail.net
 tempmail.ninja
@@ -209092,6 +209113,7 @@ welgati.ga
 welgati.gq
 welgati.ml
 welgati.tk
+welib.lat
 welikecookies.com
 weliverz.com
 well-well.xyz
@@ -215446,6 +215468,7 @@ xr3.elk.pl
 xrap.de
 xraybase.com
 xrbsgv.us
+xrealitygateway.com
 xrebt.icu
 xrecruit.online
 xredb.com
@@ -216142,6 +216165,7 @@ xywdining.com
 xyxy.app
 xyz-drive.info
 xyz-yy123.buzz
+xyz.ci
 xyz.io
 xyz.wf
 xyzbin.com

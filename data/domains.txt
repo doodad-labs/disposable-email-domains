@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-16T22:03:13.119Z
+# Aggregated blacklist generated on 2026-12-17T04:44:48.298Z
  
 0-00.usa.cc
 0-30-24.com
@@ -48220,6 +48220,7 @@ bk4ifbsiq6.mailbo.store
 bk4tztimur.mailbo.store
 bk57.tieumuoishop.io.vn
 bk5er.anonbox.net
+bk65q.anonbox.net
 bk6eebvzcl.mailbo.store
 bk73d.anonbox.net
 bk7e7.anonbox.net
@@ -87168,6 +87169,7 @@ efficorh.com
 effiemena.com
 effl0ijuuc.mailbo.store
 effobe.com
+effort.lat
 effort.mailbo.store
 effortance.xyz
 effortlessinneke.io
@@ -270947,6 +270949,7 @@ vxyuypdqfa.mailbo.store
 vxzjydh1ui.mailbo.store
 vxzrvi1d.zjoa.chqtgpt.me
 vxzx6yfq.wxqxe.qointooo.shop
+vy-host.my.id
 vy-sale.online
 vy-sale.ru
 vy1eq9jqke.mailbo.store

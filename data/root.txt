@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-16T22:03:13.119Z
+# Aggregated blacklist generated on 2026-12-17T04:44:48.298Z
  
 0-30-24.com
 0-attorney.com
@@ -64288,6 +64288,7 @@ efficientmx.com
 efficorh.com
 effiemena.com
 effobe.com
+effort.lat
 effortance.xyz
 effortlessinneke.io
 effrvjpn.shop
@@ -206991,6 +206992,7 @@ vxvv.net
 vxwiew.site
 vxww.com
 vxxx.fun
+vy-host.my.id
 vy-sale.online
 vy-sale.ru
 vy555.com

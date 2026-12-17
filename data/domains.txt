@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-17T04:44:48.298Z
+# Aggregated blacklist generated on 2026-12-17T12:25:32.819Z
  
 0-00.usa.cc
 0-30-24.com
@@ -66595,6 +66595,7 @@ colorcastmail.com
 colorflower.net
 colorflowers.net
 colorfulhipdesigns.com
+colorhey.com
 colorixy.com
 colorplaycasino.net
 colorsmail.ru
@@ -176427,6 +176428,7 @@ museumpi.com
 museumplanet.com
 musey-uglich.ru
 musezoo.com
+musgrave.email
 mushroomadventure.net
 mushroomadventures.info
 mushroomadventures.us

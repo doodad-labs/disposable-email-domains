@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-17T18:50:44.894Z
+# Aggregated blacklist generated on 2026-12-17T23:21:28.538Z
  
 0-30-24.com
 0-attorney.com
@@ -25667,6 +25667,7 @@ azhhigh.org
 azhi.us
 azhigh.org
 azhirock.com
+azhkids.org
 azhlyc.com
 azhlyc.org
 azhlyce.org
@@ -29604,6 +29605,7 @@ bergandridge.us
 bergell.info
 bergenregional.com
 bergmicro.com
+bergmicro.my
 bergpegkupt.gq
 bergpegkupt.ml
 bergpegkupt.tk
@@ -43744,6 +43746,7 @@ checken.press
 checkermaker.me
 checkerstill.com
 checkertesting.ml
+checkform.email
 checkforwreck.com
 checkgirls.site
 checkhub.org
@@ -63557,6 +63560,7 @@ ecologyguys.xyz
 ecols.us
 ecolu.us
 ecolum.us
+ecolumb.us
 ecolvita.com
 ecomail.com
 ecomaj.cfd
@@ -83385,6 +83389,7 @@ gob0u9.site
 gobaby.online
 gobahis98.com
 gobar.app
+gobaw.com
 gobbledygook.com
 gobby.com
 gobedbugremovalok.live
@@ -85629,6 +85634,7 @@ grizzlyfruit.gq
 grizzlyracing.com
 grizzlysealkits.com
 grizzlyshows.com
+grmail.com
 grn.cc
 grnail.cam
 grnco.com
@@ -106565,6 +106571,7 @@ kakslsie.store
 kaksmail.com
 kaktgpodvc.ru
 kaktus1.site
+kaktus2.site
 kaktus4.site
 kaktusmail.de
 kaku92.com
@@ -107854,6 +107861,7 @@ kentbtt.com
 kentcasino.skin
 kentconsulting.net
 kentel.buzz
+kenterl.online
 kenticocheck.xyz
 kentishglory.ru
 kentol.buzz
@@ -120682,6 +120690,7 @@ mail-cart.com
 mail-center.com
 mail-click.net
 mail-connect.xyz
+mail-console.com
 mail-corp.online
 mail-data.net
 mail-demon.bid
@@ -120731,6 +120740,7 @@ mail-me.com
 mail-mig.dk
 mail-miu.ml
 mail-neo.gq
+mail-north.com
 mail-now.top
 mail-on.us
 mail-owl.com
@@ -131737,6 +131747,7 @@ mornhfas.org.ua
 mornia.yachts
 mornine.store
 morning-seed31.xyz
+morning-station.info
 morningbarn.uk
 morningcitrussecret.top
 morningdiet.shop
@@ -152036,6 +152047,7 @@ pikachu.taxi
 pikagen.cf
 pikapiq.com
 pikchaser.com
+pikepinetech.com
 pikespeakcardiology.com
 pikespeakrepair.com
 pikespost.com
@@ -181523,6 +181535,7 @@ stafimre.cf
 stafimre.ga
 stafimre.gq
 stafimre.ml
+staforu.bond
 stafsus.my.id
 stagabta.site
 stagarti.cf
@@ -185267,6 +185280,7 @@ swissreplicawatches.info
 swisssportsblog.site
 swisstecag.com
 swisstrains.net
+switch-ng.com
 switchbrand.com
 switchisp.com
 switchmyrb.space
@@ -194646,6 +194660,7 @@ toropic.site
 torprojectorg.ru
 torqem.click
 torquatoasociados.com
+torrearia97.uk
 torrent0.com
 torrent9-fr.site
 torrentbebe10.com
@@ -203568,6 +203583,7 @@ verniprava.com
 vernisvoye.site
 vernisystem.icu
 vernonbourne.uk
+vernylux.com
 vernz.cf
 vernz.ga
 vernz.gq
@@ -204761,6 +204777,7 @@ viole.cfd
 violenceproductions.com
 violentvipiet.com
 violet0923.online
+violetbridge.net
 violetcorner43.app
 violetoasis.bond
 violetpetal.cyou
@@ -207747,6 +207764,7 @@ warlordmarine.com
 warmail.site
 warmail.store
 warman.global
+warmarrow.com
 warmbreezemail.com
 warmcanyon.bond
 warmence.com

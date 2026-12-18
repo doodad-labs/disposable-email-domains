@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-18T17:25:35.864Z
+# Aggregated blacklist generated on 2026-12-18T21:38:08.848Z
  
 0-00.usa.cc
 0-30-24.com
@@ -13716,6 +13716,7 @@
 5s0gh.cse445.com
 5s13zt6k.meinto.sbs
 5s1aqralk9.mailbo.store
+5s1ztg.tmpmail.org
 5s27s5s6ef.mailbo.store
 5s38ajkx.piluxana.asia
 5s3qn0jibn.mailbo.store

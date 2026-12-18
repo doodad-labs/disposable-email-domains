@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-17T23:21:28.538Z
+# Aggregated blacklist generated on 2026-12-18T04:00:37.744Z
  
 0-30-24.com
 0-attorney.com
@@ -832,6 +832,7 @@
 10-minutes.email
 10-tube.ru
 10.dns-cloud.net
+100-diplom.com
 1000.email
 100008544398863.online
 10000websites.miasta.pl
@@ -60674,6 +60675,7 @@ dralle.fr
 drallen.net
 dralselahi.com
 draluq.cfd
+dralyx.lat
 dram.network
 drama.tw
 drama2tv.com
@@ -68307,6 +68309,7 @@ esprity.com
 espublicidades.com
 espun.click
 espycameras.com
+espytniik.com
 esq-eg.org
 esqm.com
 esqmelaw.com
@@ -85976,6 +85979,7 @@ gsmwndcir.pl
 gsnuyq.us
 gsoleyfoyle.org.uk
 gspcrypto.com
+gspin1.com
 gspma.com
 gspousea.com
 gsproseries.com
@@ -142952,6 +142956,7 @@ ogo.in.ua
 ogonkliniker.se
 ogoplace.pro
 ogormanandco.com
+ogovog.biz.id
 ogplugs.com
 ogprism.me
 ograjdenoform.xyz
@@ -175392,6 +175397,7 @@ shopjpguide.com
 shopjumy.com
 shopkaws.com
 shopkeepers.co.uk
+shopkini.shop
 shopkirana.tech
 shopklubnico.com
 shopkomfy.com
@@ -181536,6 +181542,7 @@ stafimre.ga
 stafimre.gq
 stafimre.ml
 staforu.bond
+staforu.cyou
 stafsus.my.id
 stagabta.site
 stagarti.cf

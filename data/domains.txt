@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-18T21:38:08.848Z
+# Aggregated blacklist generated on 2026-12-19T01:01:32.210Z
  
 0-00.usa.cc
 0-30-24.com
@@ -53197,6 +53197,7 @@ bsqggsypbm.mailbo.store
 bsquochoai.ga
 bsqvkh0f.sogo.click
 bsqy.cse445.com
+bsr4o.anonbox.net
 bsrdf.anonbox.net
 bsrg.com
 bsrj1btozx.mailbo.store
@@ -273093,6 +273094,7 @@ wasptemo.ml
 wasptemo.tk
 wassermann.freshbreadcrumbs.com
 wastecrea.xyz
+wasted.lat
 wastefulaf.com
 wastefunds.online
 wasteland.rfc822.org

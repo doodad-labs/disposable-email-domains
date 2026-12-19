@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-19T07:29:30.892Z
+# Aggregated blacklist generated on 2026-12-19T13:52:35.392Z
  
 0-00.usa.cc
 0-30-24.com
@@ -25083,6 +25083,7 @@ acview.biz.id
 acvihis.cf
 acvihis.gq
 acvihis.tk
+acvilo.web.id
 acvina.com
 acvqf7svhq.mailbo.store
 acwdgq.us
@@ -30912,6 +30913,7 @@ am.brugr.com
 am.emlhub.com
 am.emlpro.com
 am.freeml.net
+am.hnnzstore.web.id
 am.kurolabs.xyz
 am0rddofej.mailbo.store
 am1tbec8pq.mailbo.store
@@ -236930,6 +236932,7 @@ sosojd.com
 soson.shop
 sosro.biz.id
 sosro.my.id
+sosro.web.id
 sostavpretenzii.xyz
 sosvoyants.net
 sosxao.xyz
@@ -294310,6 +294313,7 @@ zunexqiral.io.vn
 zungku.com
 zunigersa.site
 zunlix230.biz.id
+zuno.risair.web.id
 zunra.top
 zunrel.online
 zunvi.top

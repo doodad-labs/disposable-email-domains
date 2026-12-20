@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-19T22:47:00.288Z
+# Aggregated blacklist generated on 2026-12-20T03:45:35.383Z
  
 0-30-24.com
 0-attorney.com
@@ -158176,6 +158176,7 @@ psh.me
 psh15.info
 pshi.com
 pshlzqqvxv.ga
+pshow.lat
 pshshop.xyz
 psi.net
 psicanalisi.org

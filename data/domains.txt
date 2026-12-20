@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-19T22:47:00.288Z
+# Aggregated blacklist generated on 2026-12-20T03:45:35.383Z
  
 0-00.usa.cc
 0-30-24.com
@@ -85999,6 +85999,7 @@ ebjorlit9k.mailbo.store
 ebjza.space
 ebkbhunqz3.mailbo.store
 ebkrobots.com
+ebkws.anonbox.net
 ebkz3m4x.denqoz230.biz.id
 eblanomail.com
 ebll5uhmzf.mailbo.store
@@ -208127,6 +208128,7 @@ psh15.info
 pshelbyf.capcud.com
 pshi.com
 pshlzqqvxv.ga
+pshow.lat
 pshshop.xyz
 psi.net
 psicanalisi.org

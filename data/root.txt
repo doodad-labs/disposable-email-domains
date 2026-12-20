@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-20T19:47:52.834Z
+# Aggregated blacklist generated on 2026-12-20T23:04:19.833Z
  
 0-30-24.com
 0-attorney.com
@@ -35990,6 +35990,7 @@ brandoza.com
 brandroot.info
 brandroot.org
 brandroot.xyz
+brands.rest
 brandsbizz.com
 brandsdigitalmedia.com
 brandshield-ip.com
@@ -79589,6 +79590,7 @@ garoth.com
 garpit.eu
 garqelo.com
 garrettbecknell.online
+garriente.online
 garrigai.com
 garriganlymaninside.com
 garritys.net

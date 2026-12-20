@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-20T09:56:12.995Z
+# Aggregated blacklist generated on 2026-12-20T15:34:05.510Z
  
 0-00.usa.cc
 0-30-24.com
@@ -45529,6 +45529,7 @@ betfest.net
 betfest10.com
 betfest8.com
 betfire24.com
+betflag.top
 betflix.ru
 betflixcasino.co
 betfoot.ru
@@ -189060,6 +189061,7 @@ oakbold.cyou
 oakboreal.cyou
 oakbrookofficecleaning.com
 oakcanvas.fr
+oakcanvas906.ca
 oakdusk.cyou
 oakember.cyou
 oakenfieldservices.com

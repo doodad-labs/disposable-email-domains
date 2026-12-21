@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-21T04:03:48.335Z
+# Aggregated blacklist generated on 2026-12-21T14:18:53.399Z
  
 0-00.usa.cc
 0-30-24.com
@@ -25671,6 +25671,7 @@ adn.biz.id
 adn.luk2.com
 adn0939u.yb.xiunakana.shop
 adn3t.com
+adnansw.shop
 adnc7mcvmqj0qrb.cf
 adnc7mcvmqj0qrb.ga
 adnc7mcvmqj0qrb.gq
@@ -27587,6 +27588,7 @@ ai108.online
 ai2111.com
 ai2bpbzikf.mailbo.store
 ai34sf6l.bvqbpowa.biz.id
+ai3655.site
 ai4000.com
 ai46boh.jejes.de
 ai4trade.info
@@ -31901,6 +31903,7 @@ anbe.ru
 anbinh.io.vn
 anbinhnet.com
 anbjzyec.mailosaur.net
+anbkae.disbox.org
 anbudsmester.tech
 anbve1da.paneq.cfd
 ancajaweb.com
@@ -35745,6 +35748,7 @@ asart53.com
 asas1.co.tv
 asasaaaf77.site
 asassom.cloud
+asasunw.shop
 asatru1.33mail.com
 asaud.com
 asav.site
@@ -42671,11 +42675,13 @@ bazakts.ru
 bazaorg.ru
 bazarmurah.xyz
 bazarop.com
+bazarw.shop
 bazatek.com
 bazavashdom.info
 bazavodolazov.ru
 bazavodolazov.store
 bazball.site
+baze.waroengmail.com
 bazerulodge.com
 bazhen.ru
 bazi1399.site
@@ -46471,6 +46477,7 @@ bhgm7.club
 bhgod.anonbox.net
 bhgrftg.online
 bhgrz.anonbox.net
+bhgste.shop
 bhhaap.bareed.ws
 bhhej.anonbox.net
 bhhpl.anonbox.net
@@ -51156,6 +51163,7 @@ borealsnow.bond
 borealstone.cyou
 borealvale.bond
 borealvalley.cyou
+borealwave.cyou
 borealwing.cyou
 bored.lol
 boredbin.com
@@ -57658,6 +57666,7 @@ capcuts.web.id
 capcutt.my.id
 capcutteam.my.id
 capcutus.biz.id
+capcuut.com
 capcvt.es
 capcvt.team
 cape.ll47.net
@@ -74955,6 +74964,9 @@ dcjjnyye0y.mailbo.store
 dck4o7wx.cyberspire.shop
 dckb.email
 dckbc3tqwd.mailbo.store
+dckbn0ej18fopia7mc8g43jr17godf13s.oast.online
+dckbn0ej18fopia7mc8g4n8tbm3srj7py.oast.online
+dckbn0ej18fopia7mc8g4zyz14ggnkfpz.oast.online
 dckkn4iqt5.mailbo.store
 dckustomz.com
 dckz.com
@@ -83939,12 +83951,14 @@ dundersportwetten.com
 dundo.tk
 dundonnell.com
 dune-casino.pro
+duneamber.cyou
 dunebold.bond
 dunebright.cyou
 dunecalm.cyou
 dunecoastal.cyou
 dunefee.com
 dunefreon.xyz
+duneiris.cyou
 dunekeen.bond
 duneledger.lol
 dunenoble.cyou
@@ -86466,6 +86480,7 @@ ecoplaceimobiliarias.com
 ecopressmail.us
 ecoresort.club
 ecoright.ru
+ecorpmail.cfd
 ecorreos.space
 ecorvqe3v3.mailbo.store
 ecosdelpamplonita.com
@@ -88009,6 +88024,7 @@ eiwsva5d9g.mailbo.store
 eixdeal.com
 eixo2tztqp.mailbo.store
 eixrzjnfzd.mailbo.store
+eiyasinm.shop
 eiyou.edu.eu.org
 eiyuu.my.id
 eizer.site
@@ -95933,6 +95949,7 @@ falconjade.bond
 falconmails.shop
 falconpolar.cyou
 falconryadventurecentreofeducation.com
+falconsharp.cyou
 falconsmart.cyou
 falconsportsshop.com
 falconsproteamjerseys.com
@@ -97955,6 +97972,7 @@ fernspring.cyou
 fernstream.cyou
 ferntidal.cyou
 ferntide.bond
+ferntrue.cyou
 fernumber.cyou
 fernumberl.cyou
 fernwoodframe.online
@@ -101803,6 +101821,7 @@ forfreedating.uk
 forge45k.io.vn
 forgeaero.shop
 forgeamber.bond
+forgecalm.cyou
 forgecave.tech
 forgecoastal.bond
 forgecomet.org
@@ -117020,6 +117039,7 @@ hafhvt.com
 hafifah.sueplali.xyz
 hafifyapi.com
 hafin2.pl
+hafizul.shop
 hafluzzter.cf
 hafluzzter.gq
 hafluzzter.tk
@@ -117027,6 +117047,7 @@ hafnia.biz
 hafrem3456ails.com
 haft-time.com
 hafutv.com
+hafwrq.shop
 hafzo.net
 hagacademy.com
 hagendes.com
@@ -117467,6 +117488,7 @@ hamiltkl.ru
 hamilton142.store
 hamiltondesign.ca
 hamiltongiftbaskets.com
+hamimnq-fdmf.shop
 hamish.simplelogin.com
 hamishdurkin.com
 hamitk.info
@@ -118695,6 +118717,7 @@ hazellantern.cyou
 hazellhouse.co
 hazelmczwu.space
 hazelmoonschool.com
+hazelnectar.bond
 hazelnotebook65.ca
 hazelnut4u.com
 hazelnuts4u.com
@@ -118704,6 +118727,7 @@ hazelshade.cyou
 hazelsky.cyou
 hazelsummit.bond
 hazelsun.cyou
+hazelvalley.cyou
 hazelwoo0d.cyou
 hazelwoodgrove.net
 hazemmosad2005.anonaddy.com
@@ -125326,6 +125350,7 @@ huddmarme.gq
 huddmarme.tk
 hudfcaf.nsmjj.cc.cd
 hudhu.pw
+hudigveder.nl.xxmail.cyou
 hudin.online
 hudin.top
 hudisk.com
@@ -130877,6 +130902,7 @@ indotopia.me
 indototo.club
 indototo.space
 indotrader.net
+indownx.com
 indowps.com
 indox.ru
 indoxex.com
@@ -133535,6 +133561,7 @@ irisrobin.cyou
 irissreyya.cfd
 irissummit.cyou
 iristrend.shop
+irisyard.cyou
 iriver-grant.ru
 irkiffstore.my.id
 irkmail.store
@@ -134044,6 +134071,7 @@ israelserver2.com
 israelserver3.com
 israelserver4.com
 israface.com
+isralk-lowe.shop
 isren.fun
 isrindustrialsafetyandrescue.com
 isrw.xyz
@@ -134857,6 +134885,7 @@ ivonline.live
 ivooud.com
 ivoricor.com
 ivory-coast.com
+ivorybeacon.bond
 ivorydune.bond
 ivoryinlet.bond
 ivoryinlet81.cyou
@@ -136010,6 +136039,7 @@ jafibynjmt.mailbo.store
 jafps.com
 jafqy.click
 jafradesign.com
+jafranshop.shop
 jafrem3456ails.com
 jafufq.us
 jafw.pigeonprotocol.com
@@ -136253,6 +136283,7 @@ jameszol.net
 jameszol.org
 jametjay.com
 jamfitnessuk.com
+jami-fdmf.shop
 jamiecantsingbroo.com
 jamiecooper.buzz
 jamieisprouknowit.com
@@ -137043,6 +137074,7 @@ jdcs8gvcvb.mailbo.store
 jdd06.com
 jdd2.club
 jddapi.app
+jddf-dkjfwey.shop
 jddrew.com
 jde53sfxxbbd.cf
 jde53sfxxbbd.ga
@@ -142618,6 +142650,7 @@ kagucmlhvh.mailbo.store
 kaguya.tk
 kah.pw
 kah4.novyrix.cfd
+kaha-goer.shop
 kahanshindiet.com
 kahase.com
 kahel.cloudns.ph
@@ -143552,6 +143585,7 @@ kawasakihavaliyedekparca.com
 kawneha.site
 kawneha.site.
 kaws4u.com
+kawserqa.shop
 kawu.site
 kawv.com
 kawy-4.pl
@@ -146207,6 +146241,7 @@ kjghbn.com
 kjgmwhwh.xyz
 kjgudez.33mail.com
 kjh.mailings.live
+kjhairul.shop
 kjhg.hair
 kjhjb.site
 kjhjgyht6ghghngh.ml
@@ -151218,6 +151253,7 @@ laptopbeddesk.net
 laptopcooler.me
 laptoplonghai.com
 laptopnamdinh.com
+laptopq.shop
 laptopss.xyz
 laptopsshop.live
 laptoptechie.com
@@ -151295,6 +151331,7 @@ larkhazel.cyou
 larkmaple.bond
 larknectar.cyou
 larkpearl.cyou
+larkpolar.bond
 larksage.bond
 larksage.cyou
 larkspurdesign.pics
@@ -154547,6 +154584,7 @@ lilacc.anonaddy.com
 lilaccalm.cyou
 lilaccoral.bond
 lilacdawn.cyou
+lilacglade.bond
 lilacjade.bond
 lilacmaple.bond
 lilacpure.bond
@@ -159103,6 +159141,7 @@ lunarhoax.com
 lunarkrab.com
 lunarlantern36.bond
 lunarmail.info
+lunarmarsh93.bond
 lunarmoon.online
 lunarmoon.online.
 lunarorchard.cyou
@@ -159112,9 +159151,11 @@ lunarquill.cyou
 lunarrobin.cyou
 lunarslope.bond
 lunarsloppe.bond
+lunarstream.cyou
 lunarsun.bond
 lunaru.shop
 lunarvibe.buzz
+lunarwind.bond
 lunary.com.br
 lunary.maskmy.id
 lunary.roan.zip
@@ -162020,6 +162061,7 @@ mail.jwenchen.com
 mail.kaaaxcreators.tk
 mail.kakator.com
 mail.kalixia.com
+mail.kast.ac.kr.nko.kr
 mail.kast.ac.kr.vay.kr
 mail.keanow.com
 mail.kebria.site
@@ -163955,6 +163997,7 @@ mailhz.me
 maili.cam
 maili.fun
 maili.my.id
+maili.ru
 maili.slmail.me
 mailicon.info
 mailid.info
@@ -163964,6 +164007,7 @@ mailify.shop
 mailify.top
 mailifybox.xyz
 mailifyy.com
+mailik.ru
 mailil.xyz
 maililha.space
 mailily.com
@@ -166720,6 +166764,7 @@ marshier.com
 marshkeen.bond
 marshl.ru
 marshord.icu
+marshpearl.bond
 marshpine.cyou
 marshpolar.cyou
 marshpr.xyz
@@ -168459,7 +168504,9 @@ meadowboreal.bond
 meadowbrookgolfri.com
 meadowbrooklubbock.com
 meadowbrookwaunakee.net
+meadowcalm.cyou
 meadowcool.cyou
+meadowcrisp70.bond
 meadowgrand.cyou
 meadowlarkonline.com
 meadowlotus.cyou
@@ -171556,6 +171603,7 @@ millyliang.myddns.me
 millz.ru
 milo.my.id
 miloandpi.com
+milogs-lowe.shop
 milohe.info
 milomlynzdroj.pl
 miloplans.com
@@ -176674,6 +176722,7 @@ mujmail.cz
 muju.site
 mujur.id
 mujweb.cz
+mujyfrsd-goer.shop
 mukaddeshanis.shop
 mukailcafa.cfd
 mukakim.cfd
@@ -182038,6 +182087,7 @@ nectarlilac.cyou
 nectarpalm.bond
 nectarplume.bond
 nectarrich.cyou
+nectarriver.cyou
 nectarrobin.bond
 nectarsharp.cyou
 nectarshore.cyou
@@ -184226,6 +184276,7 @@ nhzbie7u.awrzjjje.web.id
 nhzbw.info
 nhzjbi.info
 nhzlakihleba.site
+ni-goer.shop
 ni-so.com
 ni.10mail.xyz
 ni.edu.kg
@@ -185678,6 +185729,7 @@ noblemansfield.com
 noblemesa.cyou
 noblenectar.cyou
 nobleoak.cyou
+nobleotter.cyou
 nobleperfume.info
 noblepioneer.com
 noblequotes.com
@@ -191454,6 +191506,7 @@ olivesbeautysalons.com
 olivesmen.xyz
 olivesoap.com
 olivesong.fr
+olivespring.cyou
 olivestar.cyou
 olivestextures.com
 olivevalley.cyou
@@ -196581,6 +196634,7 @@ pace360.com
 paceforwarders.com
 pacefree.com
 paceincorp.com
+pacell.net
 pacemls.com
 pacer.it
 pacerrev.com
@@ -198214,6 +198268,7 @@ patriziab.com
 patrniel.com
 patro.space
 patroiio.com
+patronmail.club
 patronmail.space
 patrullero777.com
 patswelti.cf
@@ -204132,6 +204187,7 @@ polarridge.cyou
 polarsail.cyou
 polarslope.cyou
 polarspring.bond
+polarsun.bond
 polart.com.br
 polarthorn.bond
 polarvale.bond
@@ -204960,6 +205016,7 @@ poru.acmetoy.com
 pos-graduacao-lato-sensu.com
 pos.lukeliou.site
 pos.toasttab.co
+posal-fdmf.shop
 posangi.site
 posatlanta.net
 poscama1020.a.lofteone.ru
@@ -211172,6 +211229,7 @@ qiukui.com
 qiunazt.sbs
 qiupey.com
 qiuq4ylxkf.mailbo.store
+qiushanju.top
 qiuvision.com
 qiuxiadyy.info
 qivg5gqo.stormhorizon.shop
@@ -213076,6 +213134,7 @@ quiz-craic.com
 quiz.style
 quizee.ru
 quizhavuzu.com
+quizia.cn
 quizino.pl
 quizitaly.com
 quizlet.co.com
@@ -213660,6 +213719,7 @@ qyt2ief3s1.mailbo.store
 qyta.dung2tb.io.vn
 qytechs.cn
 qytue.site
+qytwr.shop
 qyuftjauv0.mailbo.store
 qyurd3khs2.mailbo.store
 qyver.online
@@ -214834,6 +214894,7 @@ rajegsquad.site
 rajemail.tk
 rajeshcon.cf
 rajetempmail.com
+rajibw.shop
 rajkot.in
 rajkumar11.work.gd
 rajkumar44.work.gd
@@ -219203,6 +219264,7 @@ rhmsearch.com
 rhn0hg.us
 rhndmn.com.tr
 rhnqxt.site
+rho114559.v6.rocks
 rho44.com
 rho88758tuny.dns.army
 rhoads-music.com
@@ -220100,6 +220162,7 @@ riversidenailsalons.com
 riversidequote.com
 riversideuniforms.com
 riversky.bond
+riversmart.bond
 riverstoneworks.quest
 riversun.bond
 riversunny.bond
@@ -225397,6 +225460,7 @@ sagon01.igg.biz
 sagon02.igg.biz
 sagon03.igg.biz
 sagon04.igg.biz
+sagor-ddso.shop
 sagosupermart.site
 sagprofile.ru
 sagra.lu
@@ -226882,6 +226946,7 @@ savebrain.com
 savecashusingsolar.com
 savedaday.com
 saveeagan.org
+saveele.shop
 saveepalestine.my.id
 savefreg.ga
 saveinsurance.us
@@ -234070,6 +234135,7 @@ skynettool.xyz
 skynewpharm.com
 skynix.web.id
 skynixstore.tech
+skynoble.cyou
 skynoname.com
 skynt.be
 skyoid.xyz
@@ -234081,6 +234147,7 @@ skypayreal.online
 skype.com.se
 skypewebui.eu
 skyprime.cyou
+skyprime13.bond
 skyprofy.com
 skypwe.shop
 skyrank.digital
@@ -234471,6 +234538,7 @@ slopesilver.bond
 slopesunny71.bond
 slopeswift.bond
 slopethistle.cyou
+slopevivid.bond
 slopewise.bond
 slopfestswis7128.lofteone.ru
 slopjockeys.com
@@ -236519,6 +236587,7 @@ solidmail.org
 solidmesa.bond
 solidnyelektryk.pl
 solidoak.cyou
+solidotter.cyou
 solidpalm.bond
 solidplai.us
 solidplume.cyou
@@ -236785,6 +236854,7 @@ sonaa.online
 sonaluma.com
 sonamyr.shop
 sonarupardam.blog
+sonashop.shop
 sonasoft.net
 sonata-krasotavn.ru
 sondemar.com
@@ -237734,6 +237804,7 @@ sparrowiris16.bond
 sparrowivory.cyou
 sparrowkeen.cyou
 sparrowroyal69.bond
+sparrowwise.bond
 sparruthetti.site
 sparta.parts
 spartamc.com
@@ -239693,6 +239764,7 @@ staroevsyakoe.com
 staronescooter-original.ru
 starpine.bond
 starpl.com
+starpolar.cyou
 starpolyrubber.com
 starpopco.cf
 starpopco.gq
@@ -240514,6 +240586,7 @@ stoneflydevelopment.com
 stoneflylab.com
 stoneflylabs.com
 stoneground.shop
+stonehazel52.bond
 stonehousegrp1.com
 stonelunar.cyou
 stonemillcraft.xyz
@@ -240914,6 +240987,7 @@ stream.gg
 stream29.co
 streamarticles.com
 streamboost.xyz
+streamboreal.cyou
 streambuzz212.xyz
 streamcomplet.one
 streamdawn.cyou
@@ -242167,6 +242241,7 @@ summitmill.xyz
 summitofentrepreneurship.com
 summitofresources.com
 summitoftruth.com
+summitpolar.cyou
 summitrepairquick.xyz
 summitrestaurantandbar.com
 summitriver.cyou
@@ -242310,6 +242385,7 @@ sunnydaymail.com
 sunnydaysmail.com
 sunnydelta.cyou
 sunnydeptrai.cloud
+sunnyecho.bond
 sunnyforge.cyou
 sunnygrove.bond
 sunnyhavens.bond
@@ -245377,6 +245453,7 @@ talat.fit
 talawanda.com
 talbotsh.com
 talduken.com
+talebw-fdmf.shop
 taledhosting.online
 taleem.life
 talemarketing.com
@@ -253736,6 +253813,7 @@ tnfr3mliuw.mailbo.store
 tnfy.com
 tng.uk.com
 tngf5rwnam.mailbo.store
+tnghfdqw.shop
 tnguns.com
 tngzmikslk.mailbo.store
 tnh6k1xqyr.mailbo.store
@@ -254010,6 +254088,7 @@ toetbwlrnj.ga
 toevflsfe5.mailbo.store
 toewu.com
 tofeat.com
+tofeyaq.shop
 toffs-r-us.com
 tofighi.com
 tofipops.app
@@ -255953,6 +256032,7 @@ trailtidal.cyou
 trailtoppest.com
 trailumber.bond
 trailvivid.bond
+trailwarm.cyou
 trailwor.xyz
 trailworl.xyz
 trailzesty.cyou
@@ -261994,6 +262074,7 @@ umeoer.my.id
 umeoer.web.id
 umessage.cf
 umestore.click
+umew-ddso.shop
 umf.spymail.one
 umf1mmlkjd.mailbo.store
 umf7a6cg.paldo.my.id
@@ -268749,6 +268830,7 @@ viole.cfd
 violenceproductions.com
 violentvipiet.com
 violet0923.online
+violetbeacon.cyou
 violetbridge.net
 violetcorner43.app
 violetfalcon.bond
@@ -269892,6 +269974,7 @@ vm2ftcus.proacc.me
 vm2jlx84.zqap.chqtgpt.my
 vm2zfafqyv.mailbo.store
 vm3259018.firstbyte.club
+vm3531397.firstbyte.club
 vm4836504.firstbyte.club
 vm4996347.firstbyte.club
 vm4n4r09.q7mz.capzy.store
@@ -277129,6 +277212,7 @@ wisepromo.com
 wiserain.bond
 wiserain.cyou
 wiserspots.com
+wiseshade.bond
 wiseshore.cyou
 wisestone.cyou
 wisethorn.bond
@@ -283979,6 +284063,7 @@ xpr6i0ftyf.mailbo.store
 xprem.my.id
 xpremium-mail.info
 xpremium-mail.online
+xpremium-mail.xyz
 xpremium.pro
 xpresiku.com
 xpressbattery.com
@@ -286896,6 +286981,7 @@ ydyl5.com
 ydyweventplanning.com
 ydznvykfk.tk
 ydzwnq.site
+ye-goer.shop
 ye.vc
 ye196wns.bokydkjz.my.id
 ye20p.site
@@ -291881,6 +291967,7 @@ zenithlynow.com
 zenithsage.cyou
 zenithsmart.bond
 zenithsolid.bond
+zenithtrue.bond
 zenithtrue.cyou
 zenithumber.bond
 zenithutd.com
@@ -292066,6 +292153,7 @@ zestyglacier.cyou
 zestyharbor.bond
 zestyinlet.cyou
 zestypalm.cyou
+zestypebble.bond
 zestyreef72.bond
 zestysnow59.cyou
 zestystar.bond
@@ -292809,6 +292897,7 @@ zipep.site
 zipeq.site
 zipes.site
 zipet.site
+zipextractoronline.org
 ziph.site
 zipil.site
 ziping.me

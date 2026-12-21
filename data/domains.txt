@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-21T14:18:53.399Z
+# Aggregated blacklist generated on 2026-12-21T22:51:04.805Z
  
 0-00.usa.cc
 0-30-24.com
@@ -132282,6 +132282,7 @@ interactdigitally.com
 interactflow.skin
 interactio.ch
 interactionpolls.com
+interactivebutterfly-earthwaxstudio4169.occuracially.com
 interactiveeconomicsleak.com
 interambumail.ru
 interans.ru
@@ -228159,6 +228160,7 @@ sdm.samdang.io.vn
 sdmanson.com
 sdmc.emltmp.com
 sdmvel1e.luksarcenter.ru
+sdn3jelat.sch.id
 sdncon.com
 sdnh.pro
 sdnr.it

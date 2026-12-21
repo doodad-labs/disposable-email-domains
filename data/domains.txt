@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-20T23:04:19.833Z
+# Aggregated blacklist generated on 2026-12-21T04:03:48.335Z
  
 0-00.usa.cc
 0-30-24.com
@@ -16103,6 +16103,7 @@
 6yookwo2ff.mailbo.store
 6yq2s8la.umkmind.cfd
 6yr3mony4q.mailbo.store
+6yrcn.anonbox.net
 6yrgp.saucent.online
 6yrro8h5.o9n25.zee.asia
 6yrwqm8tdt.mailbo.store
@@ -32568,6 +32569,7 @@ annabless.co.cc
 annaclingan.com
 annaevans.xyz
 annafathir.cf
+annafinch.org
 annafrank12.33mail.com
 annagabald142.buzz
 annakenworthy.com
@@ -81001,6 +81003,7 @@ doggy-lovers-email.bid
 doggyloversemail.bid
 doghairprotector.com
 dogiloveniggababydoll.com
+doginphire.com
 dogit.com
 dogking.dpdns.org
 dogking.info
@@ -112199,6 +112202,7 @@ goldenbay.icu
 goldenbearsaikido.com
 goldenbola.com
 goldenbrook-day.site
+goldenbrookpicnic.com
 goldenbrow.com
 goldencrowncasino.geek.nz
 goldendietpro.com
@@ -193708,6 +193712,7 @@ orante.xyz
 oratalk.com
 oravaconsulting.com
 oravantis.cfd
+orave.lat
 oravell.cfd
 orb0.wgtapps.com
 orbh.com

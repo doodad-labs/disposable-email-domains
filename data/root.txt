@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-22T05:39:50.526Z
+# Aggregated blacklist generated on 2026-12-22T13:31:26.794Z
  
 0-30-24.com
 0-attorney.com
@@ -6921,6 +6921,7 @@
 54giaml.co.com
 54gmail.com
 54gvref.icu
+54haffaf.shop
 54indo.com
 54kereams.shop
 54mguitcku64n7f.xyz
@@ -29036,6 +29037,7 @@ beekaan.online
 beekaan.shop
 beeksplc.net
 beeksvmx.com
+beeline.vn
 beelsil.com
 beemabazar.com
 beemail.site
@@ -30309,6 +30311,7 @@ bestvalue-properties.com
 bestvaluehomeappliances.com
 bestvalueshoppingmall.com
 bestvashikaran.com
+bestvegetables.store
 bestvendas.com
 bestviavn.online
 bestvideogamesevermade.com
@@ -46704,6 +46707,7 @@ cloudrepository.ru
 cloudsaveapp.com
 cloudsayt.xyz
 cloudscredit.com
+cloudserver.com
 cloudserver.email
 cloudserver.store
 cloudservicesproviders.net
@@ -52597,6 +52601,7 @@ cyberintel.onl
 cyberionexus.shop
 cyberisle.com
 cyberiso.com
+cyberjayadigital.com
 cyberjunkie.dk
 cyberknx.com
 cyberkumbh.org
@@ -54217,6 +54222,7 @@ dauer.info
 daufzq.us
 daughertymail.bid
 daughterplastic.xyz
+daugo.cloud
 daugr.com
 daulat777gamepk.com
 daum.com
@@ -54880,6 +54886,7 @@ dealja.com
 deall24.site
 deallabs.org
 dealligg.com
+dealme.ru
 dealmuachung.info
 dealnlash.com
 dealoaks.com
@@ -55340,6 +55347,7 @@ dehumanmail.com
 dehumaue.ru
 dehustlr.com
 dehydrochlmail.com
+dehydrochlorgrp.com
 dehydrormyu.ru
 deiforce.com
 deifreegup.cf
@@ -58703,6 +58711,7 @@ dixz.net
 dixz.org
 diy-seol.net
 diyadeja.site
+diyapn.com
 diyarbakir-nakliyat.xyz
 diyarbakirengelliler.xyz
 diyarbakirhaberler.xyz
@@ -68167,6 +68176,7 @@ ertemaik.com
 ertfrance.com
 erth.nl
 erthost.com
+erthost.in
 erthypolfsjfd.com
 erti.com
 erti.de
@@ -75581,6 +75591,7 @@ fontconf.com
 fonte.lat
 fonteijn.fi
 fontfee.com
+fontgene.org
 fontgene.store
 fontimail.com
 fontivity.org
@@ -82766,6 +82777,7 @@ globalpoker99.club
 globalpokerqq.net
 globalpolicynetwork.org
 globalpuff.org
+globalreisen.com
 globalruralnetco.com
 globalshopaholic.com
 globalshopcc.com
@@ -86170,6 +86182,7 @@ gruposantafe.cl
 gruposantander.cd
 gruposayf.com
 gruposelector.com
+grupovexora.com
 gruppa.club
 gruppatelika.ru
 gruppies.com
@@ -97596,6 +97609,7 @@ iminko.com
 imirsmail.ru
 imismarketplace.info
 imismarketplace.net
+imitate.email
 imitate.in.net
 imitationchicken.com
 imitationmilk.com
@@ -104338,6 +104352,7 @@ jiuseyy.club
 jiuseyy.site
 jiuseyy.xyz
 jiusp6.com
+jiuyao91.cyou
 jiveline.com
 jivotik.info
 jiwatoto.org
@@ -104623,6 +104638,7 @@ jm60.xyz
 jm7000.com
 jm8000.com
 jm9797.com
+jmaie.com
 jmail.best
 jmail.biz.id
 jmail.com
@@ -117829,6 +117845,7 @@ locksmangaragedoors.info
 locksmithcourses.us
 locksync.com
 locktextsidubo.ga
+locktok.com
 lockwoodfreeland.com
 lockymail.fun
 locmedia.asia
@@ -129996,6 +130013,7 @@ mirzaindian.com
 mirzamail.app
 misadventvegai.ru
 misailee.com
+misaka.boo
 misakablog.xyz
 misappromail.ru
 misbondis.com
@@ -137853,6 +137871,7 @@ netflixmexico.net
 netflixs.redirectme.net
 netflixvip.xyz
 netflixweb.com
+netflow.info
 netfluxo.com
 netfox24.com
 netfusionhub.surf
@@ -141503,6 +141522,7 @@ nsocceracademy.com
 nsodonglao.pro
 nsoreds.shop
 nspgmail.space
+nspremium.com
 nsqcw.info
 nsr009.com
 nsroussi.ovh
@@ -146822,6 +146842,7 @@ osyewdodsf.ga
 osyokoruku02.xyz
 oszczednezycie.pl
 otacon.ca
+otakatik.web.id
 otakuhub.xyz
 otakuinsights.xyz
 otakunimu.my.id
@@ -165558,6 +165579,7 @@ retretajoo.shop
 retrewqa.online
 retreze.com
 retrievetik.com
+retrix.cyou
 retrmailse.com
 retro8bit.net
 retroactfmail.ru
@@ -166202,6 +166224,7 @@ richmoney.pw
 richoandika.online
 richoasis.cyou
 richocobrown.online
+richoice.cn
 richonedai.pw
 richoonline.net
 richorchard.cyou
@@ -169989,6 +170012,7 @@ saabscania.tk
 saaby.com
 saadatkhodro.com
 saadhai.edu.pl
+saadid.net
 saaf.com
 saagartakeaway.com
 saaheel.biz
@@ -173900,6 +173924,7 @@ sendfree.org
 sendgrid.ovh
 sendify.email
 sendingspecialflyers.com
+sendioinbox.com
 sendisk.com
 sendly.fit
 sendme.cz
@@ -176650,6 +176675,7 @@ sify.com
 sigaint.org
 sigarapazari.xyz
 sigaret.biz.id
+sigaret.web.id
 sigarety.info
 sigaul.com
 sigbackmi.cf
@@ -181453,6 +181479,7 @@ splitsl.icu
 splitstuf.us
 splitworks.xyz
 splitzauayy.email
+splo.ru
 sploekwf.xyz
 sploitai.com
 splshwinesfif.cam
@@ -188280,6 +188307,7 @@ tdcb.com.tw
 tdchina.com
 tdcompany.ca
 tdconcreteandconstruction.com
+tdcpc.org
 tdcryo.com
 tdcsltd.co.uk
 tdcsupply.com
@@ -223189,6 +223217,7 @@ zzzz1717.com
 zzzzbetcasino.info
 zzzzcasino.net
 zzzzquangveo36789top5.shop
+zzzzzkumuuuu12.shop
 zzzzzz.com
 zzzzzzzzzzzzz.com
 zzzzzzzzzzzzzz-1090.dynv6.net

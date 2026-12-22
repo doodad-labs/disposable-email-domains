@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-21T22:51:04.805Z
+# Aggregated blacklist generated on 2026-12-22T05:39:50.526Z
  
 0-00.usa.cc
 0-30-24.com
@@ -24539,6 +24539,7 @@ aceayacp526.biz.id
 acebabe.com
 acebet.cc
 acebet.com
+acebote.com
 aced.co.pl
 acedanger.aleeas.com
 acedby.com
@@ -46073,6 +46074,7 @@ beydent.com
 beyea.coolyarddecorations.com
 beyfide.com
 beyj1q4n.mailosaur.net
+beykoo.com
 beymail.com
 beyoglunet.xyz
 beyogluprofiloservisi.com
@@ -108561,6 +108563,7 @@ getshopin.xyz
 getsimpl.com
 getsimpleemail.com
 getsingspiel.com
+getslabel.com
 getsmag.co
 getsmail.site
 getsmarttraveller.click
@@ -130891,6 +130894,7 @@ indoplay303.com
 indoproperty.com
 indopteropanel.biz.id
 indopvp.info
+indoroot.com
 indoschedu.my.id
 indosearch.shop
 indoserver.stream
@@ -147417,6 +147421,7 @@ konaoutriggerresort.com
 konaoutriggerresortandspa.com
 konbat.ru
 koncept-pro.com
+konceptuel.com
 kondels.com
 kondiasa.es
 kondicionery-kursk.ru
@@ -170871,6 +170876,7 @@ mia6ben90uriobp.gq
 mia6ben90uriobp.ml
 mia6ben90uriobp.tk
 mia9nym.cse445.com
+miaak.com
 miadz.com
 miaferrari.com
 miaflorido.com
@@ -189250,6 +189256,7 @@ oasisshirleypark.org
 oasisumber.bond
 oasiswintringham.org
 oaskbho3bz.mailbo.store
+oast.online
 oath.com
 oath7kiclf.mailbo.store
 oathact.us
@@ -189317,6 +189324,7 @@ obb7oo.igg.biz
 obbynow.biz.id
 obbynow.web.id
 obchod-podlahy.cz
+obcma.com
 obczqk.site
 obd.10mail.xyz
 obd2forum.org
@@ -292381,6 +292389,7 @@ zfqakzqzro.mailbo.store
 zfql4r2n.bmahprgg.biz.id
 zfqlus9ay1.mailbo.store
 zfrgodje.kennzo.cfd
+zfrln.anonbox.net
 zfs4ug.us
 zfsbx7swqp.mailbo.store
 zfshqt.online

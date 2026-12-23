@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-23T01:58:03.318Z
+# Aggregated blacklist generated on 2026-12-23T08:32:18.485Z
  
 0-30-24.com
 0-attorney.com
@@ -12412,6 +12412,7 @@ abdulnour.com
 abdulsamentayan.shop
 abdulsin.xyz
 abdvawssas.icu
+abeceda.io
 abecekut.com
 abecekut.site
 abecmalis.com
@@ -18077,6 +18078,7 @@ alphaslot777.top
 alphatech.llc
 alphatechusainc.us
 alphatheblog.com
+alphatool.sbs
 alphatronic25k.io.vn
 alphavenatus.com
 alphavetclinic.com
@@ -27201,6 +27203,7 @@ bamastangguy.com
 bambase.com
 bambasmujer.com
 bambee.tk
+bambi.moe
 bambibaby.shop
 bambibutik.xyz
 bambis.cat
@@ -35650,6 +35653,7 @@ boxmus.com
 boxmy-files.online
 boxnavi.com
 boxnetmail.my
+boxnewsusa.com
 boxnexa.com
 boxnguyenlieumeta.com
 boxo.trade
@@ -40876,6 +40880,7 @@ caruscloe.com
 carvaleters.com
 carvalhoconcept.com.br
 carvecolo.site
+carvedhugs.com
 carvehabi.xyz
 carver.com
 carver.website
@@ -41679,6 +41684,7 @@ caymanforsalebyowner.com
 cayoe.fun
 cayrdzhfo.pl
 cayre.fun
+cayugaflowyoga.com
 caywrisun.cf
 caywrisun.gq
 caywrisun.ml
@@ -46970,6 +46976,7 @@ cmcoen.com
 cmconv.com
 cmcosmetics.ru
 cmcproduce.com
+cmcstudd.com
 cmd368casino.net
 cmdgame.ru
 cmdkl.com
@@ -47626,6 +47633,7 @@ codz.site
 codzy.net
 coeap.com
 coedu.us
+coeduca.us
 coeducamail.com
 coeducati.ru
 coegco.ca
@@ -47793,6 +47801,7 @@ coisasdenosduas.com
 coitmail.com
 coizy.tech
 cojita.com
+cojqh5.com
 cojuegodelaruleta.co
 cok.3utilities.com
 cok.org.uk
@@ -51046,6 +51055,7 @@ criticallythink.com
 criticalnerds.com
 criticlk.ru
 crivaty.com
+crjmf.com
 crjtvgaj.shop
 crk.review
 crm-advantage.com
@@ -56895,6 +56905,7 @@ dfwlqp.com
 dfworld.net
 dfwpauzbc.shop
 dfwyard.com
+dfwzm.net
 dfxgbcxfv.cloud
 dfy2413negmmzg1.ml
 dfy2413negmmzg1.tk
@@ -63976,6 +63987,7 @@ edealtogo.com
 edec-me.com
 edectus.com
 edeedu.icu
+edelehotel.vn
 edelion.site
 edelweis.website
 edemail.com
@@ -64981,6 +64993,7 @@ ekmail.com
 ekmektarifi.com
 ekmekvepasta.online
 ekmekvepasta.xyz
+ekncbh.shop
 eknowapp.com
 eknqgq.info
 eknvfw.icu
@@ -78272,6 +78285,7 @@ fuse-vision.com
 fusedlegal.com
 fusion-gourmet.com
 fusiondesignstudio.net
+fusionferns.monster
 fusioninbox.com
 fusioninvoice.net
 fusionmeet.my.id
@@ -84927,6 +84941,7 @@ gpcharlie.com
 gpdifreshlife.church
 gpfedh.us
 gpfvsndjlz.ga
+gpgrl.net
 gphsw.info
 gpi10.xyz
 gpi8eipc5cntckx2s8.cf
@@ -93954,6 +93969,7 @@ hphd.store
 hpif.com
 hpiinspectionservices.com
 hpinfomedia.de
+hpinfra.in
 hpj4l28.loseyourip.com
 hpkgrimbsytakeaway.com
 hpluginsmm.com
@@ -102927,6 +102943,7 @@ jasmierodgers.ga
 jasmin-masaj.xyz
 jasmineorchard.cloud
 jasmineplacementservices.com
+jasminepoint809.world
 jasmineriverside.org
 jasminesports.com
 jasmne.com
@@ -103859,6 +103876,7 @@ jfwkttkh.shop
 jfwrt.com
 jfxgkdoano.ga
 jfxklwyj.shop
+jfzds.com
 jg.de
 jgandos.com
 jgaweou32tg.com
@@ -104015,6 +104033,7 @@ jhugodfng.shop
 jhvw.com
 jhxl.org
 jhy.buzz
+jhyf6d64dfff.sbs
 jhzw.com
 ji-a.cc
 ji4zwf.site
@@ -107873,6 +107892,7 @@ kdeos.ru
 kdesignstudio.com
 kdewa.top
 kdfgedrdf57mmj.ga
+kdfwh.net
 kdgpht.site
 kdgreat.ru
 kdh.kiwi
@@ -110932,6 +110952,7 @@ kortom.site
 korucasino.com
 korun.shop
 korutbete.cf
+korvacaano218.cloud
 korvanta.cfd
 korvax.cfd
 korymix.com
@@ -111180,6 +111201,7 @@ kqo0p9vzzrj.ml
 kqo0p9vzzrj.tk
 kqqe.email
 kqta.com
+kqtpz.com
 kqtsg.com
 kqwc.com
 kqwyqzjvrvdewth81.cf
@@ -111726,6 +111748,7 @@ kubva.com
 kucasinous.com
 kuch.us
 kuchenmobel-berlin.ovh
+kuchniababciheli.pl
 kuchniee.eu
 kucing99.com
 kucingarong.cf
@@ -117550,6 +117573,7 @@ lnbp.com
 lnca.com
 lncjh.com
 lncredibleadventures.com
+lncyms.com
 lndex.net
 lndex.org
 lndon.pl
@@ -118532,6 +118556,7 @@ lortavixen.io.vn
 lortemail.dk
 lortoero.org
 lorvi.shop
+lorvisoaro.org
 lorvyns.com
 lorzens.com
 losa.tr
@@ -125307,6 +125332,7 @@ martyroml.ru
 martysparadox.net
 martystahl.com
 martyvole.ml
+marufprime.store
 marui.my.id
 marukushino.co.jp
 marumaru.live
@@ -127618,6 +127644,7 @@ meltp.com
 meltwaterdrive.cd
 melverly.com
 melvinscharity.org
+melvotearia.world
 melwood.ru
 melyshop.es
 melzmail.co.uk
@@ -139030,6 +139057,7 @@ nghiencuuquocte.com
 nghienplus.io.vn
 nghienplus.store
 nghienthai.net
+nghientrick.vn
 nghimmo.io.vn
 nghivpn.io.vn
 nginbox.tk
@@ -139914,6 +139942,7 @@ njjhjz.com
 njjxwanglian.com
 njlsrp.org
 njmsm.com
+njnalgene.com
 njneuropathyhealing.com
 njordcybersecurity.com
 njordsecurity.com
@@ -140239,9 +140268,11 @@ noaddedpulp.com
 noadmin.top
 noah.cc
 noahfleisher.com
+noahmeyer.cloud
 noahmullette-gillman.com
 noahsachsgolf.com
 noahsautos.com
+noahspencer378.tech
 noahus.biz.id
 noahus.web.id
 noahvember.com
@@ -140801,6 +140832,7 @@ nordsecmedia.com
 norech.com
 norecue.online
 noreella.xyz
+noreer.net
 noref.in
 noref.online
 noreferrer.net
@@ -142554,6 +142586,7 @@ oakboreal.cyou
 oakbrookofficecleaning.com
 oakcanvas.fr
 oakcanvas906.ca
+oakclock863.uk
 oakdusk.cyou
 oakember.cyou
 oakenfieldservices.com
@@ -149939,6 +149972,7 @@ paydayloanyes.biz
 paydayoansangely.co.uk
 paydaypoll.org
 paydayquiduk.co.uk
+paydayzone.com
 paydide.tk
 paydo.uno
 payeer-com.online
@@ -150397,6 +150431,7 @@ peaceridesla.org
 peaceriver.com
 peacewellbeings.com
 peach-branch.world
+peach-trail755.uk
 peachcalories.net
 peachgangtr.com
 peachlamps.com
@@ -155760,6 +155795,7 @@ poubelle-automatique.org
 poubelle-du.net
 poubelle.com
 poucet.org
+poudong.com
 pouet.xyz
 poulling.com
 poulpe-royal.fr
@@ -159846,6 +159882,7 @@ qf1tqu1x124p4tlxkq.tk
 qf669.top
 qf7xkp.info
 qfavori.com
+qfdxp.com
 qfhh3mmirhvhhdi3b.cf
 qfhh3mmirhvhhdi3b.ga
 qfhh3mmirhvhhdi3b.gq
@@ -162525,6 +162562,7 @@ ranirani.space
 rank.exchange
 rankable.com
 rankapps.tk
+rankbro.com
 rankermath.com.tr
 rankgapla.cf
 rankgapla.ga
@@ -167155,6 +167193,7 @@ rnresumeweekly.com
 rnreventsnow.com
 rnrsqywhft.ga
 rns-50.ru
+rnslogistik.com
 rnstage-rent.info
 rnstage-sale.info
 rntmail.online
@@ -168440,6 +168479,7 @@ rqjjf.live
 rqlrf.com
 rqmail.xyz
 rqmtg.com
+rqpfk.com
 rqt8bw.info
 rqu.us
 rqvph.site
@@ -169637,6 +169677,7 @@ ryng.site
 ryniepost.com
 ryno-4wd.com
 rynooffroad.com
+rynro.com
 ryoblog.com
 ryoir.biz.id
 ryounge.com
@@ -184374,6 +184415,7 @@ subneking.cf
 subneking.tk
 subnest.net
 subnine.net
+suboys.com
 subparal.ml
 subpastore.co
 subpoenameltd.com
@@ -187856,6 +187898,7 @@ tasiw.com
 task-list.ru
 taskboard.app
 taskfl.ru
+taskflow.icu
 taskforcetech.com
 taskify.sbs
 taskmind.icu
@@ -189360,6 +189403,7 @@ temp-mail.web.id
 temp-mail.website
 temp-mail.work
 temp-mail.world
+temp-mail2.org
 temp-mailbox.net
 temp-mailer.dynv6.net
 temp-mailfb.shop
@@ -196989,6 +197033,7 @@ trepsels.live
 trepsels.online
 trepsels.services
 trepsels.world
+treqo.icu
 trerwe.online
 trescoll.ml
 tresczx.store
@@ -204071,6 +204116,7 @@ vegasworlds.com
 vegawaves.com
 vegemail.com
 vegemite.xyz
+vegeox.com
 vegetabsmail.com
 vegetariansafitri.biz
 vegg.com
@@ -207009,6 +207055,7 @@ voltax.cfd
 volthdas.gq
 voltify.cfd
 voltix.my.id
+voltlane.sbs
 voltr.click
 voltravia.cfd
 voltxsports.com
@@ -210606,6 +210653,7 @@ wgw365.com
 wgweddxy.shop
 wgwpyi.site
 wgwsgz.tokyo
+wgxdq.net
 wgz.cz
 wgztc71ae.pl
 wh-7676.com
@@ -212209,6 +212257,7 @@ wnetz.pl
 wnextaudit.com
 wngqkkzxei.ga
 wnklr.io
+wnlnc.net
 wnmail.top
 wnozr.icu
 wnpop.com
@@ -212471,6 +212520,7 @@ woodpine.bond
 woodpolar.bond
 woodquartz.cyou
 woodroastedcoffee.store
+woodsier.com
 woodsmail.bid
 woodsmart.cyou
 woodstack.dev
@@ -221340,6 +221390,7 @@ zenseo.net
 zenset.cfd
 zenskie-trusy.store
 zensolutions.info
+zenstack.icu
 zensuk.us
 zensurpirat.de
 zentaiji.biz

@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-23T01:58:03.318Z
+# Aggregated blacklist generated on 2026-12-23T08:32:18.485Z
  
 0-00.usa.cc
 0-30-24.com
@@ -23747,6 +23747,7 @@ abe.chola.my.id
 abe.norexa.biz.id
 abe2.tempdukviet.site
 abe9.tempdukviet.site
+abeceda.io
 abecekut.com
 abecmalis.com
 abed.ll47.net
@@ -30496,6 +30497,7 @@ alphaslot777.top
 alphatech.llc
 alphatechusainc.us
 alphatheblog.com
+alphatool.sbs
 alphatronic25k.io.vn
 alphaupsilon.thefreemail.top
 alphavenatus.com
@@ -41657,6 +41659,7 @@ bamastangguy.com
 bambase.com
 bambasmujer.com
 bambee.tk
+bambi.moe
 bambibaby.shop
 bambibutik.xyz
 bambis.cat
@@ -51626,6 +51629,7 @@ boxmy-files.online
 boxnavi.com
 boxnetmail.my
 boxnetmail.my.
+boxnewsusa.com
 boxnexa.com
 boxnguyenlieumeta.com
 boxo.trade
@@ -58328,6 +58332,7 @@ caruscloe.com
 carvaleters.com
 carvalhoconcept.com.br
 carvecolo.site
+carvedhugs.com
 carvehabi.xyz
 carver.com
 carver.website
@@ -59162,6 +59167,7 @@ caymanforsalebyowner.com
 cayoe.fun
 cayrdzhfo.pl
 cayre.fun
+cayugaflowyoga.com
 caywrisun.cf
 caywrisun.gq
 caywrisun.ml
@@ -65554,6 +65560,7 @@ cmcoen.com
 cmconv.com
 cmcosmetics.ru
 cmcproduce.com
+cmcstudd.com
 cmcvktwbxh.mailbo.store
 cmd368casino.net
 cmdg.laste.ml
@@ -66333,6 +66340,7 @@ coe.luk2.com
 coeap.com
 coeconmi4793.a.lofteone.ru
 coedu.us
+coeduca.us
 coeducamail.com
 coeducati.ru
 coefuij0tk.mailbo.store
@@ -66520,6 +66528,7 @@ coit40ldsz.mailbo.store
 coitmail.com
 coizy.tech
 cojita.com
+cojqh5.com
 cojuegodelaruleta.co
 cok.3utilities.com
 cok.org.uk
@@ -70261,6 +70270,7 @@ crittrdtx7.mailbo.store
 crivaty.com
 crja.dung2tb.io.vn
 crjfpxqpfu.mailbo.store
+crjmf.com
 crjtvgaj.shop
 crk.dropmail.me
 crk.review
@@ -77667,6 +77677,7 @@ dfworld.net
 dfwpauzbc.shop
 dfwrw3lfk4.mailbo.store
 dfwyard.com
+dfwzm.net
 dfxgbcxfv.cloud
 dfxr.dung2tb.io.vn
 dfxrgtr67yrf.usa.cc
@@ -86678,6 +86689,7 @@ edealtogo.com
 edec-me.com
 edectus.com
 edeedu.icu
+edelehotel.vn
 edelion.site
 edelweis.website
 edelweisstokio.iigmail.com
@@ -88226,6 +88238,7 @@ ekmd.freeml.net
 ekmektarifi.com
 ekmekvepasta.online
 ekmekvepasta.xyz
+ekncbh.shop
 eknowapp.com
 eknqgq.info
 eknqz03jor.mailbo.store
@@ -104683,6 +104696,7 @@ fusion.milltrill.com
 fusion.oldoutnewin.com
 fusionbeeswarm.33mail.com
 fusiondesignstudio.net
+fusionferns.monster
 fusioninbox.com
 fusioninvoice.net
 fusionmeet.my.id
@@ -113282,6 +113296,7 @@ gpfgsj4rss.mailbo.store
 gpfvsndjlz.ga
 gpg.yomail.info
 gpgafiqolc.mailbo.store
+gpgrl.net
 gpgsmnuecp.mailbo.store
 gphsw.info
 gphw.luk2.com
@@ -122158,6 +122173,7 @@ hlyu.10mail.org
 hlz.spymail.one
 hm-robertson.net
 hm.laste.ml
+hm.pointnexus.org
 hm.qpoe.com
 hm.virtualnetia.de
 hm02.app
@@ -124586,6 +124602,7 @@ hphvp2nwwc.mailbo.store
 hpif.com
 hpiinspectionservices.com
 hpinfomedia.de
+hpinfra.in
 hpj4l28.loseyourip.com
 hpjlxq33ru.mailbo.store
 hpjs0ni5ht.mailbo.store
@@ -136613,6 +136630,7 @@ jasmierodgers.ga
 jasmin-masaj.xyz
 jasmineorchard.cloud
 jasmineplacementservices.com
+jasminepoint809.world
 jasmineriverside.org
 jasminesports.com
 jasminsusan.paris-gmail.top
@@ -137886,6 +137904,7 @@ jfxklwyj.shop
 jfxleaepts.mailbo.store
 jfxyl.anonbox.net
 jfxz.saucent.online
+jfzds.com
 jfzq.spymail.one
 jg.antiqueras.cfd
 jg.de
@@ -138151,6 +138170,7 @@ jhwgfa94.grok-mail.co
 jhwrooe9.onaikan.shop
 jhx6fwwsed.mailbo.store
 jhxl.org
+jhyf6d64dfff.sbs
 jhyn6kokvj.mailbo.store
 jhzw.com
 ji-a.cc
@@ -143921,6 +143941,7 @@ kdesignstudio.com
 kdewa.top
 kdfgedrdf57mmj.ga
 kdfoxu83dq.mailbo.store
+kdfwh.net
 kdg.33mail.com
 kdg.emlpro.com
 kdgpht.site
@@ -147765,6 +147786,7 @@ koruklrujz.mailbo.store
 korun.shop
 korundjgvx.mailbo.store
 korutbete.cf
+korvacaano218.cloud
 korvanta.cfd
 korvax.cfd
 korymix.com
@@ -148109,6 +148131,7 @@ kqqe.email
 kqqtgpgql7.mailbo.store
 kqr.laste.ml
 kqta.com
+kqtpz.com
 kqtsg.com
 kqu0mc0chl.mailbo.store
 kqu8bnit.zaentq.shop
@@ -148882,6 +148905,7 @@ kuc2w38qio.mailbo.store
 kucasinous.com
 kuch.us
 kuchenmobel-berlin.ovh
+kuchniababciheli.pl
 kuchniee.eu
 kuciemba60.tastyarabicacoffee.com
 kucing99.com
@@ -156396,6 +156420,7 @@ lnca.com
 lncecdngyf.mailbo.store
 lncjh.com
 lncredibleadventures.com
+lncyms.com
 lndex.net
 lndex.org
 lndon.pl
@@ -157519,6 +157544,7 @@ lortavixen.io.vn
 lortemail.dk
 lortoero.org
 lorvi.shop
+lorvisoaro.org
 lorvyns.com
 lorxzlvnds.mailbo.store
 lorzens.com
@@ -166879,6 +166905,7 @@ martyroml.ru
 martysparadox.net
 martystahl.com
 martyvole.ml
+marufprime.store
 marui.my.id
 marukushino.co.jp
 marumaru.live
@@ -168480,6 +168507,7 @@ mdx3jy6hom.mailbo.store
 mdxjt27m.eskulkulnrth.biz.id
 mdxriwjen7.mailbo.store
 mdy55nd6.edit4u.org
+mdylcvg8.mailosaur.net
 mdz.email
 mdz39f-mail.xyz
 mdzcl1.site
@@ -169506,6 +169534,7 @@ meltp.com
 meltwaterdrive.cd
 melverly.com
 melvinscharity.org
+melvotearia.world
 melwood.ru
 melx8v9z.luksarcenter.ru
 melyshop.es
@@ -173386,6 +173415,7 @@ mnhxted.ga
 mniks.site
 mniloasderf.tk
 mnis7mt824.mailbo.store
+mnisjk.com
 mniv5kl17i.mailbo.store
 mniz0uxjoy.mailbo.store
 mnjnim.teml.net
@@ -184019,6 +184049,7 @@ nghiencuuquocte.com
 nghienplus.io.vn
 nghienplus.store
 nghienthai.net
+nghientrick.vn
 nghimmo.io.vn
 nghivpn.io.vn
 ngidddy5hr.mailbo.store
@@ -185148,6 +185179,7 @@ njmbo0wg.cse445.com
 njmsm.com
 njmvepx78b.mailbo.store
 njn1v8cipp.mailbo.store
+njnalgene.com
 njneuropathyhealing.com
 njnh.emlhub.com
 njniphejoc.mailbo.store
@@ -185712,9 +185744,11 @@ noaddedpulp.com
 noadmin.top
 noah.cc
 noahfleisher.com
+noahmeyer.cloud
 noahmullette-gillman.com
 noahsachsgolf.com
 noahsautos.com
+noahspencer378.tech
 noahus.biz.id
 noahus.web.id
 noahvember.com
@@ -186353,6 +186387,7 @@ nordsecmedia.com
 norech.com
 norecue.online
 noreella.xyz
+noreer.net
 noref.in
 noref.online
 noreferrer.net
@@ -189161,6 +189196,7 @@ oakboreal.cyou
 oakbrookofficecleaning.com
 oakcanvas.fr
 oakcanvas906.ca
+oakclock863.uk
 oakdusk.cyou
 oakember.cyou
 oakenfieldservices.com
@@ -198535,6 +198571,7 @@ paydayloanyes.biz
 paydayoansangely.co.uk
 paydaypoll.org
 paydayquiduk.co.uk
+paydayzone.com
 paydide.tk
 paydihill5584.a.lofteone.ru
 paydo.uno
@@ -199151,6 +199188,7 @@ peaceridesla.org
 peaceriver.com
 peacewellbeings.com
 peach-branch.world
+peach-trail755.uk
 peachcalories.net
 peachgangtr.com
 peachlamps.com
@@ -205387,6 +205425,7 @@ poubelle.com
 poubelle.fr.nf
 poucet.org
 poudm7k7.qeany.buzz
+poudong.com
 pouet.xyz
 poulling.com
 poulpe-royal.fr
@@ -210905,6 +210944,7 @@ qfbpkew7rz.mailbo.store
 qfd.anonaddy.com
 qfd.luk2.com
 qfdan43s.zentusza.shop
+qfdxp.com
 qfed4frk.shuangxi.my.id
 qfem.kvodaro428.biz.id
 qfeqw9wjdg.mailbo.store
@@ -215300,6 +215340,7 @@ rank-expleo.mailinator.com
 rank.exchange
 rankable.com
 rankapps.tk
+rankbro.com
 rankermath.com.tr
 rankgapla.cf
 rankgapla.ga
@@ -220820,6 +220861,7 @@ rnrsqywhft.ga
 rns-50.ru
 rnsbsgygwn.mailbo.store
 rnsfkepgqg.mailbo.store
+rnslogistik.com
 rnstage-rent.info
 rnstage-sale.info
 rnsuk4uzfd.mailbo.store
@@ -222314,6 +222356,7 @@ rqnd9byj.tango.sunoz.asia
 rqnjn5zo.meinto.sbs
 rqnxtypkj4.mailbo.store
 rqozbgzm4r.mailbo.store
+rqpfk.com
 rqpl.yomail.info
 rqqegeny5l.mailbo.store
 rqqkmggopq.mailbo.store
@@ -224088,6 +224131,7 @@ ryng.site
 ryniepost.com
 ryno-4wd.com
 rynooffroad.com
+rynro.com
 ryo1kfgazz.mailbo.store
 ryo9d1.petinggiean.tech
 ryoblog.com
@@ -241759,6 +241803,7 @@ subneking.cf
 subneking.tk
 subnest.net
 subnine.net
+suboys.com
 subparal.ml
 subpastore.co
 subpoenameltd.com
@@ -246106,6 +246151,7 @@ task-list.ru
 task.mailbo.store
 taskboard.app
 taskfl.ru
+taskflow.icu
 taskforcetech.com
 taskify.sbs
 taskmind.icu
@@ -247935,6 +247981,7 @@ temp-mail.web.id
 temp-mail.website
 temp-mail.work
 temp-mail.world
+temp-mail2.org
 temp-mailbox.net
 temp-mailer.dynv6.net
 temp-mailfb.shop
@@ -251738,6 +251785,7 @@ thosefeard.xyz
 thoseintransition.org
 thoskin.site
 thot.fail
+thot.live
 thotels.net
 thothadvisory.co
 thotwerx.com
@@ -256763,6 +256811,7 @@ trepsels.online
 trepsels.services
 trepsels.world
 treq.10mail.org
+treqo.icu
 trerwe.online
 tresabeas3647.a.lofteone.ru
 trescoll.ml
@@ -266902,6 +266951,7 @@ vegasworlds.com
 vegawaves.com
 vegemail.com
 vegemite.xyz
+vegeox.com
 vegetabsmail.com
 vegetariansafitri.biz
 vegg.com
@@ -270559,6 +270609,7 @@ voltax.cfd
 volthdas.gq
 voltify.cfd
 voltix.my.id
+voltlane.sbs
 voltr.click
 voltravia.cfd
 volttemppref2915.a.lofteone.ru
@@ -272400,6 +272451,7 @@ w29ab8rqr1.mailbo.store
 w2ah90dl.zktqy.zee.asia
 w2by3rh5pe.mailbo.store
 w2csvco8.zjoa.chqtgpt.me
+w2df.cegll.site
 w2fdsqdhgr.xyz
 w2go.xyz
 w2hf2ue.cse445.com
@@ -275749,6 +275801,7 @@ wgwegrutui.usa.cc
 wgwpyi.site
 wgwsgz.tokyo
 wgxathrfhn.mailbo.store
+wgxdq.net
 wgxfsp9uzn.mailbo.store
 wgy7kyf0.n8nshop.com
 wgz.cz
@@ -277808,6 +277861,7 @@ wnk57.anonbox.net
 wnklr.io
 wnkoitunuh.mailbo.store
 wnkz.luk2.com
+wnlnc.net
 wnlyra6idb.mailbo.store
 wnmail.top
 wnmjtbiip4.mailbo.store
@@ -278140,6 +278194,7 @@ woodpolar.bond
 woodquartz.cyou
 woodroastedcoffee.store
 woodshape2814.lofteone.ru
+woodsier.com
 woodsmail.bid
 woodsmart.cyou
 woodstack.dev
@@ -292063,6 +292118,7 @@ zenseo.net
 zenset.cfd
 zenskie-trusy.store
 zensolutions.info
+zenstack.icu
 zensuk.us
 zensurpirat.de
 zentaiji.biz

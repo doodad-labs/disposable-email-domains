@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-22T20:14:11.081Z
+# Aggregated blacklist generated on 2026-12-23T01:58:03.318Z
  
 0-00.usa.cc
 0-30-24.com
@@ -193317,6 +193317,7 @@ oplimcha.org
 oplimhnsas.com
 oplimni.com
 opline2.net
+oplix.lat
 oplj.com
 opljggr.org
 oplk71fvf.buzz
@@ -277408,6 +277409,7 @@ wj7qzenox9.gq
 wj7qzenox9.ml
 wj7qzenox9.tk
 wj7zrk5y.jebew.my.id
+wjafb.anonbox.net
 wjah.hair
 wjah.skin
 wjahwzbegs.mailbo.store

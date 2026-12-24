@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-23T22:36:19.689Z
+# Aggregated blacklist generated on 2026-12-24T04:58:15.098Z
  
 0-00.usa.cc
 0-30-24.com
@@ -8957,6 +8957,7 @@
 3fd1bir.saucent.online
 3fd3wbhyrm.mailbo.store
 3fdn.com
+3fduj.anonbox.net
 3ffgv3wv.chqtgpt.in
 3fgecs9nae.mailbo.store
 3fgnxkmk.hurryut.buzz
@@ -206987,6 +206988,7 @@ pristineused.com
 priton.me
 pritty01.igg.biz
 pritty02.igg.biz
+priv-mail.com
 priv.beastemail.com
 priv8.is
 priv8dns.net

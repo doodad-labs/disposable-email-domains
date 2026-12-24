@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-24T13:17:16.685Z
+# Aggregated blacklist generated on 2026-12-24T19:47:08.056Z
  
 0-00.usa.cc
 0-30-24.com
@@ -61620,6 +61620,7 @@ chatgptmail.shop
 chatgpto.nl
 chatgptstockindia.com
 chatgptt.biz.id
+chatgpttopdfextension.com
 chatgptuk.pp.ua
 chatgptuy.my.id
 chatgtporg.eu.cc
@@ -171941,6 +171942,7 @@ minh.ccpro.click
 minh1.idhmz.io.vn
 minh2.idhmz.io.vn
 minhaishop.click
+minhanhtran.space
 minhanhvpn.com
 minhas.org
 minhaz.anonaddy.com

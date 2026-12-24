@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-24T04:58:15.098Z
+# Aggregated blacklist generated on 2026-12-24T13:17:16.685Z
  
 0-30-24.com
 0-attorney.com
@@ -12553,6 +12553,7 @@ abnermontessori.org
 abnovel.com
 abnscripts.com
 abnuri.biz.id
+abnuri.web.id
 aboba.com
 abobrain.mobi
 abodemaldives.com
@@ -17547,6 +17548,7 @@ alldc.website
 alldelhiescort.com
 alldirectbuy.com
 alldiscount.icu
+alldochina.com
 alldone.top
 alldotted.com
 alldrys.com
@@ -20737,6 +20739,7 @@ aophong.org
 aorecd.online
 aorne.online
 aoroi.click
+aorreng.com
 aorry.live
 aortastudio.com
 aortec.com.cn
@@ -27126,6 +27129,7 @@ ballballsoft.com
 balldiffuser.com
 balle.com
 ballenas.info
+ballerpandey.casa
 ballerstreat.com
 ballground.ml
 ballhallsports.com
@@ -28841,6 +28845,7 @@ beautifulsmile.info
 beautifulsmileshollywood.com
 beautifybrides.com
 beautifybyk.com
+beautilux.com
 beautt.online
 beautty.online
 beautu.online
@@ -32205,6 +32210,7 @@ biocompute.africa
 biodegrmails.ru
 biodieselrevealed.com
 biodomstroy.ru
+biodunlvds.com
 biodynamail.ru
 biodynamicchildbirth.org
 biodynamicman.com
@@ -61611,6 +61617,7 @@ dsas.de
 dsasd.com
 dsasik.shop
 dsatpv.ru
+dsbbpliw.web.id
 dsbe.makeup
 dscc.net
 dschat.asia
@@ -62540,6 +62547,7 @@ dx8tkk.com
 dxbcontractquick.xyz
 dxbmaintenanceuae.xyz
 dxbrepairquick.xyz
+dxbtechnology.com
 dxdblog.com
 dxecig.com
 dxice.com
@@ -66644,6 +66652,7 @@ employmentagencyusa.com
 employmentcontract.works
 employmentpartnersinc.com
 employzzfh.space
+empmail.shop
 empondica.site
 empos.nl
 empower-solar.com
@@ -80530,6 +80539,7 @@ genshinguide.cc
 genshinplus.cc
 genshinzone.cc
 genshure.com
+gensmail.com
 genstarcapital.com
 gentag.sbs
 gentakusumo.xyz
@@ -93558,6 +93568,7 @@ hotoelecfl.com
 hotofficemaxstoresale.net
 hotoffmypress.info
 hotomail.fr
+hotoneaudio.com
 hotonlinesalejerseys.com
 hototmail.com
 hotpcompnet.ga
@@ -99622,6 +99633,7 @@ institutoeuropeopigmalion.com
 institutomarchetti.com
 institutosantalucia.com.br
 instmail.uk
+instorecorp.cn
 instorele.com
 instpic.club
 instragmail.online
@@ -119774,6 +119786,7 @@ lulumoda.com
 lum25kcredit.io.vn
 lumabyte.store
 lumail.com
+lumano.cfd
 lumao.email
 lumao0724.ggff.net
 lumatera.xyz
@@ -120609,6 +120622,7 @@ mabafe.com
 mabarpubg.zapto.org
 mabermail.com
 mabh65.ga
+mabk.ru
 mablebags.com
 mablofsouthernwi.com
 maboard.com
@@ -126608,6 +126622,7 @@ mctechsystem.com
 mcthomaslaw.com
 mcthule.com
 mctsales.com
+mctv.co.tz
 mctware.com
 mcudj.us
 mcuma.com
@@ -126935,6 +126950,7 @@ mediabox-iptv.com
 mediacentercity.com
 mediacine.com
 mediacrushing.com
+mediadc.co.uk
 mediadelta.com
 mediaeast.uk
 mediafate.com
@@ -131388,6 +131404,7 @@ moewave.com
 moewiki.com
 moewp.com
 moewww.com
+mofcom.lat
 mofiduljamal.com
 mofkac.tk
 mofox.store
@@ -148510,6 +148527,7 @@ paito4d.org
 paiucil.com
 paixas.de
 pajamaprofits.com
+pajarillamail.club
 pajazzos.online
 pajjys.com
 pak-ab.company
@@ -148612,6 +148630,7 @@ paleoceanomy.com
 paleocmail.ru
 paleoencefl.com
 paleoethmalu.ru
+paleoethnlly.ru
 paleofix.xyz
 paleogramalu.ru
 paleomail.com
@@ -151644,6 +151663,7 @@ pezmail.biz
 pfaendxbahn.online
 pfaf.org
 pfaure.fr
+pfcgw.com
 pfcog.net
 pfdkxxwwbw.ga
 pfeifer.is
@@ -157009,6 +157029,7 @@ primewire-movies.biz
 primewren.bond
 primex.club
 primhealth.com
+primishop.com
 primonet.pl
 primormail.com
 primory.xyz
@@ -161848,6 +161869,7 @@ radarcloak.com
 radardetectorhunt.com
 radardetectorshuck.site
 radarfind.com
+radarlumen.com
 radarscout.com
 radarssalts.top
 radbandz.com
@@ -168060,6 +168082,7 @@ roskaltprec.ga
 roskaltprec.tk
 roskomnadzor.gay
 roslek.com
+roslit.site
 roslodka.ru
 roslogisticsusa.com
 rosmillo.com
@@ -179514,6 +179537,7 @@ sobeatsdrdreheadphones1.com
 sobecoupon.com
 sobeessentialenergy.com
 soberpuzzle.com
+sobesportsagency.com
 sobhahartlandservices.com
 sobhluk.web.id
 sobi.pw
@@ -184926,6 +184950,7 @@ sumwan.com
 sun-car.ru
 sun-star-takeaway.com
 sun-trial.com
+sun.web.id
 sun8282.net
 sunade.cloud
 sunamber.cyou
@@ -199656,6 +199681,7 @@ uaspart107.com
 uasregistry.net
 uasumail.com
 uat6m3.pl
+uatair.com
 uathg.live
 uatop.in
 uaucriativa.com
@@ -204411,6 +204437,7 @@ venusen.press
 venusfactorreviews.co
 venusgmv.net
 venuslifestyle.es
+venusmach.com
 venusocks.ru
 venusportfolio.com
 venusstri.com
@@ -207457,6 +207484,7 @@ vpsorg.top
 vpsr.com
 vpsrec.com
 vpsresell.com
+vpsroom.com
 vpsscaler.com
 vpstalk.com
 vpstraffic.com
@@ -207710,6 +207738,7 @@ vtoan.store
 vtoanemailvipdangcap.top
 vtoasik.ru
 vtoe.com
+vtoeio.web.id
 vtol.us
 vtolat.icu
 vtop10.site
@@ -208399,6 +208428,7 @@ waikinyxt.site
 wailink88.com
 wailo.cloudns.asia
 waimaopaimnig.com
+waimaoyun.com.cn
 waimate.info
 waisfoundation.com
 wait1982.store
@@ -215048,6 +215078,7 @@ xinwangcai.xyz
 xinwangyl.net
 xinxia.digital
 xinxianguo.xyz
+xinyeanfurniture.com
 xinyimeter.com
 xinyushe.com
 xinyuzu.com
@@ -223257,6 +223288,7 @@ zzi.us
 zzjbfwqi.shop
 zzk0.camdvr.org
 zzmail.fr
+zzmingyang.com
 zzn.com
 zzom.co.uk
 zzoohher.cfd

@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-24T04:58:15.098Z
+# Aggregated blacklist generated on 2026-12-24T13:17:16.685Z
  
 0-00.usa.cc
 0-30-24.com
@@ -23908,6 +23908,7 @@ abnermontessori.org
 abnovel.com
 abnscripts.com
 abnuri.biz.id
+abnuri.web.id
 abo-free.fr.nf
 aboba.com
 abobrain.mobi
@@ -29946,6 +29947,7 @@ alldc.website
 alldelhiescort.com
 alldirectbuy.com
 alldiscount.icu
+alldochina.com
 alldone.top
 alldotted.com
 alldryc.33mail.com
@@ -33479,6 +33481,7 @@ aor0.tieumuoishop.io.vn
 aorecd.online
 aorne.online
 aoroi.click
+aorreng.com
 aorry.live
 aortastudio.com
 aortec.com.cn
@@ -41567,6 +41570,7 @@ ballballsoft.com
 balldiffuser.com
 balle.com
 ballenas.info
+ballerpandey.casa
 ballerstreat.com
 ballground.ml
 ballhallsports.com
@@ -43668,6 +43672,7 @@ beautifulsmile.info
 beautifulsmileshollywood.com
 beautifybrides.com
 beautifybyk.com
+beautilux.com
 beautt.online
 beautty.online
 beautu.online
@@ -47510,6 +47515,7 @@ biocompute.africa
 biodegrmails.ru
 biodieselrevealed.com
 biodomstroy.ru
+biodunlvds.com
 biodynamail.ru
 biodynamicchildbirth.org
 biodynamicman.com
@@ -70101,6 +70107,7 @@ creo.cad.edu.gr
 creo.cloudns.cc
 creo.ctu.edu.gr
 creo.nctu.me
+creo.site
 creo.tips
 creoebs.com
 creou.dev
@@ -84563,6 +84570,7 @@ dxbcontractquick.xyz
 dxbdbzcd.biyzkcvp.biz.id
 dxbmaintenanceuae.xyz
 dxbrepairquick.xyz
+dxbtechnology.com
 dxciwmcv9y.mailbo.store
 dxdblog.com
 dxdkaiz8.minukan.asia
@@ -90199,6 +90207,7 @@ employmentagencyusa.com
 employmentcontract.works
 employmentpartnersinc.com
 employzzfh.space
+empmail.shop
 empmwvnihe.mailbo.store
 empo.10mail.org
 empondica.site
@@ -98645,6 +98654,7 @@ fi88bet.info
 fi96.dung2tb.io.vn
 fia7uapf.balloz.sbs
 fiacre.tk
+fiahdw.vtoeio.web.id
 fialh.xyz
 fiallaspares.com
 fiam.club
@@ -107879,6 +107889,7 @@ genshinguide.cc
 genshinplus.cc
 genshinzone.cc
 genshure.com
+gensmail.com
 genstarcapital.com
 gentag.sbs
 gentakusumo.xyz
@@ -109920,6 +109931,7 @@ girth.xyz
 girtipo.com
 girus.com.br
 giscfm1jgc.mailbo.store
+gisella.herbert1818.site
 gishpuppy.com
 gisinfotech.net
 gislinghamsilverband.com
@@ -124146,6 +124158,7 @@ hotoelecfl.com
 hotofficemaxstoresale.net
 hotoffmypress.info
 hotomail.fr
+hotoneaudio.com
 hotonlinesalejerseys.com
 hototmail.com
 hotpcompnet.ga
@@ -132153,6 +132166,7 @@ institutoeuropeopigmalion.com
 institutomarchetti.com
 institutosantalucia.com.br
 instmail.uk
+instorecorp.cn
 instorele.com
 instpic.club
 instragmail.online
@@ -159122,6 +159136,7 @@ lum25kcredit.io.vn
 lum5chdvig.mailbo.store
 lumabyte.store
 lumail.com
+lumano.cfd
 lumao.email
 lumao0724.ggff.net
 lumatera.xyz
@@ -160736,6 +160751,7 @@ mabentri3865.a.lofteone.ru
 mabermail.com
 mabeslapaz.igg.biz
 mabh65.ga
+mabk.ru
 mablebags.com
 mablofsouthernwi.com
 maboard.com
@@ -168345,6 +168361,7 @@ mcthomaslaw.com
 mcthule.com
 mctqxn4l.mailosaur.net
 mctsales.com
+mctv.co.tz
 mctware.com
 mcu.laste.ml
 mcu5im9w.niukana.sbs
@@ -168779,6 +168796,7 @@ mediabox-iptv.com
 mediacentercity.com
 mediacine.com
 mediacrushing.com
+mediadc.co.uk
 mediadelta.com
 mediaeast.uk
 mediafate.com
@@ -173998,6 +174016,7 @@ moewave.com
 moewiki.com
 moewp.com
 moewww.com
+mofcom.lat
 mofiduljamal.com
 mofirid2074.a.lofteone.ru
 mofkac.tk
@@ -197019,6 +197038,7 @@ paixas.de
 paiy.emlhub.com
 pajaam.slmail.me
 pajamaprofits.com
+pajarillamail.club
 pajazzos.online
 pajero.ygto.com
 pajh6g3i1h.mailbo.store
@@ -197129,6 +197149,7 @@ paleoceanomy.com
 paleocmail.ru
 paleoencefl.com
 paleoethmalu.ru
+paleoethnlly.ru
 paleofix.xyz
 paleogramalu.ru
 paleomail.com
@@ -200512,6 +200533,7 @@ pfaendxbahn.online
 pfaf.org
 pfah9hsrta.mailbo.store
 pfaure.fr
+pfcgw.com
 pfcog.net
 pfdeidox.moneyizi.com.br
 pfdkxxwwbw.ga
@@ -206852,6 +206874,7 @@ primewire-movies.biz
 primewren.bond
 primex.club
 primhealth.com
+primishop.com
 primonet.pl
 primormail.com
 primory.xyz
@@ -214542,6 +214565,7 @@ radarcloak.com
 radardetectorhunt.com
 radardetectorshuck.site
 radarfind.com
+radarlumen.com
 radarmail.lavaweb.in
 radarscout.com
 radarssalts.top
@@ -221827,6 +221851,7 @@ roskaltprec.ga
 roskaltprec.tk
 roskomnadzor.gay
 roslek.com
+roslit.site
 roslodka.ru
 roslogisticsusa.com
 rosmillo.com
@@ -236172,6 +236197,7 @@ sobeatsdrdreheadphones1.com
 sobecoupon.com
 sobeessentialenergy.com
 soberpuzzle.com
+sobesportsagency.com
 sobhahartlandservices.com
 sobhluk.web.id
 sobi.pw
@@ -242381,6 +242407,7 @@ sun.emlhub.com
 sun.favbat.com
 sun.iki.kr
 sun.viewdns.net
+sun.web.id
 sun8282.net
 sunade.cloud
 sunamber.cyou
@@ -260371,6 +260398,7 @@ uasregistry.net
 uasumail.com
 uat.laste.ml
 uat6m3.pl
+uatair.com
 uathg.live
 uatop.in
 uatqburteq.mailbo.store
@@ -267265,6 +267293,7 @@ venusen.press
 venusfactorreviews.co
 venusgmv.net
 venuslifestyle.es
+venusmach.com
 venusocks.ru
 venusportfolio.com
 venusstri.com
@@ -270091,6 +270120,7 @@ vm3531397.firstbyte.club
 vm4836504.firstbyte.club
 vm4996347.firstbyte.club
 vm4n4r09.q7mz.capzy.store
+vm5033115.firstbyte.club
 vm6qmshy7z.mailbo.store
 vm9wsyf8cq.mailbo.store
 vma673bz.premiumken.cfd
@@ -271102,6 +271132,7 @@ vpsorg.top
 vpsr.com
 vpsrec.com
 vpsresell.com
+vpsroom.com
 vpsscaler.com
 vpstalk.com
 vpstraffic.com
@@ -272981,6 +273012,7 @@ waikinyxt.site
 wailink88.com
 wailo.cloudns.asia
 waimaopaimnig.com
+waimaoyun.com.cn
 waimate.info
 wairenress6014.a.lofteone.ru
 waisfoundation.com
@@ -280021,6 +280053,7 @@ www.raymanmail.com
 www.redpeanut.com
 www.rosedaleplumbing.ca
 www.sablecc.com
+www.sbs.co.kr.rao.kr
 www.sbs.co.kr.uko.kr
 www.sbs.co.kr.vay.kr
 www.seondes.com
@@ -282334,6 +282367,7 @@ xinwangcai.xyz
 xinwangyl.net
 xinxia.digital
 xinxianguo.xyz
+xinyeanfurniture.com
 xinyimeter.com
 xinyushe.com
 xinyuzu.com
@@ -295337,6 +295371,7 @@ zzd.ariescc.site
 zzd.emlpro.com
 zzdccww.dpdns.org
 zzdszzv.usa.cc
+zzdy.dsbbpliw.web.id
 zze63a5f5addae.v6.army
 zzel.aroukhza.web.id
 zzem.asloavjm.web.id
@@ -295363,6 +295398,7 @@ zzllj.cashbenties.com
 zzm4ttip2l.mailbo.store
 zzmail.fr
 zzmh.wcvnihilx.my.id
+zzmingyang.com
 zzmpf.umkmind.cfd
 zzmqdltwhn.mailbo.store
 zzmremfzfn.mailbo.store

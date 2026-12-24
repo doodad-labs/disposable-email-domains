@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-24T19:47:08.056Z
+# Aggregated blacklist generated on 2026-12-24T23:54:58.584Z
  
 0-30-24.com
 0-attorney.com
@@ -33923,6 +33923,7 @@ bluestars.cc
 bluesteedgames.com
 bluestonefield.vip
 bluestonethreads.com
+bluestory.fr
 bluesubie.com
 bluetech.help
 bluetnc.com
@@ -46765,6 +46766,7 @@ cloutlet-vips.com
 clovendo.com
 clover-limerick.com
 clover-point.uk
+clovercompass87.info
 cloverdelights.com
 cloverdelldesign.com
 clovergy.co
@@ -79079,6 +79081,7 @@ galeriasmerida.com
 galerielarochelle.com
 galerysport.com
 galeswordfoul.website
+galetta.dev
 galgame.us
 galhan.my.id
 galice.info
@@ -111425,6 +111428,7 @@ krixis.site
 kriyakinesis.com
 krjackpotcity.com
 krjjqt.us
+krjwo.site
 krkeys.com
 krkk.com
 krksij.icu
@@ -123630,6 +123634,7 @@ mailzi.ru
 mailzilla.com
 mailzilla.org
 mailzinoit.com
+mailzippy.top
 mailziq.com
 mailzone38.click
 mailzxc.pl
@@ -146318,6 +146323,7 @@ orceqjqw.top
 orchang.shop
 orchardbold.bond
 orchardboreal.cyou
+orchardcrossing.uk
 orcharddawn.cyou
 orcharddusk72.bond
 orchardlotus.bond
@@ -154188,6 +154194,7 @@ plumevivid.bond
 plumewise.cyou
 plumezesty.bond
 plumfox.com
+plumlinen.cloud
 plumlytics.net
 plumosxxtz.space
 plumplaza.uk
@@ -161082,6 +161089,7 @@ quierolondres.com
 quieroparis.com
 quieropromo.com
 quiet-branch.com
+quietcove139.com
 quietcre.us
 quietdetour.me
 quietharborgroup.com
@@ -172331,6 +172339,7 @@ scarfga.com
 scarlatinfmals.com
 scarlet-lamp.pl
 scarlet.com
+scarletdune108.fr
 scarletlimo.com
 scarletrosefinch.com
 scarletstream.com
@@ -193280,6 +193289,7 @@ tikima.gq
 tikima.tk
 tikiriki.net
 tikisalesa.info
+tikitalons.net
 tikitrunk.com
 tikkahutindian.com
 tikkaindiantakeaway.com

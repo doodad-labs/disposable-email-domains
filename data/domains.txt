@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-24T23:54:58.584Z
+# Aggregated blacklist generated on 2026-12-25T04:44:59.141Z
  
 0-00.usa.cc
 0-30-24.com
@@ -4757,6 +4757,7 @@
 1uxjlcteyo.mailbo.store
 1uyx3mb9nd.mailbo.store
 1uzadgy0.bmzzuimu.biz.id
+1v-mail.cfd
 1v0lkkgv5h.mailbo.store
 1v2d953xv2.mailbo.store
 1v2rcchq5y.mailbo.store
@@ -36405,6 +36406,7 @@ aspen-terrace.fr
 aspenclean.net
 aspencloset.xyz
 aspenleitersewandvac.com
+aspenporch.net
 aspenridgemail.com
 aspenshipping.com
 aspensif.com
@@ -121153,6 +121155,7 @@ hidevak.com
 hideweb.xyz
 hidezzdnc.com
 hidheadlightconversion.com
+hiding-post.com
 hidingmail.com
 hidingmail.net
 hidingpost.com
@@ -176499,6 +176502,7 @@ mtempmail.com
 mtemr0vuk0.mailbo.store
 mtf0qr08ha.mailbo.store
 mtfciggs3v.mailbo.store
+mtfmi.anonbox.net
 mtfxhayd1e.mailbo.store
 mtgbvfxn.com
 mtgm.luk2.com
@@ -234427,6 +234431,7 @@ slanty.site
 slapcoffee.com
 slapmail.top
 slapmyglasssolar.com
+slappergiraffe.site
 slaprail.com
 slapsfromlastnight.com
 slarmail.com
@@ -257999,6 +258004,7 @@ ttdv9hn77k.mailbo.store
 ttdyeg3xva.mailbo.store
 tteb.emlhub.com
 ttedttei.shop
+tteessst.com
 ttekstormw.site
 tteokbokki.shop
 tteotted.shop

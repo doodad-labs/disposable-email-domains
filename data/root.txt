@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-24T23:54:58.584Z
+# Aggregated blacklist generated on 2026-12-25T04:44:59.141Z
  
 0-30-24.com
 0-attorney.com
@@ -2599,6 +2599,7 @@
 1usweb.com
 1utar.my
 1utk81n8xa0p5ue.xyz
+1v-mail.cfd
 1vbuy.com
 1vitsitoufficiale.com
 1vpn.net
@@ -23267,6 +23268,7 @@ aspen-terrace.fr
 aspenclean.net
 aspencloset.xyz
 aspenleitersewandvac.com
+aspenporch.net
 aspenridgemail.com
 aspenshipping.com
 aspensif.com
@@ -91135,6 +91137,7 @@ hidevak.com
 hideweb.xyz
 hidezzdnc.com
 hidheadlightconversion.com
+hiding-post.com
 hidingmail.com
 hidingmail.net
 hidingpost.com
@@ -178300,6 +178303,7 @@ slanty.site
 slapcoffee.com
 slapmail.top
 slapmyglasssolar.com
+slappergiraffe.site
 slaprail.com
 slapsfromlastnight.com
 slarmail.com
@@ -198072,6 +198076,7 @@ ttdesro.com
 ttdfytdd.ml
 ttds.space
 ttedttei.shop
+tteessst.com
 ttekstormw.site
 tteokbokki.shop
 tteotted.shop

@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-25T23:42:51.770Z
+# Aggregated blacklist generated on 2026-12-26T04:41:56.456Z
  
 0-00.usa.cc
 0-30-24.com
@@ -47962,6 +47962,7 @@ bitlisnemrut.com
 bitlly.xyz
 bitloan.one
 bitlove.world
+bitlover.email
 bitlucky.com
 bitlusa6864.lofteone.ru
 bitly.lol
@@ -67716,6 +67717,7 @@ congroli.tk
 congthanhtoan.website
 congthongtin247.net
 congtricra7553.a.lofteone.ru
+congtybliss.com
 congtymaydongphuc.org
 congtythangmay.top
 conicode.com
@@ -105270,6 +105272,7 @@ fytzbg30.zentokan.asia
 fyufyufdrysr.igg.biz
 fyvdetayq.cf
 fyvpdp5qcl.mailbo.store
+fyvqy.anonbox.net
 fyvu3qyg4y.mailbo.store
 fyvznloeal8.cf
 fyvznloeal8.ga
@@ -255265,6 +255268,7 @@ tori.ru
 torickcryp.gq
 torickcryp.tk
 torinc.net
+toris936.info
 toritorati.com
 torkakak.site
 torke235.biz.id

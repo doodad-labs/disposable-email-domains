@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-26T12:29:14.442Z
+# Aggregated blacklist generated on 2026-12-26T18:39:37.466Z
  
 0-00.usa.cc
 0-30-24.com
@@ -70212,6 +70212,7 @@ creek.poisedtoshrike.com
 creekbottomfarm.com
 creekmail.zzn.com
 creekmuseum.cloud
+creekway756.org
 creekwooddesoto.com
 creekwoodforestry.com
 creem.me
@@ -167248,6 +167249,7 @@ mars.pointbuysys.com
 mars666.ip-ddns.com
 marsalriera.com
 marsattack.com
+marsault.net
 marsbahisuyelik.com
 marsbahisyeniadres.com
 marsbet.biz
@@ -191884,6 +191886,7 @@ olchromlei.gq
 olchromlei.ml
 olcoab4n.tavqen230.biz.id
 olcvfbmwzc.mailbo.store
+old-lane.dev
 old-recipes.com
 old-street.info
 old-town.us
@@ -277664,6 +277667,7 @@ willosel.ml
 willosel.tk
 willoughbyengineering.com
 willow-bridge68.org
+willow-cottage.fr
 willowalpine.bond
 willowbendco.shop
 willowbold.bond

@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-26T18:39:37.466Z
+# Aggregated blacklist generated on 2026-12-26T23:24:37.785Z
  
 0-30-24.com
 0-attorney.com
@@ -388,6 +388,7 @@
 060gmail.com
 0614445.com
 061642.icu
+06192013.xyz
 0623456.com
 0624445.com
 062e.com
@@ -130866,6 +130867,7 @@ mizuhara.my.id
 mj3comunicaciones.es
 mjans.com
 mjbach.com
+mjcloud.biz.id
 mjdfv.com
 mjelearningcenter.com
 mjelthvv.shop
@@ -180514,6 +180516,7 @@ softlearnuk.com
 softlitceg.com
 softmail.site
 softmails.info
+softmailx.xyz
 softnews.su
 softonics.site
 softonix.software

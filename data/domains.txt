@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-27T18:43:12.778Z
+# Aggregated blacklist generated on 2026-12-27T23:30:48.638Z
  
 0-00.usa.cc
 0-30-24.com
@@ -95769,6 +95769,7 @@ fabhax.com
 fabi.patok.online
 fabianschlaepfer.com
 fabianschulz.mailer.me
+fabien-ruiz.com
 fabienpujol.com
 fabifnayh2.mailbo.store
 fabiofonseca.addymail.com
@@ -130915,6 +130916,7 @@ inbox888.com
 inboxalias.com
 inboxap.me
 inboxbear.com
+inboxcedarline.space
 inboxclean.com
 inboxclean.org
 inboxdesign.me
@@ -206064,6 +206066,7 @@ posteronwall.com
 posterxmtw.space
 postfach.cc
 postfach2go.de
+postfernway.website
 postgres-replication.org
 posthava.cf
 posthava.ga

@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-27T12:42:49.652Z
+# Aggregated blacklist generated on 2026-12-27T18:43:12.778Z
  
 0-30-24.com
 0-attorney.com
@@ -23005,6 +23005,7 @@ ashotmail.com
 ashow.me
 ashpond.xyz
 ashrraf.site
+ashstory.uk
 ashtangajakarta.com
 ashtdo.com
 ashtonpark.com
@@ -26635,6 +26636,7 @@ badazzvapez.com
 badboycompacttractor.com
 badboygirlpowa.com
 badboytractorpartsonline.com
+badcatbase.vip
 badce.com
 badceri.io
 badcreditcreditcheckpaydayloansloansloanskjc.co.uk
@@ -68170,6 +68172,7 @@ erelthy.tk
 erematotupet.host
 erempoweredlife.com
 erencan.ga
+erenna.info
 ereplyzy.com
 ererer.com
 erermail.com
@@ -86397,6 +86400,7 @@ grouseatlas.site
 grouvity.com
 grov.dk
 grovane.com
+grove-blossom.org
 groveamber.cyou
 groveamberu.cyou
 groveazure.cyou
@@ -172802,6 +172806,7 @@ savelives.org
 savemarlborocollege.org
 savemydinar.com
 savemytwinkies.com
+savena.dev
 saveourpress.com
 saveourswings.org
 saveoxfordstreet.com

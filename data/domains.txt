@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-27T23:30:48.638Z
+# Aggregated blacklist generated on 2026-12-28T04:53:56.149Z
  
 0-00.usa.cc
 0-30-24.com
@@ -200293,6 +200293,7 @@ pencalc.xyz
 pencap.info
 pencemaran.com
 pencilandmonk.org
+pencilment.com
 pencilwide.com
 pencilwide.net
 pendapatmini.net
@@ -213184,6 +213185,7 @@ qspwqf6.jejes.de
 qss8wemoqm.mailbo.store
 qssapps.website
 qst.freeml.net
+qstlz.anonbox.net
 qsuo.uno
 qsuri17j.youop.pr.itsrinaldo.net
 qsusi.cse445.com

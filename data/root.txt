@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-27T23:30:48.638Z
+# Aggregated blacklist generated on 2026-12-28T04:53:56.149Z
  
 0-30-24.com
 0-attorney.com
@@ -151453,6 +151453,7 @@ pencalc.xyz
 pencap.info
 pencemaran.com
 pencilandmonk.org
+pencilment.com
 pencilwide.com
 pencilwide.net
 pendapatmini.net

@@ -321,3 +321,5 @@ bitqate.com
 mailhub.pro
 # https://github.com/doodad-labs/disposable-email-domains/issues/57
 wayza.com
+# xmail.com is a regular mailbox provider (webmail/IMAP/SMTP, phone-verified sign-up), allowlisted by disposable-email-domains: https://github.com/disposable-email-domains/disposable-email-domains/pull/685
+xmail.com

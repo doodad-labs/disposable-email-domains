@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-28T15:39:30.742Z
+# Aggregated blacklist generated on 2026-12-29T00:27:32.232Z
  
 0-30-24.com
 0-attorney.com
@@ -25051,6 +25051,7 @@ avtobel.ru
 avtobym.ru
 avtodublikat.ru
 avtoklimatpro.ru
+avtol.fly
 avtolev.com
 avtoliverf.ru
 avtomani.com
@@ -48448,6 +48449,7 @@ comlive.ga
 comlive.gq
 comlive.ml
 comlive.tk
+commaence.com
 commail.com
 commande-sp.com
 commandmail.xyz
@@ -91678,6 +91680,7 @@ hii5pdqcebe.gq
 hii5pdqcebe.ml
 hii5pdqcebe.tk
 hiii88.info
+hiikichu.shop
 hiirimatot.com
 hiize.com
 hijayt.shop

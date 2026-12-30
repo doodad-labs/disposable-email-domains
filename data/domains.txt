@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-29T23:07:31.935Z
+# Aggregated blacklist generated on 2026-12-30T05:02:07.380Z
  
 0-00.usa.cc
 0-30-24.com
@@ -52420,6 +52420,7 @@ brdas.com
 brdc.cc
 brdg.dung2tb.io.vn
 brdpkwcty.shop
+brdtu.anonbox.net
 brdvp.site
 brdx7lvr90.mailbo.store
 brdy5.anonbox.net
@@ -237618,6 +237619,7 @@ snowpure.bond
 snowpure.cyou
 snowpures.bond
 snowrich.cyou
+snowrot.com
 snowroyal.bond
 snowroyal.cyou
 snowsolid.bond

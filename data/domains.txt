@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-30T13:42:48.455Z
+# Aggregated blacklist generated on 2026-12-30T20:33:39.358Z
  
 0-00.usa.cc
 0-30-24.com
@@ -11032,6 +11032,7 @@
 4fsupupyph.mailbo.store
 4fsx9uusuz.mailbo.store
 4funpedia.com
+4funsxxx.cc.cd
 4fwhufxp04.mailbo.store
 4fxkucqesn.mailbo.store
 4fy5tcz8nm.mailbo.store
@@ -109087,6 +109088,7 @@ getonemail.com
 getonemail.net
 getotp.fun
 getotp.live
+getotplive.eu.cc
 getours.com.au
 getover.de
 getpaidoffmyreferrals.com
@@ -283676,6 +283678,7 @@ xdpjkxwqib.mailbo.store
 xdpkaupndp.mailbo.store
 xdpttn6p6t.mailbo.store
 xdpxdp.online
+xdracula147.my.id
 xdrojwrqbs.mailbo.store
 xdsedr.tech
 xdsjrwqspn.mailbo.store
@@ -296256,6 +296259,7 @@ zoqqa.luk2.com
 zoqu.meikaa.store
 zoqyge.info
 zor-da.ru
+zora.satoas.web.id
 zoraforge.shop
 zoralink.shop
 zorameta.site

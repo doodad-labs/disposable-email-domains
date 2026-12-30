@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-30T13:42:48.455Z
+# Aggregated blacklist generated on 2026-12-30T20:33:39.358Z
  
 0-30-24.com
 0-attorney.com
@@ -173204,6 +173204,7 @@ satkhiramail.tk
 satline.info
 satmail.store
 sato.biz.id
+satoas.web.id
 satorisciencespot.com
 satorix.id
 satoshi1982.biz
@@ -216366,6 +216367,7 @@ xdofud.info
 xdoqsh.site
 xdoseo.xyz
 xdpxdp.online
+xdracula147.my.id
 xdsedr.tech
 xdsoso.cn
 xdtf.fun

@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-30T20:33:39.358Z
+# Aggregated blacklist generated on 2026-12-31T02:10:09.381Z
  
 0-00.usa.cc
 0-30-24.com
@@ -123343,6 +123343,7 @@ hoiob.com
 hoiod.com
 hoiolo.cn
 hoistsec.com
+hoitalsp.com
 hoiucvltk.net
 hoivtszcsv.mailbo.store
 hoj0hiup.hfgvoaio.biz.id
@@ -193965,6 +193966,7 @@ onmenbr1.xyz
 onmier.com
 onmilwaukee.com
 onmkst9mo1.mailbo.store
+onmp6.anonbox.net
 onmq.com
 onmsfjgv.shop
 onmuscletissue.uk
@@ -235537,6 +235539,7 @@ sketchandpixel.com
 sketchlib.ru
 sketchlord.com
 sketchtiles.com
+skettfvg.yyedg.kintama.cfd
 skettiobo.cf
 skettiobo.ga
 skettiobo.gq

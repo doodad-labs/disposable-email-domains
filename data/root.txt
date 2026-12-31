@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-31T02:10:09.381Z
+# Aggregated blacklist generated on 2026-12-31T11:57:08.094Z
  
 0-30-24.com
 0-attorney.com
@@ -24590,6 +24590,7 @@ autognz.com
 autogradka.pl
 autograph34.ru
 autoguruja.com
+autohaze.lol
 autohotline.us
 autoimmfml.ru
 autoimmunedisorderblog.info
@@ -34773,6 +34774,7 @@ boleku.icu
 boleslawirc.pl
 boletaelectronicachile.com
 bolg-nedv.ru
+boli.my.id
 bolinq.shop
 bolinylzc.com
 bolisad.com
@@ -39591,6 +39593,7 @@ caled-phone.com
 caledominoskic.co.uk
 caledoncommunitymap.org
 calehq.com
+caleioz.com
 calelectmail.ru
 calendarnest.com
 calendeavor.com
@@ -41886,6 +41889,7 @@ caywrisun.gq
 caywrisun.ml
 caywrisun.tk
 cayxupro5.com
+cazete.my.id
 cazilla.casino
 cazino777-betoasis.com
 cazino777-portal.com
@@ -61053,6 +61057,7 @@ dport.fun
 dport.site
 dpp7q4941.pl
 dpptd.com
+dppul.com
 dpr.eu.com
 dprasu.sbs
 dpriders.com
@@ -64545,6 +64550,7 @@ edtcadcam.com
 edu-archive.com
 edu-it.site
 edu-mail.edu.pl
+edu-mail.edu.rs
 edu-paper.com
 edu-track.net
 edu.auction
@@ -65809,6 +65815,7 @@ eliminategout.com
 eliminatetrend.info
 elimmail.com
 elinbox.com
+elinkit.com.cn
 elinore1818.site
 elinstallatoer.dk
 elioforce.com
@@ -94190,6 +94197,7 @@ hotpcompnet.ga
 hotpcompnet.ml
 hotpcompnet.tk
 hotpennystockstowatchfor.com
+hotpix.lat
 hotpop.com
 hotpop3.com
 hotpotluxe.com
@@ -95137,6 +95145,7 @@ hugoscircuscitymuseum.org
 hugowhiteleaf.com
 hugs-linen.com
 huguniverse.com
+huhelo.my.id
 huhen.de
 huhen.me
 huhmail.bid
@@ -125211,6 +125220,7 @@ manitowc.com
 manivsem.ru
 manjario.space
 manjirouu.com
+manjuai2.cv
 manjushreeinfotech.com
 mankindmedia.com
 mankorsil.com
@@ -131389,6 +131399,7 @@ mkdshhdtry546bn.ga
 mkey.store
 mkeya.com
 mkfactoryshops.com
+mkfdst.com
 mkfmqp.fun
 mkfmrq.fun
 mkgenetix.com
@@ -135259,6 +135270,7 @@ mxbetlifecasino.com
 mxbin.net
 mxbing.com
 mxblackgoldcasino.com
+mxboxs.top
 mxcasino777.com.mx
 mxcasinovip.com
 mxcatrinabet.com
@@ -140516,6 +140528,7 @@ nightorb.com
 nightplanner.net
 nightstiffprize.site
 nightwithyou.my.id
+nighty.lat
 nignin.com
 nigota-fontaneros.es
 nigr4n3i2mnmn923920.dynv6.net
@@ -145601,6 +145614,7 @@ omnibased.com
 omnicomflux.com
 omnicro.com
 omnidirecsemail.com
+omnidock.shop
 omnievents.org
 omnight.com
 omnilog.online
@@ -149327,8 +149341,10 @@ packmail.ru
 packmein.life
 packmein.online
 packmein.shop
+packs.lat
 packsec.com
 packsurfwifi.com
+packvi.net
 packwhistle.me
 pacnoisivoi.com
 pacnut.com
@@ -159969,6 +159985,7 @@ puh4iigs4w.ga
 puh4iigs4w.gq
 puh4iigs4w.ml
 puh4iigs4w.tk
+puhesmart.com
 puhetrade37.xyz
 puhetrade8.xyz
 puhgva.us
@@ -161429,6 +161446,7 @@ qmoveq.lat
 qmperehpsthiu9j91c.ga
 qmperehpsthiu9j91c.ml
 qmperehpsthiu9j91c.tk
+qmq.me
 qmqmqmzx.com
 qmrbe.com
 qmsgvx.site
@@ -167641,6 +167659,7 @@ ridgeleyig.org
 ridgelinecraft.live
 ridgelotus.bond
 ridgemaple.cyou
+ridgenoble.bond
 ridgenoble.cyou
 ridgeolive.bond
 ridgepine.bond
@@ -171233,6 +171252,7 @@ s37ukqtwy2sfxwpwj.ml
 s385u.site
 s3a3ad033.site
 s3cmt5w.kozow.com
+s3corp.com.vn
 s3eg.com
 s3k.net
 s3mle.us
@@ -190943,6 +190963,7 @@ temiznetwork.xyz
 teml.net
 temmail.xyz
 temme.ooguy.com
+temp-box.com
 temp-cloud.net
 temp-e.ml
 temp-email.id
@@ -195972,6 +195993,7 @@ tml.co.pl
 tml.de
 tml.waw.pl
 tmlbyg.dk
+tmlg.me
 tmlifge.online
 tmljw.info
 tmlocacoes.com.br
@@ -203403,6 +203425,7 @@ ununlai.tk
 unurn.com
 unusov.online
 unusual-activity-service.com
+unusual56864.dynv6.net
 unvaledpsychological.net
 unvaledpsychological.org
 unvaledpsychological.us
@@ -212630,6 +212653,7 @@ wherepigsfly.net
 wheretoget-backlinks.com
 wheretohuntintexas.com
 whereuntil.xyz
+whereyoueat.com
 whermt2.com
 whetzone.com
 whf222.top
@@ -219465,6 +219489,7 @@ yahaoo.co.uk
 yahboo.com
 yahchoo.com
 yahd.com
+yahdex.ru
 yahesazo.me
 yahex.ru
 yahgoo.com

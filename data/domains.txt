@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2026-12-31T19:37:24.863Z
+# Aggregated blacklist generated on 2027-01-01T01:12:21.398Z
  
 0-00.usa.cc
 0-30-24.com
@@ -11029,6 +11029,7 @@
 4franchises.com
 4free.li
 4freemail.org
+4frha.anonbox.net
 4fsupupyph.mailbo.store
 4fsx9uusuz.mailbo.store
 4funpedia.com
@@ -84550,6 +84551,7 @@ duskwood27.cyou
 duskyard.cyou
 dusmvudq.tech
 dusnedesigns.ml
+duspite.com
 dusrui.com
 dusseaux.ovh
 dust.marksypark.com

@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2027-01-01T09:20:09.856Z
+# Aggregated blacklist generated on 2027-01-01T17:57:04.193Z
  
 0-00.usa.cc
 0-30-24.com
@@ -61813,6 +61813,7 @@ chatfunny.com
 chatg.mailspawn.click
 chatgenius.cyou
 chatgirl.tech
+chatgpp.my.id
 chatgpt-ar.com
 chatgpt.34555.casacam.net
 chatgpt.bounceme.net

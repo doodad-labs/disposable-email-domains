@@ -9,7 +9,7 @@
 # - https://deviceandbrowserinfo.com/api/emails/disposable
 # - https://raw.githubusercontent.com/Propaganistas/Laravel-Disposable-Email/refs/heads/master/domains.json
 # - https://raw.githubusercontent.com/infiniteloopltd/TempEmailDomainMXRecords/refs/heads/master/TempEmailDomainMXRecords.csv
-# Aggregated blacklist generated on 2027-01-02T04:56:49.283Z
+# Aggregated blacklist generated on 2027-01-02T13:03:25.192Z
  
 0-00.usa.cc
 0-30-24.com
@@ -35454,6 +35454,7 @@ artemis23.anonaddy.com
 artemisanet.com
 artemishealthcareinternational.com
 artemmel.info
+arteo-host.store
 arteol.pl
 arterimail.com
 arterimail.ru
@@ -58068,6 +58069,7 @@ caqsasxc.art
 car-and-girls.co.cc
 car-experiences.tk
 car-museum.ru
+car-parts.space
 car-wik.com
 car-wik.tk
 car.mailbo.store
@@ -66255,6 +66257,7 @@ coastlay.xyz
 coastlinebaptistchurch.org
 coastmagician.com
 coaststoo.us
+coasttrailstone.info
 coatsnicejp.com
 coaxregimentcopy.website
 coaz.site
@@ -68476,6 +68479,7 @@ convert.blue
 convertallvideo.org
 convertico.uk.com
 convertimg.net
+convertirmp3.net
 convertonline.com
 convertor.app
 convery.store
@@ -87069,6 +87073,7 @@ edb.10mail.xyz
 edbllc.com
 edbnu.com
 edcar-sacz.pl
+edcbus.us
 edceco.us
 edcen.us
 edcol.us
@@ -99624,6 +99629,7 @@ filozofija.info
 filpc.com
 filpljl4cb.mailbo.store
 filqmuu.site
+filsering-ix.fr
 filsgg.ru
 filtermy.email
 filterr.com
@@ -107225,6 +107231,7 @@ garlictearesmisatis.info
 garlictearesmisatis.site
 garlictesatis.site
 garlinger14.softtoiletpaper.com
+garloina296.cc
 garmall.com
 garmentmail.online
 garmineshop.com
@@ -112875,6 +112882,7 @@ goldenmail.xyz
 goldenmaint.xyz
 goldenman.com
 goldenmesacasino.net
+goldenmill.biz
 goldenmountainchinesetakeaway.com
 goldenonyx.biz
 goldenpatio.cloud
@@ -115208,6 +115216,7 @@ grovemaple.bond
 grovemaple.cyou
 grovenoble.bond
 groveolive.cyou
+grovepantry.ca
 grovesilver.bond
 grovesolid.cyou
 grovetidal.bond
@@ -119390,6 +119399,7 @@ hazelbrookco.site
 hazelcanyon.cyou
 hazelcottage.top
 hazelcottage28.xyz
+hazelcove591.app
 hazeldelta.cyou
 hazeldune.cyou
 hazelecho.cyou
@@ -137601,6 +137611,7 @@ jasmineplacementservices.com
 jasminepoint809.world
 jasmineriverside.org
 jasminesports.com
+jasmineveranda.org
 jasminsusan.paris-gmail.top
 jasmne.com
 jasolen.cf
@@ -155921,6 +155932,7 @@ lindenlamp.fr
 lindenmere.net
 lindenprints.com
 lindenrowgroup.com
+lindenspoon.org
 linders.icu
 lindesberg.com
 lindesy.uk.net
@@ -177172,6 +177184,7 @@ mrmrise.com
 mrmrmr.com
 mrmrsenglish.com
 mrnd.me
+mrnicheedits.com
 mrnjrealty.com
 mrnls.com
 mrnz.skin
@@ -178943,6 +178956,7 @@ mx43hx52.igg.biz
 mx444casino.com
 mx45snf2.igg.biz
 mx47dja2.igg.biz
+mx48.volcanobetkazino.site
 mx4817q2.igg.biz
 mx4850h2.igg.biz
 mx4bwox2.igg.biz
@@ -198872,6 +198886,7 @@ paper1.cloudns.org
 paperab.icu
 paperbagimprints.com
 paperblank.com
+paperbridge1.org
 paperclip.aleeas.com
 papercoating.ru
 papercrown.org
@@ -208846,6 +208861,7 @@ prodojiz.ga
 prodojiz.gq
 prodojiz.ml
 prodottiemilia.com
+prodottiitaliani.cam
 prodotype.com
 prodproductsucts.cloud
 produatthe.cf
@@ -223630,6 +223646,7 @@ rowancountync.us
 rowanlane.info
 rowantreepublishing.com
 rowanwen.dpdns.org
+rowanwood.website
 rowdent.com
 rowdydow.com
 rowe-solutions.com
@@ -247551,6 +247568,7 @@ talok.capcut.my.id
 talonamails.ru
 talondartoutfitshelf.lol
 talonpvt.com
+talroan.info
 talsgilboboundche.gq
 talsonea.uk
 talsystems.net
@@ -249780,6 +249798,7 @@ telomerimail.ru
 telos.lat
 telpage.net
 telplexus.com
+telretian.online
 tels920cb.online
 telsmart.info
 telsur.net
@@ -271015,6 +271034,7 @@ viole.cfd
 violenceproductions.com
 violentvipiet.com
 violet0923.online
+violetbarn11.org
 violetbeacon.cyou
 violetbridge.net
 violetcorner43.app
